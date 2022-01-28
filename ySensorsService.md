@@ -12,4 +12,10 @@ Supporting:
 - accelerometer, magnetometer rotation correction (setting and data on mqtt for now)
 - adjustable refresh speed
 
+
+Videos:
+
+https://www.youtube.com/watch?v=mAqlO0_Jui0
+
+
  
