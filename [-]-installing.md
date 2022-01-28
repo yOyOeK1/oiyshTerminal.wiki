@@ -6,6 +6,12 @@ go to termux.com Get some reading or jump to f-droid and get latest com.termux. 
 install it on the device (android based).
 you will get a termux icon and after starting it you will be welcomed with black window and text / terminal.
 
+
+###instructions:
+_date_ - it's a command formatting
+
+
+###steps to make
 For now we will use phone...
 in termux terminal you will have ~$ |
 
@@ -52,10 +58,11 @@ _sv up sshd_
 
 restart termux
 
-### testing sshd
+### getting ip adress
 in android setting -> wifi -> advanced or settings -> about phone -> status
 you will find wifi ip address in my case it's 192.168.43.241 yours can be different 
 
+### testing sshd
 in termux terminal execute command
 _ps -aux | grep sshd_
 
@@ -69,7 +76,7 @@ If so ! GOOD
 
 now on laptop or pc use ssh client to log to your phone / tablet to check if it's working.
 
-I'm using linux so in my case it's operation of opening terminal and command
+I'm using linux so in my case it's operation of opening terminal and command. On windows machines you can use putty.
 
 _ssh -p 2222 192.168.43.241_
 
@@ -84,5 +91,105 @@ If all is ok you will see same content of terminal as on the phone/tablet. !
 from termux terminal on device CTRL - d then setting in android -> apps -> find termux "force stop"
 
 
-
 Termux is install'd it's a beginning...
+
+
+### installing node-red
+from now it's you choice to do it from phone/tablet or by using ssh client to be login in termux
+
+termux need to be running.
+wee need termux terminal or ssh to it. In termux command:
+
+_pkg install nodejs-lts_
+will install nodejs as a must for running nodered. Now we will have npm package manager and nodejs. To test it write
+
+_node -v_
+
+I'm getting 
+
+v16.13.2 - yours may varies. no worries important is that that you have node!
+
+now commands
+
+_cd ~_
+
+go to home directory
+
+_mkdir nodeRed_
+
+make a directory named "nodeRed"
+
+_cd nodeRed_
+
+enter nodeRed directory
+
+_npm install -g node-red
+
+install node-red yyy I think you can call it a service
+
+(optional)
+
+_npm install -g node-red-contrib-sun-position node-red-contrib-termux-api node-red-contrib-ui-svg node-red-dashboard node-red-node-mysql_
+
+it's for having dashboard, svg, other useful thinks
+
+### testing node-red
+in termux terminal write
+
+_node-red_
+
+If all is good you will have log on screen and server now running at .... information. Default port for nodeRed id :1880
+
+So on laptop or pc or different device it can be the same open web browser and type in adress ip adress of your device in my case is 192.168.43.241:1880 (how to chk ip adress of my oiyshTerminal)
+
+you shooed gate welcome screen from node red service :) NICE!
+go back to terminal and press
+CTRL-z - it will kill process
+
+### adding service to puzzles
+We need to runn services like node-red in background all the time to have ability to proces data or make some logic working. 
+Let's add node-red as a service.
+
+in termux terminal
+_cd $PREFIX/var/service/_
+
+change directory to service directory
+
+_ls_
+
+will show all services
+at https://wiki.termux.com/wiki/Termux-services there is a discription how to add service but I'm doing it sooo....
+
+_mkdir node-red_
+
+_mkdir -p ./node-red/log_
+
+_ln -sf $PREFIX/share/termux-services/svlogger $PREFIX/var/service/node-red/log/run_
+
+_cp sshd/run ./node-red/_
+
+_nano ./node-red/run_
+
+in it. line 
+
+exec node-red 2>&1 
+
+instead of sshd :P CTRL-x  y  enter 
+
+_sv up node-red_
+
+_sv-enable node-red_
+
+restart your termux
+
+now after restart termux you will be able to login to http://192.168.43.241:1880 your ip address can be different. And see node red running !
+
+
+
+
+
+
+
+
+
+
