@@ -60,6 +60,11 @@ in termux terminal execute command
 _ps -aux | grep sshd_
 
 you shoud have a list of process's running with sshd sentence. one of those should be .../sshd -p 2222 -D -e -R .....
+
+
+`#!/data/data/com.termux/files/usr/bin/sh
+exec sshd -p 2222 -D -e 2>&1`
+
 If so ! GOOD
 
 now on laptop or pc use ssh client to log to your phone / tablet to check if it's working.
@@ -80,3 +85,4 @@ from termux terminal on device CTRL - d then setting in android -> apps -> find 
 
 
 
+Termux is install'd it's a beginning...
