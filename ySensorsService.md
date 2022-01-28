@@ -142,6 +142,11 @@ node pinkish "and/mag" line to node "function" and under it HDG: of your device 
 
 NICE
 
+now stop ySensorService by running in termux terminal command
 
+_$ am broadcast --user 0 -n pl.yoyo.ysensorsservice/.MyBroadcastReceiver -a pl.yoyo.ysensorsservice.intent.STOP_SERVICE --es socket_output "abc"
+_
+
+you will see HDG: under node not updating.
  
  
