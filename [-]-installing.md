@@ -7,11 +7,11 @@ install it on the device (android based).
 you will get a termux icon and after starting it you will be welcomed with black window and text / terminal.
 
 
-###instructions:
+### instructions:
 _date_ - it's a command formatting
 
 
-###steps to make
+### steps to make
 For now we will use phone...
 in termux terminal you will have ~$ |
 
