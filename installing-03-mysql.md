@@ -66,6 +66,32 @@ you will enter database. prompt will change to
 
 Perfect !!
 
+(optional)
+Now you can add tables or other sql querys.
+I have a nice function with I'm using often.
+
+enter 
+
+'CREATE FUNCTION SPLIT_STR(
+  x VARCHAR(255),
+  delim VARCHAR(12),
+  pos INT
+)
+RETURNS VARCHAR(255)
+RETURN REPLACE(SUBSTRING(SUBSTRING_INDEX(x, delim, pos),
+       LENGTH(SUBSTRING_INDEX(x, delim, pos -1)) + 1),
+       delim, '');
+'
+
+this query will create function "split_str('abc', 'b',1)"
+
+abc is input, b is delimiter, and 1 is what you want on exit in this case will be "a"
+
+it can by a string of numbers separated by coma "," and you can select what you want.
+
+
+
+
 CTRL-c to exit
 
 ### starting it as service
