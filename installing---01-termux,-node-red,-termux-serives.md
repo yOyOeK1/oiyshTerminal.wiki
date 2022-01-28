@@ -9,6 +9,7 @@ you will get a termux icon and after starting it you will be welcomed with black
 
 ### instructions:
 _$ date_ - command is "date" it's a command formatting
+
 _@pc$ date_ - command is "date" execute at pc/desktop
 
 ### steps to make
