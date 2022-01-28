@@ -8,8 +8,8 @@ you will get a termux icon and after starting it you will be welcomed with black
 
 
 ### instructions:
-_date_ - it's a command formatting
-
+_$ date_ - command is "date" it's a command formatting
+_@pc$ date_ - command is "date" execute at pc/desktop
 
 ### steps to make
 For now we will use phone...
@@ -24,18 +24,18 @@ and blinking currsor sine
 
 first update upgrade and sshd to start using laptop or pc with keyboard and mouse not the screen. But you will be able to write all steps direcly in termux terminal.
 
-_pkg update_ 
+_$ pkg update_ 
 
 will update termux installd things to up to date versions.
 
-_pkg install termux-services openssh mc wget_
+_$ pkg install termux-services openssh mc wget_
 
 will install termux-services app it will maintain services and other apps what we will have running in background providing us with some services sshd, mqtt, mysql, bash scripts, python scripts, ..... more info on subject https://wiki.termux.com/wiki/Termux-services
 
 openssh (optional) I don't whant to write a lot of things on phone so in my case is to have a way to make editing and have access to termux terminal from my laptop
 It need file editing 
 
-_nano ../usr/var/service/sshd/run_
+_$ nano ../usr/var/service/sshd/run_
 you will have a starting sentence of sshd I'm adding 
 -p 2222
 to have port 2222 for sshd
@@ -48,13 +48,13 @@ mc nice file manager
 
 wget for downloading things from internet.
 
-_passwd_
+_$ passwd_
 
 to set password for your oiyshTerminal - ssh client password login
 
-_sv-enable sshd_
+_$ sv-enable sshd_
 
-_sv up sshd_
+_$ sv up sshd_
 
 restart termux
 
@@ -64,7 +64,7 @@ you will find wifi ip address in my case it's 192.168.43.241 yours can be differ
 
 ### testing sshd
 in termux terminal execute command
-_ps -aux | grep sshd_
+_$ ps -aux | grep sshd_
 
 you shoud have a list of process's running with sshd sentence. one of those should be .../sshd -p 2222 -D -e -R .....
 
@@ -78,7 +78,7 @@ now on laptop or pc use ssh client to log to your phone / tablet to check if it'
 
 I'm using linux so in my case it's operation of opening terminal and command. On windows machines you can use putty.
 
-_ssh -p 2222 192.168.43.241_
+_@pc$ ssh -p 2222 192.168.43.241_
 
 It's first login I'm prompt with a authontication steps for public ssh [Yes]
  and prompt for password. 
@@ -100,10 +100,10 @@ from now it's you choice to do it from phone/tablet or by using ssh client to be
 termux need to be running.
 wee need termux terminal or ssh to it. In termux command:
 
-_pkg install nodejs-lts_
+_$ pkg install nodejs-lts_
 will install nodejs as a must for running nodered. Now we will have npm package manager and nodejs. To test it write
 
-_node -v_
+_$ node -v_
 
 I'm getting 
 
@@ -111,32 +111,32 @@ v16.13.2 - yours may varies. no worries important is that that you have node!
 
 now commands
 
-_cd ~_
+_$ cd ~_
 
 go to home directory
 
-_mkdir nodeRed_
+_$ mkdir nodeRed_
 
 make a directory named "nodeRed"
 
-_cd nodeRed_
+_$ cd nodeRed_
 
 enter nodeRed directory
 
-_npm install -g node-red
+_$ npm install -g node-red
 
 install node-red yyy I think you can call it a service
 
 (optional)
 
-_npm install -g node-red-contrib-sun-position node-red-contrib-termux-api node-red-contrib-ui-svg node-red-dashboard node-red-node-mysql_
+_$ npm install -g node-red-contrib-sun-position node-red-contrib-termux-api node-red-contrib-ui-svg node-red-dashboard node-red-node-mysql_
 
 it's for having dashboard, svg, other useful thinks
 
 ### testing node-red
 in termux terminal write
 
-_node-red_
+_$ node-red_
 
 If all is good you will have log on screen and server now running at .... information. Default port for nodeRed id :1880
 
@@ -151,24 +151,24 @@ We need to runn services like node-red in background all the time to have abilit
 Let's add node-red as a service.
 
 in termux terminal
-_cd $PREFIX/var/service/_
+_$ cd $PREFIX/var/service/_
 
 change directory to service directory
 
-_ls_
+_$ ls_
 
 will show all services
 at https://wiki.termux.com/wiki/Termux-services there is a discription how to add service but I'm doing it sooo....
 
-_mkdir node-red_
+_$ mkdir node-red_
 
-_mkdir -p ./node-red/log_
+_$ mkdir -p ./node-red/log_
 
-_ln -sf $PREFIX/share/termux-services/svlogger $PREFIX/var/service/node-red/log/run_
+_$ ln -sf $PREFIX/share/termux-services/svlogger $PREFIX/var/service/node-red/log/run_
 
-_cp sshd/run ./node-red/_
+_$ cp sshd/run ./node-red/_
 
-_nano ./node-red/run_
+_$ nano ./node-red/run_
 
 in it. line 
 
@@ -176,20 +176,11 @@ exec node-red 2>&1
 
 instead of sshd :P CTRL-x  y  enter 
 
-_sv up node-red_
+_$ sv up node-red_
 
-_sv-enable node-red_
+_$ sv-enable node-red_
 
 restart your termux
 
 now after restart termux you will be able to login to http://192.168.43.241:1880 your ip address can be different. And see node red running !
-
-
-
-
-
-
-
-
-
 
