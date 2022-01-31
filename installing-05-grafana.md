@@ -66,8 +66,97 @@ find ";domain = ...." set it to
 
 `domain = localhost`
 
-CDN...
+Ok now save changes by pressing CTRL-x and y and confirm by entre. Let's test it. 
+
+### testing grafana
+
+Assuming that we are still in proot-distro of debian we need to change directory to grafana home directory.
+
+_@proot-debian$ cd /usr/share/grafana_
+
+_@proot-debian$ grafana-server_
+
+you should see a lot of logs info logs on a screen. When it quiets down 
+open web browser and go to http://192.168.43.241:3000 your ip address can be different. You should be welcomed witch grafana login screen. :)
+
+ok
+
+now we need to make it starting by it self. To kill process CTRL-c in the terminal were we enterd grafana-server command. Ender command
+
+_@proot-debian$ cd_
+
+to go to home directory
+
+_@proot-debian$ nano ./sGrafana.sh
+
+enter this into file
+
+`#!/bin/bash
+
+cd /usr/share/grafana
+
+grafana-server
+`
+
+to save CTRL-x and y and enter to confirm. next permissions to execute this as a script is.
+
+_@proot-debian$ chmod +x ./sGrafana.sh_
+
+file is now executable. 
+
+exit proot-debian by writing 
+
+_@proot-debian$ exit_
+
+you will get logout and prompt will go back to ~$ | 
+you are in termux terminal. Now add grafana as a service in termux. 
+command.
+
+_$ nano ./startGrafana.sh_
+
+`
+#!/data/data/com.termux/files/usr/bin/sh
+
+proot-distro login debian -- /root/sGrafana.sh
+`
+
+and CTRL-X and y and confirm with enter to exit.
+
+Change permissions by executing.
+
+_$ chmod +x ./startGrafana.sh_
+
+So now we have a script in termux terminal to start proot-debian and after login to it it will start grafana. Nice!
+
+Wee need to add all of this to services.
+
+_$ cd $PREFIX/var/service/_
+
+_$ mkdir grafana_
+
+_$ mkdir -p ./grafana/log_
+
+_$ ln -sf $PREFIX/share/termux-services/svlogger $PREFIX/var/service/grafana/log/run_
+
+_$ nano ./grafana/run_
+
+in file we need to add
+
+`#!/data/data/com.termux/files/usr/bin/sh
+
+exec /data/data/com.termux/files/home/startGrafana.sh 2>&1
+`
+
+to save CTRL-x and y and enter to confirm. Commands 
+
+_$ chmod +x ./grafana/run_
+
+to make it executable :) 
 
 
+_$ sv up grafana_
 
+_$ sv-enable grafana_
+
+Restart termux and check if all is ok by going to web browser and adress http://192.168.43.241:3000
 
