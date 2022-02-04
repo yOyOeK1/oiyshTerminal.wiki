@@ -152,22 +152,19 @@ you will see HDG: under node not updating.
 ### mqtt layer
 For now it work only on mqtt layer. It's listen at (clientName)/cmd topic some commands.
 
-`
-ping - to get pong
+`ping - to get pong`
 
-sensorsEvery:? - get current sensor broadcast every iter
+`sensorsEvery:? - get current sensor broadcast every iter`
 
-sensorsEvery:10 - 10 is how often it will push sensors to mqtt
+`sensorsEvery:10 - 10 is how often it will push sensors to mqtt`
 
-magOffset:? - get current magnetic hdg offset
+`magOffset:? - get current magnetic hdg offset`
 
-magOffset:10 - set magnetic offset to 10
+`magOffset:10 - set magnetic offset to 10`
 
-accelCorrect:? - get current accel rotation correction
+`accelCorrect:? - get current accel rotation correction`
 
-accelCorrect:90,0,180 - set correction accel rotation by 90,0,180
-
-`
+`accelCorrect:90,0,180 - set correction accel rotation by 90,0,180`
 
 more is comming
 
