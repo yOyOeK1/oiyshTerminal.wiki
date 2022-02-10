@@ -169,4 +169,20 @@ For now it work only on mqtt layer. It's listen at (clientName)/cmd topic some c
 more is comming
 
  
+### communication with ySensorService
+in directory you can find two sub directories. debug and production both are the same but. Debug is for testing if you want to send command to service from example pc by usb cable by adb. Production is for sending command to ySensorsService from termux or nodeRed. So it's not using adb it's directly sending am broadcast.
+
+shDisplayOff.sh - TODO not working currently
+
+shDisplayOn.sh - turn screen on when it's off
+
+shSpeedFast.sh - make sensors reading really fast (not recommend)
+
+shSpeedSlow.sh - make sensors read slow
+
+shSpeedStandBy.sh - make sensors read in standby setting "sensorsEvery:30" is default
+
+shStartService.sh - start service it's not checking if one instance is working. So it can start many times. Not good.
+
+shStopService.sh - stop service
  
