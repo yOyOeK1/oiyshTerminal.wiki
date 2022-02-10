@@ -9,3 +9,4 @@ Welcome to the oiyshTerminal wiki!
 * mysql - data base storage place. Store long term data for graphana or * different analysis.
 * nodeRed - :) graphical base programming / logic creator / data processing 
 * graphana - graphical base analysis service
+* cMqtt2Mysql - service running in background creating a bridge from mqtt to mysql. Stores traffic from mqtt layer to database. 
