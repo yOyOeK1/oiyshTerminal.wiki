@@ -9,27 +9,10 @@ _$ mysql -u 'ykpu' -p 'pimpimpampam' -D 'oiysh'_
 then past 
 
 `
-CREATE TABLE `topics` (
-     `id` int(11) NOT NULL AUTO_INCREMENT,
-     `topic` varchar(255) COLLATE utf8_bin NOT NULL,
-     `entryDate` int(11) NOT NULL,
-     PRIMARY KEY (`id`)
- ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin
- AUTO_INCREMENT=1 ;
-
- CREATE TABLE `msgs` (
-     `id` int(11) NOT NULL AUTO_INCREMENT,
-
-     `idTopic` int(11) NOT NULL,
-     `idUser` int(11) NOT NULL,
-
-     `msg` varchar(255) COLLATE utf8_bin NOT NULL,
-     `entryDate` int(11) NOT NULL,
-     PRIMARY KEY (`id`)
- ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin
- AUTO_INCREMENT=1 ;
-
+CREATE TABLE `topics` ......;
 `
+
+
 
 to verify enter
 
