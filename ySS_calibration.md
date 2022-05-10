@@ -6,4 +6,16 @@ It's connected with data coming from oiyshTerminal provider by node-red. It serv
 As it is you can find many examples and pages with instruments. 
 Creating new page is easy. It's a meter of drawing it in svg and use functions found in testFunc page. Binding events comming from node-red to svg element is a meter of one line of code.
 
+
+### Screenshots
+![](https://github.com/yOyOeK1/oiyshTerminal/blob/main/ySS_calibration/screenShots/autopilotAndOpencpnRMB.png?raw=true)
+
+![](https://github.com/yOyOeK1/oiyshTerminal/blob/main/ySS_calibration/screenShots/basicSailing.png?raw=true)
+
+![](https://github.com/yOyOeK1/oiyshTerminal/blob/main/ySS_calibration/screenShots/calibrateScreen.png?raw=true)
+
+![](https://github.com/yOyOeK1/oiyshTerminal/blob/main/ySS_calibration/screenShots/shader_invert_redBlack.png?raw=true)
+
+
+
 More fun coming soon .... 
