@@ -32,7 +32,9 @@ you will see some information what it will do and on what ports all installed se
 - if all is ok hit "y" and confirm with enter 
 - installation process will ask you couple of times what to do. Do you want upgrade ? or continue. It's your decision :P but Y to all and default to all is my choice. During installation process you will be ask also for your password to ssh account on device. It's installing a list of: termux-services termux-api nodejs nodeRed mqtt mysql mysqlInit oiyshTerminal ssh grafana. 
 - after installation I recommend to restart termux and check all systems :)
-basic check:
+
+
+## basic check:
 - mysql can by check by command
 
 _$ echo 'show databases;' | mysql_
