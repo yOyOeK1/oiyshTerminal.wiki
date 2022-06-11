@@ -35,7 +35,7 @@ you will see some information what it will do and on what ports all installed se
 basic check:
 - mysql can by check by command
 
-_$ echo 'show databases;' | mysql _
+_$ echo 'show databases;' | mysql_
 
 if you see svoiysh database it's ok :)
 - node-red you can check by going to localhost:1880 in browser
