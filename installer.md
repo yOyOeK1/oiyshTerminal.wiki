@@ -9,6 +9,7 @@ If all is ok and my short link din't expired https://bit.ly/3Qedy9w you still ne
 - make sure your android device is running android 7.0 or grater.
 - install termux 118 or grater
 - ger run.sh by downloading it from https://bit.ly/3Qedy9w store it at sdcard or get it from repository directly.
+curl https://raw.githubusercontent.com/yOyOeK1/oiyshTerminal/main/installer/run.sh > ./run.sh
 - ok make it go
 you can run it by typing
 . ./run.sh in terminal of termux
