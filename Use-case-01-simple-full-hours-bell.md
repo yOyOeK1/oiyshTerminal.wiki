@@ -1,3 +1,5 @@
+This use case is making full hours bell. It plays desirable sound at full houre. :) 
+
 You will need: working node-red, sshd or other way to upload sounds files, termux-api
 
 create file with content:
