@@ -19,7 +19,7 @@ you can run it by typing
 
 but I recommend you to make it in order of first installing termux-services by doing it with command
 
-`_$ . ./run.sh -i` termux-services_
+`_$ . ./run.sh -i termux-services_`
 
 after work of installer it will prompt to restart the termux. Do it so.
 
