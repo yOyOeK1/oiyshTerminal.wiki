@@ -10,22 +10,22 @@ If all is ok and my short link din't expired https://bit.ly/3Qedy9w you still ne
 - install termux 118 or grater
 - ger run.sh by downloading it from https://bit.ly/3Qedy9w store it at sdcard or get it from repository directly.
 
-_$ curl https://raw.githubusercontent.com/yOyOeK1/oiyshTerminal/main/installer/run.sh > ./run.sh_
+`_$ curl https://raw.githubusercontent.com/yOyOeK1/oiyshTerminal/main/installer/run.sh > ./run.sh_`
 
 - ok make it go
 you can run it by typing
 
-_$ . ./run.sh in terminal of termux_
+`_$ . ./run.sh` in terminal of termux_
 
 but I recommend you to make it in order of first installing termux-services by doing it with command
 
-_$ . ./run.sh -i termux-services_
+`_$ . ./run.sh -i` termux-services_
 
 after work of installer it will prompt to restart the termux. Do it so.
 
 after restarting termux run 
 
-_$ . ./run.sh_
+`_$ . ./run.sh_`
 
 you will see some information what it will do and on what ports all installed services will run. Also some addition information about setting, names, ....
 
@@ -34,10 +34,12 @@ you will see some information what it will do and on what ports all installed se
 - after installation I recommend to restart termux and check all systems :)
 
 
-## basic check:
-- mysql can by check by command
+***
 
-_$ echo 'show databases;' | mysql_
+## basic check:
+Mysql can be checked with command
+
+`_$ echo 'show databases;' | mysql_`
 
 if you see svoiysh database it's ok :)
 - node-red you can check by going to localhost:1880 in browser
