@@ -36,7 +36,7 @@ You will enter node red web page.
 
 In top right corner you can find menu button (tree horizontal bars) > import
 
-Or pres CRTL + I 
+Or press CRTL + I 
 
 Past json string in to big multi line text entry. If you it’s required select below “current flow” or “new flow” and confirm by pressing 
 
