@@ -3,7 +3,7 @@ It’s really nice to have remote file access set up and working nicely. Every t
 I will explain how to do it using sftp protocal. Sftp is a part of ssh functionality. You need to have: sshd running, know your ip address of oiyshTerminal, port of ssh service, password.
 
 
-In Windowz check https://www.google.com/search?q=sftp+on+windows&oq=sftp+on+windows
+In Windows check https://www.google.com/search?q=sftp+on+windows&oq=sftp+on+windows
 
 In linux it’s super easy using fuse mount or almost all graphical file browsers you can connect to sftp service. In my case its:
 sftp://192.168.43.1:2222/data/data/com.termux/files/home
@@ -21,7 +21,7 @@ Be careful don’t move or delete any files :)
 
 
 ### node red importing flow
-You can make it by entering in web browser adress (in my case its):
+You can make it by entering in web browser address (in my case its):
 http://192.168.43.1:1880/
 
 You will enter node red web page. 
