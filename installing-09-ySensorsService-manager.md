@@ -8,7 +8,7 @@ Less traffic less battery usage.
 
 Manager is responsible for making it running when you use opencpn or check instruments, use autopilot not all the time. 
 
-Node-red is allowing us to listen for connections and this flow is using it. If it see listener or client (instrument panel is on) it starts the service by sending android broadcast message witch start apk ySensorsService.
+Node-red is allowing us to listen for connections on TCP, UDP ports and this flow is using it to trigger flow chine reaction. If it see listener or client (instrument panel is on,laptops is looking for GPS Access Point,...) it starts the ySensorService by sending android broadcast message witch start apk ySensorsService (green icon on bar).
 
 apk can be download from repositorys' "ySensorsService_apk" directory. Newest better :P
 Install it as you will install apk from unknown source.
@@ -319,6 +319,33 @@ In my case it's 192.168.43.1 port 11226
 disable control checsum and Apply
 
 If all went good by starting that opencpn you will start node in node-red and greed icon with ySensorService will pop up in top bar in android device where you have oiyshTerminal. 
+
+- linux command line check
+
+$ nc 192.168.43.1 11226
+
+you will get lines of nmea data. If apk is running you will see:
+`
+
+....
+
+$NRHDM,283,M
+
+$NRXDR,A,12.04,,PTCH,A,-95.81,,ROLL,
+
+$NRHDM,283,M
+
+$NRXDR,A,12.31,,PTCH,A,-95.67,,ROLL,
+
+$NRHDM,282,M
+
+$NRXDR,A,12.83,,PTCH,A,-95.16,,ROLL,
+
+.....
+
+`
+:) Green light you see accelerator data and compass. Look for yss_calibration !
+
 
 Checking flow in node-red is also with some debug information's.
 
