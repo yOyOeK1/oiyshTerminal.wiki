@@ -1,16 +1,16 @@
-It's a flow responsible to turn on or off ySensorsService app on your phone. This apk is responsible for fading all system with position data, temporature what ever you can extract from it.
-We need to focus on GPS, accelerators, magnetometers, speker, wifi, ......
+It's a flow responsible for turning on or off ySensorsService app on your phone. This apk is responsible for feeding the system with position data, temperature or what ever you can extract from host device.
+We need to focus on GPS, accelerators, magnetometers, speaker, wifi, ......
 
-When ySensorsService is running it will give you access to your location and it will send that data to mqtt layer. Then it's process t or not.
-Easy thing to remember if it's running you need to have green icon on your top bar in android. Or in notification that it's using service mode.
+When ySensorsService is running it will give you access to your location and it will send that data to mqtt layer. Then it's processed or not.
+Easy thing to remember if it's running you need to have green icon on your top bar in android or in notifications that it's using service mode.
 When icon is not found it's off.
-Los traffic less battery usage.
+Less traffic less battery usage.
 
 Manager is responsible for making it running when you use opencpn or check instruments, use autopilot not all the time. 
 
 Node-red is allowing us to listen for connections and this flow is using it. If it see listener or client (instrument panel is on) it starts the service by sending android broadcast message witch start apk ySensorsService.
 
-apk can be download from repository "ySensorsService_apk" directory. Newest better :P
+apk can be download from repositorys' "ySensorsService_apk" directory. Newest better :P
 Install it as you will install apk from unknown source.
 
 We need to import json to node-red. In repository "nodeRedAPFlows" is the source of json files. We need to use one ySensorServce manager.json.
