@@ -8,36 +8,37 @@ You will need to have:
 * port of ssh service, 
 * password.
 
+On Windows
+> check https://www.google.com/search?q=sftp+on+windows&oq=sftp+on+windows
 
-On Windows check https://www.google.com/search?q=sftp+on+windows&oq=sftp+on+windows
+**On linux** it’s super easy using fuse mount or with almost all graphical file browsers you can connect to sftp service. 
 
-On linux it’s super easy using fuse mount or with almost all graphical file browsers you can connect to sftp service. 
+> In my case its: `sftp://192.168.43.1:2222/data/data/com.termux/files/home`
 
-In my case its: `sftp://192.168.43.1:2222/data/data/com.termux/files/home`
+**sftp** – is a protocal
 
-> **sftp** – is a protocal
+**192.16.43.1** – is ip address of oiyshTerminal instance (device)
 
-> **192.16.43.1** – is ip address of oiyshTerminal instance (device)
+**2222** – is a port on which sshd is working
 
-> **2222** – is a port on which sshd is working
-
-> **/data/data/com.termux/files/home** – it’s a path where termux home directory is located on your android device. All so known as a $PREFIX in termux shell
+**/data/data/com.termux/files/home** – it’s a path where termux home directory is located on your android device. All so known as a $PREFIX in termux shell
 
 Be careful don’t move or delete any files :)
 
 
 ***
 
-### node red importing flow
-You can make it by entering in web browser address (in my case its):
-http://192.168.43.1:1880/
+### node-RED importing flow
+> You can make it by entering in web browser address (in my case its):
+> `http://192.168.43.1:1880/`
 
-You will enter node red web page. 
+You will enter node-RED web page. 
 
-In top right corner you can find menu button (tree horizontal bars) > import
+> In top right corner you can find menu button (tree horizontal bars) > _Import_ **or** press CRTL + I 
 
-Or press CRTL + I 
+You will see an _Import nodes_ window
 
-Past json string in to big multi line text entry. If you it’s required select below “current flow” or “new flow” and confirm by pressing 
+> Paste json string in to big multi line text entry. 
 
-Import button located lower on right.
+If it’s required select below “current flow” or “new flow” and 
+> confirm by pressing _Import_ button located lower on right.
