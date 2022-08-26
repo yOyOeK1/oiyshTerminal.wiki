@@ -1,24 +1,32 @@
 ### remote file access
 It’s really nice to have remote file access set up and working nicely. Every time when you will want to check something file orientated, upload file, download file you will use remote file access to your oiyshTerminal. 
-I will explain how to do it using sftp protocal. Sftp is a part of ssh functionality. You need to have: sshd running, know your ip address of oiyshTerminal, port of ssh service, password.
+I will explain how to do it using sftp protocal ( Sftp is a part of ssh functionality). 
+
+You will need to have: 
+* sshd running, 
+* know your ip address of oiyshTerminal, 
+* port of ssh service, 
+* password.
 
 
-In Windows check https://www.google.com/search?q=sftp+on+windows&oq=sftp+on+windows
+On Windows check https://www.google.com/search?q=sftp+on+windows&oq=sftp+on+windows
 
-In linux it’s super easy using fuse mount or almost all graphical file browsers you can connect to sftp service. In my case its:
-sftp://192.168.43.1:2222/data/data/com.termux/files/home
+On linux it’s super easy using fuse mount or with almost all graphical file browsers you can connect to sftp service. 
 
+In my case its: `sftp://192.168.43.1:2222/data/data/com.termux/files/home`
 
-sftp – is a protocal
+> **sftp** – is a protocal
 
-192.16.43.1 – is ip address of oiyshTerminal instance (device)
+> **192.16.43.1** – is ip address of oiyshTerminal instance (device)
 
-2222 – is a port on which sshd is working
+> **2222** – is a port on which sshd is working
 
-/data/data/com.termux/files/home – it’s a path where termux home directory is located on your android device. All so known as a $PREFIX in termux shell
+> **/data/data/com.termux/files/home** – it’s a path where termux home directory is located on your android device. All so known as a $PREFIX in termux shell
 
 Be careful don’t move or delete any files :)
 
+
+***
 
 ### node red importing flow
 You can make it by entering in web browser address (in my case its):
