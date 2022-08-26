@@ -320,7 +320,7 @@ Import json to node red as new flow node red json:
         "type": "function",
         "z": "0a5e45f66bde827b",
         "name": "to TempAir",
-        "func": "//$IIXDR,C,19.52,C,TempAir*19\nnode.status({\n   text:\"temp:\"+msg.payload+\"`C\" \n});\nreturn {payload:\"$NRXDR,C,\"+msg.payload+\",C,TempAir,\\r\\n\"};",
+        "func": "//$IIXDR,C,19.52,C,TempAir*19\nnode.status({\n   text:\"temp:\"+msg.payload+\"C\" \n});\nreturn {payload:\"$NRXDR,C,\"+msg.payload+\",C,TempAir,\\r\\n\"};",
         "outputs": 1,
         "noerr": 0,
         "initialize": "",
