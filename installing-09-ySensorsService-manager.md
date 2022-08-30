@@ -13,6 +13,9 @@ Node-red is allowing us to listen for connections on TCP, UDP ports and this flo
 apk can be download from repositorys' "ySensorsService_apk" directory. Newest better :P
 Install it as you will install apk from unknown source.
 
+On remote file access to the device hosting oiyshTerminal you will find or not directory "oiyshTerminal" if not download or put it there.
+address ~/oiyshTerminal/ySensorsService/sh4Production/ will have lot of *.sh files. You need to put them in ~/ySS. So at the end you will have executable shell file script files by executing command ~/ySS/shStartService.sh what will start ySensorService in background mode. It will emit broadcast message to apk to tell it to start part of apk.
+
 We need to import json to node-red. In repository "nodeRedAPFlows" is the source of json files. We need to use one ySensorServce manager.json.
 
 It content import to node-red import flow process.
