@@ -53,6 +53,10 @@ Depending on the functionalities you might need some jellybean parts e.g.
 
 Most of them are extremely cheap ( couple of $) or can be salvaged from things you already have. More details in particular use case descriptions.
 
+### Some examples and videos of use cases
+* on youtube https://www.youtube.com/results?search_query=oiyshTerminal
+* on SV Oiysh channel https://www.youtube.com/channel/UCpDQ14k0TTfaVNzuUohUmxg
+
 ### Can help
 Contact me or buy us a coffe :) https://ko-fi.com/svoiysh
 
