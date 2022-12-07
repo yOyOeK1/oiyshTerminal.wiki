@@ -29,9 +29,9 @@ You can find detailed installation information on respective wiki pages ( 'one-c
 * termux - linux shell provider for android.
 * termux:api - gate to some device information.
 * mqtt - communication layer for IoT devices (mosquitto)
-* mysql - data base storage place. Store long term data for graphana or different analysis.
-* nodeRed - :) graphical base programming / logic creator / data processing
-* graphana - graphical base analysis service
+* mysql - data base storage place. Store long term data for grafana or different analysis.
+* nodeRed - :) grafical base programming / logic creator / data processing
+* grafana - grafical base analysis service
 * cMqtt2Mysql - service running in background creating a bridge from mqtt to mysql. Stores traffic from mqtt layer to database.
  
 ## Hardware 
