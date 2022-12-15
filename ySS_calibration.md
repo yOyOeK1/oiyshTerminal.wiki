@@ -16,6 +16,7 @@ Creating new page is easy. It's a meter of drawing it in svg and use functions f
 
 ![](https://github.com/yOyOeK1/oiyshTerminal/blob/main/ySS_calibration/screenShots/shader_invert_redBlack.png?raw=true)
 
-
+![](https://github.com/yOyOeK1/oiyshTerminal/blob/main/ySS_calibration/screenShots/ilooNav_withJQMobile.png?raw=true)
+now coming with jquery mobile. So finger size of all buttons :) yeeee :)
 
 More fun coming soon .... 
