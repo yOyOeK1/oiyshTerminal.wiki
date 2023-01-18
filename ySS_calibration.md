@@ -7,7 +7,13 @@ As it is you can find many examples and pages with instruments.
 Creating new page is easy. It's a meter of drawing it in svg and use functions found in testFunc page. Binding events comming from node-red to svg element is a meter of one line of code.
 
 
+
+link for to more in depth description: [Developers / programers / hackers version.](https://github.com/yOyOeK1/oiyshTerminal/blob/main/ySS_calibration/README.md)
+
+
+
 ### Screenshots
+
 ![](https://github.com/yOyOeK1/oiyshTerminal/blob/main/ySS_calibration/screenShots/autopilotAndOpencpnRMB.png?raw=true)
 
 ![](https://github.com/yOyOeK1/oiyshTerminal/blob/main/ySS_calibration/screenShots/basicSailing.png?raw=true)
