@@ -1,5 +1,14 @@
 
 
+## Depends:
+
+#Depends:
+jq
+[otdm-tools](./otdm-tools.md)
+
+---
+        
+
 ### Automatic information from  otdm-mqtt-installer-dummy .deb/control
 
 Package:otdm-mqtt-installer-dummy

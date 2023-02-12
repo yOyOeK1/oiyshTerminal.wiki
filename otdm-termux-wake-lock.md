@@ -1,5 +1,12 @@
 
 
+## Depends:
+
+[otdm-tools](./otdm-tools.md)
+
+---
+        
+
 ### Automatic information from  otdm-termux-wake-lock .deb/control
 
 Package: otdm-termux-wake-lock

@@ -1,5 +1,15 @@
 
 
+## Depends:
+
+#Depends:
+jq
+[otdm-tools](./otdm-tools.md)
+mosquitto
+
+---
+        
+
 ### Automatic information from  otdm-mqtt-installer .deb/control
 
 Package:otdm-mqtt-installer

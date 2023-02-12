@@ -1,5 +1,14 @@
 
 
+## Depends:
+
+#Depends:
+jq
+[otdm-tools](./otdm-tools.md)
+
+---
+        
+
 ### Automatic information from  otdm-mrepo .deb/control
 
 Package:otdm-mrepo

@@ -1,5 +1,20 @@
 
 
+## Depends:
+
+jq
+python
+(>=3.0)
+python3
+#Pre-Depends:
+[otdm-installer](./otdm-installer.md)
+(>=0.1)
+[otdm-installer-dummy](./otdm-installer-dummy.md)
+(>=0.1)
+
+---
+        
+
 ### Automatic information from  otdm-tools .deb/control
 
 Package:otdm-tools

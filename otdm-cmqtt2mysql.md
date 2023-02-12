@@ -1,5 +1,20 @@
 
 
+## Depends:
+
+#Depends:
+jq
+[otdm-installer](./otdm-installer.md)
+(>=0.1)
+[otdm-installer-dummy](./otdm-installer-dummy.md)
+[otdm-db-init](./otdm-db-init.md)
+[otdm-db-init-dummy](./otdm-db-init-dummy.md)
+libmysqlclient-dev
+libmosquitto-dev
+
+---
+        
+
 ### Automatic information from  otdm-cmqtt2mysql .deb/control
 
 Package:otdm-cmqtt2mysql

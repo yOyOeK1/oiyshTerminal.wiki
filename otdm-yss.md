@@ -491,6 +491,14 @@ yoyoek1
 
 ***
 
+## Depends:
+
+cowsay
+[otdm-nrf-yss](./otdm-nrf-yss.md)
+
+---
+        
+
 ### Automatic information from  otdm-yss .deb/control
 
 Package: otdm-yss

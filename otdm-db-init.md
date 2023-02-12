@@ -1,5 +1,15 @@
 
 
+## Depends:
+
+[otdm-tools](./otdm-tools.md)
+mariadb-static
+mariadb-server
+mariadb
+
+---
+        
+
 ### Automatic information from  otdm-db-init .deb/control
 
 Package:otdm-db-init

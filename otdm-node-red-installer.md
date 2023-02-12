@@ -1,5 +1,15 @@
 
 
+## Depends:
+
+nodejs-lts
+nodejs
+[otdm-tools](./otdm-tools.md)
+wget
+
+---
+        
+
 ### Automatic information from  otdm-node-red-installer .deb/control
 
 Package:otdm-node-red-installer

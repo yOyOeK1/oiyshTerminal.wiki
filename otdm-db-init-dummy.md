@@ -1,5 +1,14 @@
 
 
+## Depends:
+
+#Depends:
+jq
+[otdm-tools](./otdm-tools.md)
+
+---
+        
+
 ### Automatic information from  otdm-db-init-dummy .deb/control
 
 Package:otdm-db-init-dummy
