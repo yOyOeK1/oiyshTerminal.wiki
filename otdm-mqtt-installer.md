@@ -10,7 +10,7 @@ Then after installation it will try to set it up to mache settings in
 
 ## Depends:
 
-[otdm-tools](./otdm-tools.md)
+[otdm-tools](./otdm-tools)
 mosquitto
 
 ---

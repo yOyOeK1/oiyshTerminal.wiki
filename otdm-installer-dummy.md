@@ -10,9 +10,9 @@ This package is for system that are not termux.
 ## Depends:
 
 #Pre-Depends:
-[otdm-installer](./otdm-installer.md)
+[otdm-installer](./otdm-installer)
 (>=0.1)
-[otdm-installer-dummy](./otdm-installer-dummy.md)
+[otdm-installer-dummy](./otdm-installer-dummy)
 (>=0.1)
 python
 (>=3.0)

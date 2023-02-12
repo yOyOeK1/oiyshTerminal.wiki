@@ -11,7 +11,7 @@ all stuff needed by basic oiyshTerminal installation.
 
 nodejs-lts
 nodejs
-[otdm-tools](./otdm-tools.md)
+[otdm-tools](./otdm-tools)
 wget
 
 ---

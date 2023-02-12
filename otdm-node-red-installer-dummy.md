@@ -9,7 +9,7 @@ This package is for system that are not termux. Or you want to make installation
 
 ## Depends:
 
-[otdm-tools](./otdm-tools.md)
+[otdm-tools](./otdm-tools)
 
 ---
         

@@ -9,7 +9,7 @@ set it up as it's in .otdm/config.json section mysql
 
 ## Depends:
 
-[otdm-tools](./otdm-tools.md)
+[otdm-tools](./otdm-tools)
 mariadb-static
 mariadb-server
 mariadb

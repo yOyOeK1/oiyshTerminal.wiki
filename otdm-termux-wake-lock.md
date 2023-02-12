@@ -9,7 +9,7 @@ Every time when it's on it will run termux-wake-lock from .bashrc
 
 ## Depends:
 
-[otdm-tools](./otdm-tools.md)
+[otdm-tools](./otdm-tools)
 
 ---
         

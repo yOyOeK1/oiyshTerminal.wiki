@@ -494,7 +494,7 @@ yoyoek1
 ## Depends:
 
 cowsay
-[otdm-nrf-yss](./otdm-nrf-yss.md)
+[otdm-nrf-yss](./otdm-nrf-yss)
 
 ---
         

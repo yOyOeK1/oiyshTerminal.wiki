@@ -14,8 +14,8 @@ A bridge from mqtt to mysql for storing. Implemented in C it's fast. Have option
 
 ## Depends:
 
-[otdm-db-init](./otdm-db-init.md)
-[otdm-db-init-dummy](./otdm-db-init-dummy.md)
+[otdm-db-init](./otdm-db-init)
+[otdm-db-init-dummy](./otdm-db-init-dummy)
 libmysqlclient-dev
 libmosquitto-dev
 
