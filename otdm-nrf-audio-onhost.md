@@ -1,4 +1,16 @@
 
+Flow in Node-RED
+
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-nrf-audio-onhost/data/data/com.termux/files/home/.otdm/nrf-audio-onhost/flow.png)
+
+
+
+## Installation / uninstall
+
+This is handle by dpkg / otdm system. If you have it in flows it will tell you that. If you modify it it will not remove it.
+
+---
+        
 
 ### Automatic information from  otdm-nrf-audio-onhost .deb/control
 
