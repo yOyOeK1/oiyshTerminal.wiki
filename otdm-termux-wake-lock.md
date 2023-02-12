@@ -6,10 +6,14 @@
 
 ---
         
-otdm-termux-wake-lock
+# otdm-termux-wake-lock
 
 Sets wake-lock in .bashrc so app have a chance to try to work in background.
 Every time when it's on it will run termux-wake-lock from .bashrc
+
+
+
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-termux-wake-lock/data/data/com.termux/files/home/.otdm/termux-wake-lock/onTermuxInNotification.png)
 
 ---
         
