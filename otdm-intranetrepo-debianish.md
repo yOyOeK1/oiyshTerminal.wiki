@@ -1,4 +1,10 @@
 
+otdm-intranetrepo-ubuntu
+
+Adds repository for apt / dpkg systems at http://192.168.43.220:8081/
+
+---
+          
 
 ### Automatic information from  otdm-intranetrepo-debianish .deb/control
 
@@ -17,3 +23,10 @@ Maintainer: Bartlomiej Ceglik <yoyoek@wp.pl>
 Homepage: https://github.com/yOyOeK1/oiyshTerminal
 
 Description: Only for debianish like systems. Add otdm repository to http://192.168.43.220:8081/.
+
+## CHANGELOG
+
+dpkg (0.1)
+  [ B.Ceglik ]
+  * adds repository to github for apt tools
+  -- B.Ceglik <yoyoek@wp.pl  22-12-25

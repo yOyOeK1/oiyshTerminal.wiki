@@ -23,3 +23,12 @@ Description: Node-red flow for playing in binary full hour.
   1 - bell in [1]
 
   2 - bells is [0]
+
+## CHANGELOG
+
+dpkg (0.1.0) unstable; urgency=low
+
+  [ B.Ceglik ]
+  * first version
+
+  -- B.Ceglik <yoyoek@wp.pl  23-02-12

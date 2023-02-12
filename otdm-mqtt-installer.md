@@ -1,9 +1,15 @@
 
+otdm-mqtt-installer
+
+It will install if not installed in the system mosquitto and mosquitto-clients.
+Then after installation it will try to set it up to mache settings in
+.otdm/config.json
+
+---
+          
 
 ## Depends:
 
-#Depends:
-jq
 [otdm-tools](./otdm-tools.md)
 mosquitto
 
@@ -35,3 +41,11 @@ Homepage: https://github.com/yOyOeK1/oiyshTerminal
 X-Otdm: abc,cba,aaa,cc,{'ala':['kot','papuga']}
 
 Description: It will install if not installed then setup mqtt to work with oiyshTerminal ecosystem
+
+## CHANGELOG
+
+dpkg (0.1)
+  [ B.Ceglik ]
+  * installs on termux
+  * installs end setup mosquittos service
+  -- B.Ceglik <yoyoek@wp.pl  22-12-25

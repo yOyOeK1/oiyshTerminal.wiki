@@ -25,3 +25,12 @@ Description: Node-red flow for playing sound / mp3 on host device.
   It need to be full path of a mp3 file to play.
 
   .wav files are coming from alsa big thenks for there job!
+
+## CHANGELOG
+
+dpkg (0.1.0) unstable; urgency=low
+
+  [ B.Ceglik ]
+  * first version
+
+  -- B.Ceglik <yoyoek@wp.pl  23-02-12

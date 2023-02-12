@@ -2,11 +2,6 @@
 
 ## Depends:
 
-#Depends:
-jq
-[otdm-installer](./otdm-installer.md)
-(>=0.1)
-[otdm-installer-dummy](./otdm-installer-dummy.md)
 [otdm-db-init](./otdm-db-init.md)
 [otdm-db-init-dummy](./otdm-db-init-dummy.md)
 libmysqlclient-dev
@@ -40,3 +35,16 @@ Tag: oiyshTerminal, otdm, mysql, mqtt
 Homepage: https://github.com/yOyOeK1/oiyshTerminal/otdm-cmqtt2mysql
 
 Description: Connection app to connect data from mqtt 2 mysql.
+
+## CHANGELOG
+
+
+
+dpkg (0.1.1) unstable; urgency=low
+
+  [ B.Ceglik ]
+  *  first .deb version release...
+    [] ubuntu
+    [] termux
+
+  -- B.Ceglik <yoyoek@wp.pl  23-02-01

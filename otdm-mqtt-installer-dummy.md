@@ -1,9 +1,15 @@
 
+otdm-mqtt-installer-dummy
+
+It's a path to break a tool list dependency.
+It imitates mqtt is ok and its as it's in config file
+This package is for system that are not termux. Or you want to make installation manualy?
+
+---
+          
 
 ## Depends:
 
-#Depends:
-jq
 [otdm-tools](./otdm-tools.md)
 
 ---
@@ -36,3 +42,10 @@ Description: It's a dummy package to break a tool of dependencis
 	NICE !
 
 	it asums you have mqtt broker runing at setting as in config.json
+
+## CHANGELOG
+
+dpkg (0.1)
+  [ B.Ceglik ]
+  * realease to break dependensy tool chain on system not termux based. Can use it on ubuntu. Then you can use all rest of otdm- if you have used element.
+  -- B.Ceglik <yoyoek@wp.pl  22-12-25

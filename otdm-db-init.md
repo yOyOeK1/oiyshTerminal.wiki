@@ -1,4 +1,11 @@
 
+otdm-db-init
+
+It will install if not installed in the system mariadb or mysql. Then it will
+set it up as it's in .otdm/config.json section mysql
+
+---
+          
 
 ## Depends:
 
@@ -33,3 +40,11 @@ Homepage: https://github.com/yOyOeK1/oiyshTerminal
 Description: It will install if not installed then setup mariadb or mysql
 
   ass it's settup in .otdm/config.json in section .mysql
+
+## CHANGELOG
+
+dpkg (0.1)
+  [ B.Ceglik ]
+  * installs on termux
+  * installs end setup mariadb or mysql service
+  -- B.Ceglik <yoyoek@wp.pl  22-12-25

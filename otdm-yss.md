@@ -518,3 +518,12 @@ Maintainer: yoyoek@wp.pl
 Homepage: https://github.com/yOyOeK1/oiyshTerminal/ySS_calibration
 
 Description: ySS base package. In otdm family.
+
+## CHANGELOG
+
+dpkg (0.1.0) unstable; urgency=low
+
+  [ B.Ceglik ]
+  * first version
+
+  -- B.Ceglik <yoyoek@wp.pl  23-02-09
