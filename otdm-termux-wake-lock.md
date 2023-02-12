@@ -14,29 +14,6 @@ Every time when it's on it will run termux-wake-lock from .bashrc
 ---
         
 
----
-## otdm family:
-      
-[otdm-cmqtt2mysql](./otdm-cmqtt2mysql) 
-[otdm-db-init](./otdm-db-init) 
-[otdm-db-init-dummy](./otdm-db-init-dummy) 
-[otdm-grafana-ds-MySql](./otdm-grafana-ds-MySql) 
-[otdm-installer-dummy](./otdm-installer-dummy) 
-[otdm-intranetrepo-debianish](./otdm-intranetrepo-debianish) 
-[otdm-intranetrepo-termux](./otdm-intranetrepo-termux) 
-[otdm-mqtt-installer](./otdm-mqtt-installer) 
-[otdm-mqtt-installer-dummy](./otdm-mqtt-installer-dummy) 
-[otdm-mrepo](./otdm-mrepo) 
-[otdm-termux-wake-lock](./otdm-termux-wake-lock) 
-[otdm-node-red-installer](./otdm-node-red-installer) 
-[otdm-node-red-installer-dummy](./otdm-node-red-installer-dummy) 
-[otdm-nrf-yss](./otdm-nrf-yss) 
-[otdm-nrf-ot-test](./otdm-nrf-ot-test) 
-[otdm-nrf-audio-onhost](./otdm-nrf-audio-onhost) 
-[otdm-nrf-hhbell-binary](./otdm-nrf-hhbell-binary) 
-[otdm-yss](./otdm-yss) 
-[otdm-tools](./otdm-tools) 
-
 ### Automatic information from  otdm-termux-wake-lock .deb/control
 
 Package: otdm-termux-wake-lock
@@ -63,3 +40,8 @@ dpkg (0.1)
   [ B.Ceglik ]
   * realease
   -- B.Ceglik <yoyoek@wp.pl  23-02-12
+
+    ---
+    ## otdm family:
+    
+[otdm-cmqtt2mysql](./otdm-cmqtt2mysql)  [otdm-db-init](./otdm-db-init)  [otdm-db-init-dummy](./otdm-db-init-dummy)  [otdm-grafana-ds-MySql](./otdm-grafana-ds-MySql)  [otdm-installer-dummy](./otdm-installer-dummy)  [otdm-intranetrepo-debianish](./otdm-intranetrepo-debianish)  [otdm-intranetrepo-termux](./otdm-intranetrepo-termux)  [otdm-mqtt-installer](./otdm-mqtt-installer)  [otdm-mqtt-installer-dummy](./otdm-mqtt-installer-dummy)  [otdm-mrepo](./otdm-mrepo)  [otdm-termux-wake-lock](./otdm-termux-wake-lock)  [otdm-node-red-installer](./otdm-node-red-installer)  [otdm-node-red-installer-dummy](./otdm-node-red-installer-dummy)  [otdm-nrf-yss](./otdm-nrf-yss)  [otdm-nrf-ot-test](./otdm-nrf-ot-test)  [otdm-nrf-audio-onhost](./otdm-nrf-audio-onhost)  [otdm-nrf-hhbell-binary](./otdm-nrf-hhbell-binary)  [otdm-yss](./otdm-yss)  [otdm-tools](./otdm-tools)  
