@@ -4,7 +4,7 @@
 
 It gives you access to librarys: three.js, jquery, jquery mobile, d3.js, svg.js, websocket, rapheal, ml5, ..... It will be a base to start with your site for your need. It's now coming with some examples. But nothing is obligatory :) You can fill free to edit any section of the project and if you create something cool share with all of as!
 
-![yss menu open](https://github.com/yOyOeK1/oiyshTerminal/ySS_calibration/screenShots/ilooNav_withJQMobile.png)
+![yss menu open](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/screenShots/ilooNav_withJQMobile.png)
 
 # Table of Contents
 
@@ -232,7 +232,7 @@ You need to add your stuff in coresponding sections. In future there will be a p
 
 **examples:** ./s_testFunctsPage.js or ./s_basicSailPage.js
 
-![yss basic sail page](https://github.com/yOyOeK1/oiyshTerminal/ySS_calibration/screenShots/basicSailing_newMenu.png)
+![yss basic sail page](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/screenShots/basicSailing_newMenu.png)
 
 This is a s_basicSailPage.js it is a .svg page example.
 
@@ -242,7 +242,7 @@ This is a s_basicSailPage.js it is a .svg page example.
 
 **examples:** ./s_illoNav3D.js or ./s_3dCompass1.js
 
-![yss iloo nav 3d page](https://github.com/yOyOeK1/oiyshTerminal/ySS_calibration/screenShots/ilooNav3D_ver0.1.png)
+![yss iloo nav 3d page](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/screenShots/ilooNav3D_ver0.1.png)
 
 This is a s_threeTestPage.js it is a Three.js page example.
 
