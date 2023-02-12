@@ -4,7 +4,7 @@ otdm-intranetrepo-ubuntu
 Adds repository for apt / dpkg systems at http://192.168.43.220:8081/
 
 ---
-          
+        
 
 ### Automatic information from  otdm-intranetrepo-debianish .deb/control
 

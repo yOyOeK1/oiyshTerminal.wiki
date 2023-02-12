@@ -1,16 +1,16 @@
 
+
+## Depends:
+
+[otdm-tools](./otdm-tools)
+
+---
+        
 otdm-mqtt-installer-dummy
 
 It's a path to break a tool list dependency.
 It imitates mqtt is ok and its as it's in config file
 This package is for system that are not termux. Or you want to make installation manualy?
-
----
-          
-
-## Depends:
-
-[otdm-tools](./otdm-tools)
 
 ---
         

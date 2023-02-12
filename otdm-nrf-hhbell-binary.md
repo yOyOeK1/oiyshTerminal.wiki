@@ -1,4 +1,10 @@
 
+Flow in Node-RED
+
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-nrf-hhbell-binary/data/data/com.termux/files/home/.otdm/nrf-hhbell-binary/flow.png)
+
+---
+        
 
 ### Automatic information from  otdm-nrf-hhbell-binary .deb/control
 

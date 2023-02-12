@@ -1,4 +1,19 @@
 
+
+## Depends:
+
+jq
+python
+(>=3.0)
+python3
+#Pre-Depends:
+[otdm-installer](./otdm-installer)
+(>=0.1)
+[otdm-installer-dummy](./otdm-installer-dummy)
+(>=0.1)
+
+---
+        
 # otdm-tools
 
 With grate power comse grate responsibility. It's a power user tool.
@@ -183,23 +198,8 @@ In action: https://www.youtube.com/watch?v=7Kc2dpNmxh4
   dpkg -c otdm-tools*
 
 ---
-          
+        
 Directory where backups will appear...
-
----
-          
-
-## Depends:
-
-jq
-python
-(>=3.0)
-python3
-#Pre-Depends:
-[otdm-installer](./otdm-installer)
-(>=0.1)
-[otdm-installer-dummy](./otdm-installer-dummy)
-(>=0.1)
 
 ---
         

@@ -1,11 +1,4 @@
 
-otdm-node-red-installer
-
-Installer for Node-red on debianish operating systems. It will install nodejs and
-all stuff needed by basic oiyshTerminal installation.
-
----
-          
 
 ## Depends:
 
@@ -13,6 +6,13 @@ nodejs-lts
 nodejs
 [otdm-tools](./otdm-tools)
 wget
+
+---
+        
+otdm-node-red-installer
+
+Installer for Node-red on debianish operating systems. It will install nodejs and
+all stuff needed by basic oiyshTerminal installation.
 
 ---
         

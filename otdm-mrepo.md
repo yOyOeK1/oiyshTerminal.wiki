@@ -1,14 +1,14 @@
 
-otdm-mrepo
-
-Adds main git hub oiyshTerminal repository for apt / dpkg systems.
-
----
-          
 
 ## Depends:
 
 [otdm-tools](./otdm-tools)
+
+---
+        
+otdm-mrepo
+
+Adds main git hub oiyshTerminal repository for apt / dpkg systems.
 
 ---
         

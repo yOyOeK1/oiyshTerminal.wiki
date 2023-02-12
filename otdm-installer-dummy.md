@@ -1,11 +1,4 @@
 
-otdm-installer-dummy
-
-It's a path to break a tool list dependency. 
-This package is for system that are not termux.
-
----
-          
 
 ## Depends:
 
@@ -17,6 +10,13 @@ This package is for system that are not termux.
 python
 (>=3.0)
 python3
+
+---
+        
+otdm-installer-dummy
+
+It's a path to break a tool list dependency. 
+This package is for system that are not termux.
 
 ---
         

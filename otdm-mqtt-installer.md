@@ -1,17 +1,17 @@
 
-otdm-mqtt-installer
-
-It will install if not installed in the system mosquitto and mosquitto-clients.
-Then after installation it will try to set it up to mache settings in
-.otdm/config.json
-
----
-          
 
 ## Depends:
 
 [otdm-tools](./otdm-tools)
 mosquitto
+
+---
+        
+otdm-mqtt-installer
+
+It will install if not installed in the system mosquitto and mosquitto-clients.
+Then after installation it will try to set it up to mache settings in
+.otdm/config.json
 
 ---
         

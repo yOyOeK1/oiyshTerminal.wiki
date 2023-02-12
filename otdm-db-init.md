@@ -1,11 +1,4 @@
 
-otdm-db-init
-
-It will install if not installed in the system mariadb or mysql. Then it will
-set it up as it's in .otdm/config.json section mysql
-
----
-          
 
 ## Depends:
 
@@ -13,6 +6,13 @@ set it up as it's in .otdm/config.json section mysql
 mariadb-static
 mariadb-server
 mariadb
+
+---
+        
+otdm-db-init
+
+It will install if not installed in the system mariadb or mysql. Then it will
+set it up as it's in .otdm/config.json section mysql
 
 ---
         
