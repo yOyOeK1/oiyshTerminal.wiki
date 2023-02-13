@@ -1,16 +1,40 @@
 ## Legend:
 
-[- -Below is the definition what will be loaded. It's a temporary solution.](#-Below-is-the-definition-what-will-be-loaded-It's-a-temporary-solution)
+[- What is in it ?](#What-is-in-it-?)
 
-[- -Branching a site.](#-Branching-a-site)
+[- Table of Contents](#Table-of-Contents)
 
-[- -Sites manager.](#-Sites-manager)
+[- Introduction](#Introduction)
+
+[- Master plan](#Master-plan)
+
+[- Below is the definition what will be loaded. It's a temporary solution.](#Below-is-the-definition-what-will-be-loaded-It's-a-temporary-solution)
+
+[- Branching a site.](#Branching-a-site)
+
+[- Sites manager.](#Sites-manager)
+
+[- Instalation (stand alone)](#Instalation-(stand-alone))
 
 [- Requirements](#Requirements)
 
 [- Instalation steps](#Instalation-steps)
 
+[- yss panel Prototype](#yss-panel-Prototype)
+
+[- On top off .svg files](#On-top-off-svg-files)
+
+[- On top off Three.js](#On-top-off-Threejs)
+
 [- Functions / methodes of t4y](#Functions--methodes-of-t4y)
+
+[- TODO](#TODO)
+
+[- NOTES](#NOTES)
+
+[- CHANGELOG](#CHANGELOG)
+
+[- BENCHTABLE](#BENCHTABLE)
 
 [- Depends](#Depends)
 
