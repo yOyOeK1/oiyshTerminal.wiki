@@ -1,6 +1,6 @@
 ## Legend:
 
-[- info from deb package](#Automatic information from otdm-node-red-installer .deb/control)
+[- info from deb package](#Automatic-information-from-otdm-node-red-installer-.deb-control)
 
 [- Depends](#Depends)
 

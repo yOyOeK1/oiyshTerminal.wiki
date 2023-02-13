@@ -1,14 +1,16 @@
 ## Legend:
 
-[- info from deb package](#Automatic information from otdm-tools .deb/control)
+[- info from deb package](#Automatic-information-from-otdm-tools-.deb-control)
 
 [- Depends](#Depends)
 
-[- Why I need it?](#Why I need it?)
+[- otdm-tools](#otdm-tools)
 
-[- Idea of otdmDriverProto.py](#Idea of otdmDriverProto.py)
+[- Why I need it?](#Why-I-need-it?)
 
-[- Examples of using it](#Examples of using it)
+[- Idea of otdmDriverProto.py](#Idea-of-otdmDriverProto.py)
+
+[- Examples of using it](#Examples-of-using-it)
 
 [- CHANGELOG](#CHANGELOG)
 
