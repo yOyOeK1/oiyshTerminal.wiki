@@ -7,6 +7,8 @@ It handle platform difference debian use mplayer, aplay
 
 Termux termux-media-player
 
+
+
 Flow in Node-RED
 
 ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-nrf-audio-onhost/data/data/com.termux/files/home/.otdm/nrf-audio-onhost/flow.png)
