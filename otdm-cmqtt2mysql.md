@@ -1,6 +1,6 @@
 ## Legend:
 
-[- info from deb package](#Automatic-information-from-otdm-cmqtt2mysql-deb-control)
+[- info from deb package](#Automatic-information-from-otdm-cmqtt2mysql-debcontrol)
 
 [- Depends](#Depends)
 

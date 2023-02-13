@@ -1,6 +1,6 @@
 ## Legend:
 
-[- info from deb package](#Automatic-information-from-otdm-tools-deb-control)
+[- info from deb package](#Automatic-information-from-otdm-tools-debcontrol)
 
 [- Depends](#Depends)
 

@@ -10,7 +10,7 @@
 
 [- Instalation steps](#Instalation-steps)
 
-[- Functions / methodes of t4y](#Functions---methodes-of-t4y)
+[- Functions / methodes of t4y](#Functions-methodes-of-t4y)
 
 [- Depends](#Depends)
 

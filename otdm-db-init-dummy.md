@@ -1,6 +1,6 @@
 ## Legend:
 
-[- info from deb package](#Automatic-information-from-otdm-db-init-dummy-deb-control)
+[- info from deb package](#Automatic-information-from-otdm-db-init-dummy-debcontrol)
 
 [- Depends](#Depends)
 
