@@ -10,7 +10,7 @@
 
 ## otdm-cmqtt2mysql
 
- . . - [info from deb package](#Automatic-information-from-otdm-cmqtt2mysql-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-cmqtt2mysql-debcontrol)
 
  . - [Depends](otdm-cmqtt2mysql#Depends)
 
@@ -24,7 +24,7 @@
 
 ## otdm-db-init
 
- . . - [info from deb package](#Automatic-information-from-otdm-db-init-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-db-init-debcontrol)
 
  . - [Depends](otdm-db-init#Depends)
 
@@ -36,7 +36,7 @@
 
 ## otdm-db-init-dummy
 
- . . - [info from deb package](#Automatic-information-from-otdm-db-init-dummy-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-db-init-dummy-debcontrol)
 
  . - [Depends](otdm-db-init-dummy#Depends)
 
@@ -48,7 +48,7 @@
 
 ## otdm-grafana-ds-MySql
 
- . . - [info from deb package](#Automatic-information-from-otdm-grafana-ds-MySql-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-grafana-ds-MySql-debcontrol)
 
  . - [CHANGELOG](otdm-grafana-ds-MySql#CHANGELOG)
 
@@ -58,7 +58,7 @@
 
 ## otdm-installer-dummy
 
- . . - [info from deb package](#Automatic-information-from-otdm-installer-dummy-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-installer-dummy-debcontrol)
 
  . - [Depends](otdm-installer-dummy#Depends)
 
@@ -70,7 +70,7 @@
 
 ## otdm-intranetrepo-debianish
 
- . . - [info from deb package](#Automatic-information-from-otdm-intranetrepo-debianish-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-intranetrepo-debianish-debcontrol)
 
  . - [CHANGELOG](otdm-intranetrepo-debianish#CHANGELOG)
 
@@ -80,7 +80,7 @@
 
 ## otdm-intranetrepo-termux
 
- . . - [info from deb package](#Automatic-information-from-otdm-intranetrepo-termux-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-intranetrepo-termux-debcontrol)
 
  . - [CHANGELOG](otdm-intranetrepo-termux#CHANGELOG)
 
@@ -90,7 +90,7 @@
 
 ## otdm-mqtt-installer
 
- . . - [info from deb package](#Automatic-information-from-otdm-mqtt-installer-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-mqtt-installer-debcontrol)
 
  . - [Depends](otdm-mqtt-installer#Depends)
 
@@ -104,7 +104,7 @@
 
 ## otdm-mqtt-installer-dummy
 
- . . - [info from deb package](#Automatic-information-from-otdm-mqtt-installer-dummy-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-mqtt-installer-dummy-debcontrol)
 
  . - [Depends](otdm-mqtt-installer-dummy#Depends)
 
@@ -116,7 +116,7 @@
 
 ## otdm-mrepo
 
- . . - [info from deb package](#Automatic-information-from-otdm-mrepo-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-mrepo-debcontrol)
 
  . - [Depends](otdm-mrepo#Depends)
 
@@ -128,7 +128,7 @@
 
 ## otdm-termux-wake-lock
 
- . . - [info from deb package](#Automatic-information-from-otdm-termux-wake-lock-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-termux-wake-lock-debcontrol)
 
  . - [Depends](otdm-termux-wake-lock#Depends)
 
@@ -142,7 +142,7 @@
 
 ## otdm-node-red-installer
 
- . . - [info from deb package](#Automatic-information-from-otdm-node-red-installer-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-node-red-installer-debcontrol)
 
  . - [Depends](otdm-node-red-installer#Depends)
 
@@ -154,7 +154,7 @@
 
 ## otdm-node-red-installer-dummy
 
- . . - [info from deb package](#Automatic-information-from-otdm-node-red-installer-dummy-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-node-red-installer-dummy-debcontrol)
 
  . - [Depends](otdm-node-red-installer-dummy#Depends)
 
@@ -166,7 +166,7 @@
 
 ## otdm-nrf-yss
 
- . . - [info from deb package](#Automatic-information-from-otdm-nrf-yss-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-nrf-yss-debcontrol)
 
 - [yss-nrf-yss](otdm-nrf-yss#yss-nrf-yss)
 
@@ -180,7 +180,7 @@
 
 ## otdm-nrf-ot-test
 
- . . - [info from deb package](#Automatic-information-from-otdm-nrf-ot-test-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-nrf-ot-test-debcontrol)
 
 - [otdm-nrf-ot-test](otdm-nrf-ot-test#otdm-nrf-ot-test)
 
@@ -194,7 +194,7 @@
 
 ## otdm-nrf-audio-onhost
 
- . . - [info from deb package](#Automatic-information-from-otdm-nrf-audio-onhost-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-nrf-audio-onhost-debcontrol)
 
 - [otdm-nrf-audio-onhost](otdm-nrf-audio-onhost#otdm-nrf-audio-onhost)
 
@@ -208,7 +208,7 @@
 
 ## otdm-nrf-hhbell-binary
 
- . . - [info from deb package](#Automatic-information-from-otdm-nrf-hhbell-binary-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-nrf-hhbell-binary-debcontrol)
 
  . - [Installation / uninstall](otdm-nrf-hhbell-binary#Installation--uninstall)
 
@@ -220,7 +220,7 @@
 
 ## otdm-yss
 
- . . - [info from deb package](#Automatic-information-from-otdm-yss-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-yss-debcontrol)
 
 - [What is in it ?](otdm-yss#What-is-in-it-)
 
@@ -364,7 +364,7 @@
 
 ## otdm-tools
 
- . . - [info from deb package](#Automatic-information-from-otdm-tools-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-tools-debcontrol)
 
  . - [Depends](otdm-tools#Depends)
 
@@ -385,4 +385,4 @@
 
 
 ---
-generated: Mon 13 Feb 2023 03:45:09 PM EST
+generated: Mon 13 Feb 2023 03:49:09 PM EST

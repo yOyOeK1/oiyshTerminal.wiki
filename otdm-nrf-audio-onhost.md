@@ -1,6 +1,6 @@
 ## Legend:
 
- . . - [info from deb package](#Automatic-information-from-otdm-nrf-audio-onhost-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-nrf-audio-onhost-debcontrol)
 
 - [otdm-nrf-audio-onhost](otdm-nrf-audio-onhost#otdm-nrf-audio-onhost)
 

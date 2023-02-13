@@ -1,6 +1,6 @@
 ## Legend:
 
- . . - [info from deb package](#Automatic-information-from-otdm-yss-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-yss-debcontrol)
 
 - [What is in it ?](otdm-yss#What-is-in-it-)
 

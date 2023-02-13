@@ -1,6 +1,6 @@
 ## Legend:
 
- . . - [info from deb package](#Automatic-information-from-otdm-nrf-hhbell-binary-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-nrf-hhbell-binary-debcontrol)
 
  . - [Installation / uninstall](otdm-nrf-hhbell-binary#Installation--uninstall)
 

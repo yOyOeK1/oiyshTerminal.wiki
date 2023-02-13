@@ -1,6 +1,6 @@
 ## Legend:
 
- . . - [info from deb package](#Automatic-information-from-otdm-grafana-ds-MySql-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-grafana-ds-MySql-debcontrol)
 
  . - [CHANGELOG](otdm-grafana-ds-MySql#CHANGELOG)
 

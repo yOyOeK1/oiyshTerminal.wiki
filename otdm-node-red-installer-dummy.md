@@ -1,6 +1,6 @@
 ## Legend:
 
- . . - [info from deb package](#Automatic-information-from-otdm-node-red-installer-dummy-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-node-red-installer-dummy-debcontrol)
 
  . - [Depends](otdm-node-red-installer-dummy#Depends)
 

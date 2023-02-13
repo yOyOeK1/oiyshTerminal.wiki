@@ -1,6 +1,6 @@
 ## Legend:
 
- . . - [info from deb package](#Automatic-information-from-otdm-nrf-yss-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-nrf-yss-debcontrol)
 
 - [yss-nrf-yss](otdm-nrf-yss#yss-nrf-yss)
 

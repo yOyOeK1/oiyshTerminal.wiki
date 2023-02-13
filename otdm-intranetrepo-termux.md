@@ -1,6 +1,6 @@
 ## Legend:
 
- . . - [info from deb package](#Automatic-information-from-otdm-intranetrepo-termux-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-intranetrepo-termux-debcontrol)
 
  . - [CHANGELOG](otdm-intranetrepo-termux#CHANGELOG)
 

@@ -1,6 +1,6 @@
 ## Legend:
 
- . . - [info from deb package](#Automatic-information-from-otdm-mqtt-installer-dummy-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-mqtt-installer-dummy-debcontrol)
 
  . - [Depends](otdm-mqtt-installer-dummy#Depends)
 

@@ -1,6 +1,6 @@
 ## Legend:
 
- . . - [info from deb package](#Automatic-information-from-otdm-termux-wake-lock-debcontrol)
+- [x] [info from deb package](#Automatic-information-from-otdm-termux-wake-lock-debcontrol)
 
  . - [Depends](otdm-termux-wake-lock#Depends)
 
