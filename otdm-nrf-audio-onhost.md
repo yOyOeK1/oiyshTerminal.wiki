@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-nrf-audio-onhost-debcontrol)
 
- . - [Depenencies](otdm-nrf-audio-onhost#Depenencies)
+- [x] [Dependencies](#Dependencies)
 
 - [otdm-nrf-audio-onhost](otdm-nrf-audio-onhost#otdm-nrf-audio-onhost)
 
@@ -41,7 +41,7 @@ Description: Node-red flow for playing sound / mp3 on host device.
 
   .wav files are coming from alsa big thenks for there job!
 
-## Depenencies:
+## Dependencies:
     
 termux-api
 alsa-utils

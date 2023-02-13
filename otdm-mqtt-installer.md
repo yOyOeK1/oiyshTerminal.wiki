@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-mqtt-installer-debcontrol)
 
- . - [Depenencies](otdm-mqtt-installer#Depenencies)
+- [x] [Dependencies](#Dependencies)
 
 - [otdm-mqtt-installer](otdm-mqtt-installer#otdm-mqtt-installer)
 
@@ -39,7 +39,7 @@ X-Otdm: abc,cba,aaa,cc,{'ala':['kot','papuga']}
 
 Description: It will install if not installed then setup mqtt to work with oiyshTerminal ecosystem
 
-## Depenencies:
+## Dependencies:
     
 #Depends:
 jq

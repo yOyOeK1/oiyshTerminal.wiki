@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-node-red-installer-dummy-debcontrol)
 
- . - [Depenencies](otdm-node-red-installer-dummy#Depenencies)
+- [x] [Dependencies](#Dependencies)
 
  . - [CHANGELOG](otdm-node-red-installer-dummy#CHANGELOG)
 
@@ -39,7 +39,7 @@ Description: It's a dummy package to break a tool of dependencis
 
 	NICE !
 
-## Depenencies:
+## Dependencies:
     
 [otdm-tools](./otdm-tools)
 \n\n---\n\n

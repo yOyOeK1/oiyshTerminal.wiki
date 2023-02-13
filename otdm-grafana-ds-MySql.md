@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-grafana-ds-MySql-debcontrol)
 
- . - [Depenencies](otdm-grafana-ds-MySql#Depenencies)
+- [x] [Dependencies](#Dependencies)
 
  . - [CHANGELOG](otdm-grafana-ds-MySql#CHANGELOG)
 
@@ -33,7 +33,7 @@ Description: Grafana datasource injection to have predictable datasource. When I
 
   to a Grafana. It will be used in rest of otdm stuff.
 
-## Depenencies:
+## Dependencies:
     
 #Depends:
 jq

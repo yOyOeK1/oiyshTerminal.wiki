@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-db-init-dummy-debcontrol)
 
- . - [Depenencies](otdm-db-init-dummy#Depenencies)
+- [x] [Dependencies](#Dependencies)
 
  . - [CHANGELOG](otdm-db-init-dummy#CHANGELOG)
 
@@ -41,7 +41,7 @@ Description: It's a dummy package to break a tool of dependencis
 
 	NICE !
 
-## Depenencies:
+## Dependencies:
     
 #Depends:
 jq

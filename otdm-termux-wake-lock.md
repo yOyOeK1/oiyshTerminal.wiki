@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-termux-wake-lock-debcontrol)
 
- . - [Depenencies](otdm-termux-wake-lock#Depenencies)
+- [x] [Dependencies](#Dependencies)
 
 - [otdm-termux-wake-lock](otdm-termux-wake-lock#otdm-termux-wake-lock)
 
@@ -33,7 +33,7 @@ Homepage: https://github.com/yOyOeK1/oiyshTerminal
 
 Description: Sets on termux wake-lock. So it have a chance to work in background.
 
-## Depenencies:
+## Dependencies:
     
 [otdm-tools](./otdm-tools)
 \n\n---\n\n

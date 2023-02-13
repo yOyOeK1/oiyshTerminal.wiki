@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-mqtt-installer-dummy-debcontrol)
 
- . - [Depenencies](otdm-mqtt-installer-dummy#Depenencies)
+- [x] [Dependencies](#Dependencies)
 
  . - [CHANGELOG](otdm-mqtt-installer-dummy#CHANGELOG)
 
@@ -39,7 +39,7 @@ Description: It's a dummy package to break a tool of dependencis
 
 	it asums you have mqtt broker runing at setting as in config.json
 
-## Depenencies:
+## Dependencies:
     
 #Depends:
 jq

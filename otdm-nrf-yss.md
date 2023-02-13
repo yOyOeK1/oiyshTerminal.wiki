@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-nrf-yss-debcontrol)
 
- . - [Depenencies](otdm-nrf-yss#Depenencies)
+- [x] [Dependencies](#Dependencies)
 
 - [yss-nrf-yss](otdm-nrf-yss#yss-nrf-yss)
 
@@ -33,7 +33,7 @@ Maintainer: yoyoek@wp.pl
 
 Description: Node-red flow for making yss possible.
 
-## Depenencies:
+## Dependencies:
     
 [otdm-tools](./otdm-tools)
 [otdm-node-red-installer](./otdm-node-red-installer)
