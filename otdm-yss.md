@@ -2,8 +2,6 @@
 
 [- What is in it ?](#What-is-in-it-)
 
-[- Table of Contents](#Table-of-Contents)
-
 [- Introduction](#Introduction)
 
 [- Master plan](#Master-plan)
@@ -50,21 +48,6 @@
 **yss** Is a set of helping functions and mechanisms to get a web browser page with menu, shaders, colors invert, red-black, rotation, ... It also provides a remote Screens Managment functionality (in action: https://www.youtube.com/watch?v=fz_WaZtpGYo).
 
 It gives you access to librarys: three.js, jquery, jquery mobile, d3.js, svg.js, websocket, rapheal, ml5, ..... It will be a base to start with your site for your need. It's now coming with some examples. But nothing is obligatory :) You can fill free to edit any section of the project and if you create something cool share with all of as!
-
-![yss menu open](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/screenShots/ilooNav_withJQMobile.png)
-
-# Table of Contents
-
-* [introduction](#introduction)
-* [master plan](#master-plan)
-* Instalation
-  * [stand alone](#user-content-instalation-stand-alone)
-* [yss panel site Prototype](#yss-panel-prototype)
-* [.svg - site](#on-top-off-svg-files)
-* [three.js - site](#on-top-off-threejs)
-  * [functions / methodes](#user-content-functions--methodes-of-t4y)
-* [currently on TODO](#todo)
-* [changelog](#changelog)
 
 ---
 
