@@ -4,7 +4,7 @@
 
 - [x] [Dependencies](#Dependencies)
 
- . - [CHANGELOG](otdm-node-red-installer#CHANGELOG)
+ . - [CHANGELOG](#CHANGELOG)
 
 
 

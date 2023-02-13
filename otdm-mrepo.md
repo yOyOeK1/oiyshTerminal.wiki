@@ -4,7 +4,7 @@
 
 - [x] [Dependencies](#Dependencies)
 
- . - [CHANGELOG](otdm-mrepo#CHANGELOG)
+ . - [CHANGELOG](#CHANGELOG)
 
 
 

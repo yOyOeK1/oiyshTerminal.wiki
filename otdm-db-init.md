@@ -4,7 +4,7 @@
 
 - [x] [Dependencies](#Dependencies)
 
- . - [CHANGELOG](otdm-db-init#CHANGELOG)
+ . - [CHANGELOG](#CHANGELOG)
 
 
 

@@ -4,9 +4,9 @@
 
 - [x] [Dependencies](#Dependencies)
 
-- [otdm-termux-wake-lock](otdm-termux-wake-lock#otdm-termux-wake-lock)
+- [otdm-termux-wake-lock](#otdm-termux-wake-lock)
 
- . - [CHANGELOG](otdm-termux-wake-lock#CHANGELOG)
+ . - [CHANGELOG](#CHANGELOG)
 
 
 

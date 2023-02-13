@@ -4,7 +4,7 @@
 
 - [x] [Dependencies](#Dependencies)
 
- . - [CHANGELOG](otdm-mqtt-installer-dummy#CHANGELOG)
+ . - [CHANGELOG](#CHANGELOG)
 
 
 

@@ -4,9 +4,9 @@
 
 - [x] [Dependencies](#Dependencies)
 
-- [otdm-cmqtt2mysql](otdm-cmqtt2mysql#otdm-cmqtt2mysql)
+- [otdm-cmqtt2mysql](#otdm-cmqtt2mysql)
 
- . - [CHANGELOG](otdm-cmqtt2mysql#CHANGELOG)
+ . - [CHANGELOG](#CHANGELOG)
 
 
 

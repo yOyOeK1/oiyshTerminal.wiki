@@ -4,43 +4,43 @@
 
 - [x] [Dependencies](#Dependencies)
 
-- [What is in it ?](otdm-yss#What-is-in-it-)
+- [What is in it ?](#What-is-in-it-)
 
-- [Introduction](otdm-yss#Introduction)
+- [Introduction](#Introduction)
 
-- [Master plan](otdm-yss#Master-plan)
+- [Master plan](#Master-plan)
 
- . . . . - [Below is the definition what will be loaded. It's a temporary solution.](otdm-yss#Below-is-the-definition-what-will-be-loaded-Its-a-temporary-solution)
+ . . . . - [Below is the definition what will be loaded. It's a temporary solution.](#Below-is-the-definition-what-will-be-loaded-Its-a-temporary-solution)
 
- . . . . . - [Branching a site.](otdm-yss#Branching-a-site)
+ . . . . . - [Branching a site.](#Branching-a-site)
 
- . . . . . - [Sites manager.](otdm-yss#Sites-manager)
+ . . . . . - [Sites manager.](#Sites-manager)
 
-- [Instalation (stand alone)](otdm-yss#Instalation-stand-alone)
+- [Instalation (stand alone)](#Instalation-stand-alone)
 
- . - [Requirements](otdm-yss#Requirements)
+ . - [Requirements](#Requirements)
 
- . - [Installation from otdm-](otdm-yss#Installation-from-otdm-)
+ . - [Installation from otdm-](#Installation-from-otdm-)
 
- . - [Installation manually](otdm-yss#Installation-manually)
+ . - [Installation manually](#Installation-manually)
 
-- [yss panel Prototype](otdm-yss#yss-panel-Prototype)
+- [yss panel Prototype](#yss-panel-Prototype)
 
-- [On top off .svg files](otdm-yss#On-top-off-svg-files)
+- [On top off .svg files](#On-top-off-svg-files)
 
-- [On top off Three.js](otdm-yss#On-top-off-Threejs)
+- [On top off Three.js](#On-top-off-Threejs)
 
- . - [Functions / methods of t4y](otdm-yss#Functions--methods-of-t4y)
+ . - [Functions / methods of t4y](#Functions--methods-of-t4y)
 
-- [TODO](otdm-yss#TODO)
+- [TODO](#TODO)
 
-- [NOTES](otdm-yss#NOTES)
+- [NOTES](#NOTES)
 
-- [CHANGELOG](otdm-yss#CHANGELOG)
+- [CHANGELOG](#CHANGELOG)
 
-- [BENCHTABLE](otdm-yss#BENCHTABLE)
+- [BENCHTABLE](#BENCHTABLE)
 
- . - [CHANGELOG](otdm-yss#CHANGELOG)
+ . - [CHANGELOG](#CHANGELOG)
 
 
 

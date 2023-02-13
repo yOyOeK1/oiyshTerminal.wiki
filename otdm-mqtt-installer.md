@@ -4,9 +4,9 @@
 
 - [x] [Dependencies](#Dependencies)
 
-- [otdm-mqtt-installer](otdm-mqtt-installer#otdm-mqtt-installer)
+- [otdm-mqtt-installer](#otdm-mqtt-installer)
 
- . - [CHANGELOG](otdm-mqtt-installer#CHANGELOG)
+ . - [CHANGELOG](#CHANGELOG)
 
 
 

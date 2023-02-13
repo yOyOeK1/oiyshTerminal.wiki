@@ -4,19 +4,19 @@
 
 - [x] [Dependencies](#Dependencies)
 
-- [otdm-tools](otdm-tools#otdm-tools)
+- [otdm-tools](#otdm-tools)
 
- . - [Why I need it?](otdm-tools#Why-I-need-it)
+ . - [Why I need it?](#Why-I-need-it)
 
- . . - [Idea of otdmDriverProto.py](otdm-tools#Idea-of-otdmDriverProtopy)
+ . . - [Idea of otdmDriverProto.py](#Idea-of-otdmDriverProtopy)
 
- . - [Examples of using it](otdm-tools#Examples-of-using-it)
+ . - [Examples of using it](#Examples-of-using-it)
 
- . - [CHANGELOG](otdm-tools#CHANGELOG)
+ . - [CHANGELOG](#CHANGELOG)
 
- . - [NOTES](otdm-tools#NOTES)
+ . - [NOTES](#NOTES)
 
- . - [CHANGELOG](otdm-tools#CHANGELOG)
+ . - [CHANGELOG](#CHANGELOG)
 
 
 

@@ -4,7 +4,7 @@
 
 - [x] [Dependencies](#Dependencies)
 
- . - [CHANGELOG](otdm-grafana-ds-MySql#CHANGELOG)
+ . - [CHANGELOG](#CHANGELOG)
 
 
 

@@ -4,11 +4,11 @@
 
 - [x] [Dependencies](#Dependencies)
 
-- [otdm-nrf-audio-onhost](otdm-nrf-audio-onhost#otdm-nrf-audio-onhost)
+- [otdm-nrf-audio-onhost](#otdm-nrf-audio-onhost)
 
- . - [Installation / uninstall](otdm-nrf-audio-onhost#Installation--uninstall)
+ . - [Installation / uninstall](#Installation--uninstall)
 
- . - [CHANGELOG](otdm-nrf-audio-onhost#CHANGELOG)
+ . - [CHANGELOG](#CHANGELOG)
 
 
 

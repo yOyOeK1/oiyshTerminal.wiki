@@ -4,11 +4,11 @@
 
 - [x] [Dependencies](#Dependencies)
 
-- [otdm-nrf-ot-test](otdm-nrf-ot-test#otdm-nrf-ot-test)
+- [otdm-nrf-ot-test](#otdm-nrf-ot-test)
 
- . - [Installation / uninstall](otdm-nrf-ot-test#Installation--uninstall)
+ . - [Installation / uninstall](#Installation--uninstall)
 
- . - [CHANGELOG](otdm-nrf-ot-test#CHANGELOG)
+ . - [CHANGELOG](#CHANGELOG)
 
 
 

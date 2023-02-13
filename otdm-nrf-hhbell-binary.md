@@ -4,9 +4,9 @@
 
 - [x] [Dependencies](#Dependencies)
 
- . - [Installation / uninstall](otdm-nrf-hhbell-binary#Installation--uninstall)
+ . - [Installation / uninstall](#Installation--uninstall)
 
- . - [CHANGELOG](otdm-nrf-hhbell-binary#CHANGELOG)
+ . - [CHANGELOG](#CHANGELOG)
 
 
 
