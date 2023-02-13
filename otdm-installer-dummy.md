@@ -1,10 +1,10 @@
 ## Legend:
 
- . . . - [info from deb package](#Automatic-information-from-otdm-installer-dummy-debcontrol)
+ . . - [info from deb package](#Automatic-information-from-otdm-installer-dummy-debcontrol)
 
- . . - [Depends](otdm-installer-dummy#Depends)
+ . - [Depends](otdm-installer-dummy#Depends)
 
- . . - [CHANGELOG](otdm-installer-dummy#CHANGELOG)
+ . - [CHANGELOG](otdm-installer-dummy#CHANGELOG)
 
 
 
