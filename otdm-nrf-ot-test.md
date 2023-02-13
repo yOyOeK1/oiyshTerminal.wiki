@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-nrf-ot-test-debcontrol)
 
- . - [Depends](otdm-nrf-ot-test#Depends)
+ . - [Depenencies](otdm-nrf-ot-test#Depenencies)
 
 - [otdm-nrf-ot-test](otdm-nrf-ot-test#otdm-nrf-ot-test)
 
@@ -15,7 +15,7 @@
 
 
 
-### Automatic information from otdm-nrf-ot-test .deb/control
+## Automatic information from otdm-nrf-ot-test .deb/control
 
 Package: otdm-nrf-ot-test
 
@@ -33,7 +33,7 @@ Maintainer: yoyoek@wp.pl
 
 Description: Node-red flow for testing oiyshTerminal instance.
 
-    ## Depends:
+## Depenencies:
     
 [otdm-tools](./otdm-tools)
 [otdm-node-red-installer](./otdm-node-red-installer)

@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-mrepo-debcontrol)
 
- . - [Depends](otdm-mrepo#Depends)
+ . - [Depenencies](otdm-mrepo#Depenencies)
 
  . - [CHANGELOG](otdm-mrepo#CHANGELOG)
 
@@ -11,7 +11,7 @@
 
 
 
-### Automatic information from otdm-mrepo .deb/control
+## Automatic information from otdm-mrepo .deb/control
 
 Package:otdm-mrepo
 
@@ -33,7 +33,7 @@ Homepage: https://github.com/yOyOeK1/oiyshTerminal
 
 Description: Add otdm main repository to github.
 
-    ## Depends:
+## Depenencies:
     
 #Depends:
 jq

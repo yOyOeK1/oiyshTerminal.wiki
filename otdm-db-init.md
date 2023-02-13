@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-db-init-debcontrol)
 
- . - [Depends](otdm-db-init#Depends)
+ . - [Depenencies](otdm-db-init#Depenencies)
 
  . - [CHANGELOG](otdm-db-init#CHANGELOG)
 
@@ -11,7 +11,7 @@
 
 
 
-### Automatic information from otdm-db-init .deb/control
+## Automatic information from otdm-db-init .deb/control
 
 Package:otdm-db-init
 
@@ -35,7 +35,7 @@ Description: It will install if not installed then setup mariadb or mysql
 
   ass it's settup in .otdm/config.json in section .mysql
 
-    ## Depends:
+## Depenencies:
     
 [otdm-tools](./otdm-tools)
 mariadb-static

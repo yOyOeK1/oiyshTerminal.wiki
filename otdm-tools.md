@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-tools-debcontrol)
 
- . - [Depends](otdm-tools#Depends)
+ . - [Depenencies](otdm-tools#Depenencies)
 
 - [otdm-tools](otdm-tools#otdm-tools)
 
@@ -23,7 +23,7 @@
 
 
 
-### Automatic information from otdm-tools .deb/control
+## Automatic information from otdm-tools .deb/control
 
 Package:otdm-tools
 
@@ -59,7 +59,7 @@ Description: It's a set of tool to help with the work
 
   files in Node-red in flows.
 
-    ## Depends:
+## Depenencies:
     
 jq
 python

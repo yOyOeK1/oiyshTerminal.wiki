@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-nrf-hhbell-binary-debcontrol)
 
- . - [Depends](otdm-nrf-hhbell-binary#Depends)
+ . - [Depenencies](otdm-nrf-hhbell-binary#Depenencies)
 
  . - [Installation / uninstall](otdm-nrf-hhbell-binary#Installation--uninstall)
 
@@ -13,7 +13,7 @@
 
 
 
-### Automatic information from otdm-nrf-hhbell-binary .deb/control
+## Automatic information from otdm-nrf-hhbell-binary .deb/control
 
 Package: otdm-nrf-hhbell-binary
 
@@ -37,7 +37,7 @@ Description: Node-red flow for playing in binary full hour.
 
   2 - bells is [0]
 
-    ## Depends:
+## Depenencies:
     
 [otdm-nrf-audio-onhost](./otdm-nrf-audio-onhost)
 \n\n---\n\n

@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-installer-dummy-debcontrol)
 
- . - [Depends](otdm-installer-dummy#Depends)
+ . - [Depenencies](otdm-installer-dummy#Depenencies)
 
  . - [CHANGELOG](otdm-installer-dummy#CHANGELOG)
 
@@ -11,7 +11,7 @@
 
 
 
-### Automatic information from otdm-installer-dummy .deb/control
+## Automatic information from otdm-installer-dummy .deb/control
 
 Package:otdm-installer-dummy
 
@@ -37,7 +37,7 @@ Description: It's a dummy package to break a tool of dependencis
 
 	NICE !
 
-    ## Depends:
+## Depenencies:
     
 #Depends:
 jq

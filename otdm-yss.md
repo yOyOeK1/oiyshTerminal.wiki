@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-yss-debcontrol)
 
- . - [Depends](otdm-yss#Depends)
+ . - [Depenencies](otdm-yss#Depenencies)
 
 - [What is in it ?](otdm-yss#What-is-in-it-)
 
@@ -143,7 +143,7 @@
 
 
 
-### Automatic information from otdm-yss .deb/control
+## Automatic information from otdm-yss .deb/control
 
 Package: otdm-yss
 
@@ -165,7 +165,7 @@ Description: ySS base package. In otdm family. Web base yss interface / file.
 
   Fast and easy way to build your HMI
 
-    ## Depends:
+## Depenencies:
     
 cowsay
 [otdm-nrf-yss](./otdm-nrf-yss)

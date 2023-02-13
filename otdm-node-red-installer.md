@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-node-red-installer-debcontrol)
 
- . - [Depends](otdm-node-red-installer#Depends)
+ . - [Depenencies](otdm-node-red-installer#Depenencies)
 
  . - [CHANGELOG](otdm-node-red-installer#CHANGELOG)
 
@@ -11,7 +11,7 @@
 
 
 
-### Automatic information from otdm-node-red-installer .deb/control
+## Automatic information from otdm-node-red-installer .deb/control
 
 Package:otdm-node-red-installer
 
@@ -33,7 +33,7 @@ Homepage: https://github.com/yOyOeK1/oiyshTerminal
 
 Description: It will install Node-red stuff around oiyshTerminal
 
-    ## Depends:
+## Depenencies:
     
 nodejs-lts
 nodejs

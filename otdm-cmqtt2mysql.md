@@ -2,7 +2,7 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-cmqtt2mysql-debcontrol)
 
- . - [Depends](otdm-cmqtt2mysql#Depends)
+ . - [Depenencies](otdm-cmqtt2mysql#Depenencies)
 
 - [otdm-cmqtt2mysql](otdm-cmqtt2mysql#otdm-cmqtt2mysql)
 
@@ -13,7 +13,7 @@
 
 
 
-### Automatic information from otdm-cmqtt2mysql .deb/control
+## Automatic information from otdm-cmqtt2mysql .deb/control
 
 Package:otdm-cmqtt2mysql
 
@@ -39,7 +39,7 @@ Homepage: https://github.com/yOyOeK1/oiyshTerminal/otdm-cmqtt2mysql
 
 Description: Connection app to connect data from mqtt 2 mysql.
 
-    ## Depends:
+## Depenencies:
     
 #Depends:
 jq
