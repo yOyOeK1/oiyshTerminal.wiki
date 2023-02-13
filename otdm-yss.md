@@ -519,7 +519,7 @@ Homepage: https://github.com/yOyOeK1/oiyshTerminal/ySS_calibration
 
 Description: ySS base package. In otdm family. Web base yss interface / file.
 
-  Fast and easy way to build your HMI
+  Fast and easy way to build your HMI.
 
 ## CHANGELOG
 
