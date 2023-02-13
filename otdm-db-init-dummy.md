@@ -1,3 +1,14 @@
+## Legend:
+
+[- from .deb/control](#Automatic information from otdm-db-init-dummy .deb/control)
+
+[- Depends](#Depends)
+
+[- CHANGELOG](#CHANGELOG)
+
+
+
+
 
 
 ### Automatic information from  otdm-db-init-dummy .deb/control

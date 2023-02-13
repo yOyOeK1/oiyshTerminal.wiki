@@ -1,3 +1,12 @@
+## Legend:
+
+[- from .deb/control](#Automatic information from otdm-grafana-ds-MySql .deb/control)
+
+[- CHANGELOG](#CHANGELOG)
+
+
+
+
 
 
 ### Automatic information from  otdm-grafana-ds-MySql .deb/control

@@ -1,3 +1,24 @@
+## Legend:
+
+[- -Below is the definition what will be loaded. It's a temporary solution.](#-Below is the definition what will be loaded. It's a temporary solution.)
+
+[- -Branching a site.](#-Branching a site.)
+
+[- -Sites manager.](#-Sites manager.)
+
+[- Requirements](#Requirements)
+
+[- Instalation steps](#Instalation steps)
+
+[- Functions / methodes of t4y](#Functions / methodes of t4y)
+
+[- Depends](#Depends)
+
+[- CHANGELOG](#CHANGELOG)
+
+
+
+
 **yss** Is a set of helping functions and mechanisms to get a web browser page with menu, shaders, colors invert, red-black, rotation, ... It also provides a remote Screens Managment functionality (in action: https://www.youtube.com/watch?v=fz_WaZtpGYo).
 
 # What is in it ?

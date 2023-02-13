@@ -1,3 +1,14 @@
+## Legend:
+
+[- from .deb/control](#Automatic information from otdm-node-red-installer .deb/control)
+
+[- Depends](#Depends)
+
+[- CHANGELOG](#CHANGELOG)
+
+
+
+
 
 
 ### Automatic information from  otdm-node-red-installer .deb/control

@@ -1,3 +1,14 @@
+## Legend:
+
+[- from .deb/control](#Automatic information from otdm-cmqtt2mysql .deb/control)
+
+[- Depends](#Depends)
+
+[- CHANGELOG](#CHANGELOG)
+
+
+
+
 
 
 ### Automatic information from  otdm-cmqtt2mysql .deb/control

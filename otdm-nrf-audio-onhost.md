@@ -1,3 +1,14 @@
+## Legend:
+
+[- from .deb/control](#Automatic information from otdm-nrf-audio-onhost .deb/control)
+
+[- Installation / uninstall](#Installation / uninstall)
+
+[- CHANGELOG](#CHANGELOG)
+
+
+
+
 
 
 ### Automatic information from  otdm-nrf-audio-onhost .deb/control
