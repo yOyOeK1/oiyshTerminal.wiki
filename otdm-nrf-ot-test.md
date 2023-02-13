@@ -1,6 +1,6 @@
 ## Legend:
 
-- [x] [info from deb package](#Automatic-information-from-otdm-nrf-ot-test-debcontrol)
+- [x] [Info from deb package](#Automatic-information-from-otdm-nrf-ot-test-debcontrol)
 
 - [x] [Dependencies](#Dependencies)
 

@@ -1,6 +1,6 @@
 ## Legend:
 
-- [x] [info from deb package](#Automatic-information-from-otdm-nrf-hhbell-binary-debcontrol)
+- [x] [Info from deb package](#Automatic-information-from-otdm-nrf-hhbell-binary-debcontrol)
 
 - [x] [Dependencies](#Dependencies)
 
