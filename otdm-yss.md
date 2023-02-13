@@ -10,7 +10,7 @@
 
 - [Master plan](#Master-plan)
 
- . . . . . - [Branching a site.](#Branching-a-site)
+ . - [Branching a site.](#Branching-a-site)
 
  . . . . . - [Sites manager.](#Sites-manager)
 
@@ -24,9 +24,13 @@
 
 - [yss panel Prototype](#yss-panel-Prototype)
 
-- [On top off .svg files](#On-top-off-svg-files)
+ . - [site.json to .deb](#sitejson-to-deb)
 
-- [On top off Three.js](#On-top-off-Threejs)
+ . - [the basics](#the-basics)
+
+ . - [On top off .svg files](#On-top-off-svg-files)
+
+ . - [On top off Three.js](#On-top-off-Threejs)
 
  . - [Functions / methods of t4y](#Functions--methods-of-t4y)
 
@@ -132,37 +136,13 @@ In main directory of the yss you have directory **./sites** in it you have file 
 
   ]
 }
-
 ```
 
 Currently you need to mod file by hand. It will change.
 
 
 
-Every **site** has a site.json file describing it's relation to your instance of yss.
-
-```json
-{
-    "oName": "s_basicSailPage",
-    "o": null,
-    "dir": "basic_sail",
-    "jssrc":["s_basicSailPage.js", "s_basicSail.js"],
-    "enable": true,
-    "author": "B.Ceglik <yoyoek@wp.pl>",
-    "ver": "0.1",
-    "desc": "Numerical based instrument panel for sailing. Big magnetic heading and some aditional drawings. For sailing.",
-    "screenShot": ["screen01.png"],
-    "otdm":{
-        "playground": false,
-        "icon": "ico_sailboat_256_256.png",
-        "url-home": "https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/basic_sail"
-    }
-}
-```
-
-This will bind the worlds of **site** and .deb (otdm). oiyshTerminal **Debian Manager**. I want all this to come from this source. Wrap everything to the level that it will apeare after installation no mater in what status your machine is. If you don't have a mysql and site requires it as a dependency it will be handle by dpkg, apt, ....
-
-###### Branching a site.
+## Branching a site.
 
 One button branching solution.
 
@@ -186,6 +166,8 @@ This section is coming.
 
 ### Installation from otdm-
 
+If you don't have repository setup on your system select one for you: [ubuntu](https://github.com/yOyOeK1/oiyshTerminal/blob/main/otdm-ubuntu-vanilla-install.md), [termux](https://github.com/yOyOeK1/oiyshTerminal/blob/main/OTDM_Termux.md). Then...
+
 Assuming you have repository setup. Run command...
 
 ```bash
@@ -207,7 +189,7 @@ It's a description of installation steps for you. And it's the hard way. It's a 
 
 1. Importing flow from this repository:
    
-   https://github.com/yOyOeK1/oiyshTerminal/tree/main/nodeRedFlow_ySS
+   https://github.com/yOyOeK1/oiyshTerminal/blob/main/otdm-nrf-yss/data/data/com.termux/files/home/.otdm/nrf-yss/nrf_org.json
    
    You will find there json files of flow to import. It will create:
    
@@ -245,6 +227,35 @@ Edit **bPath** and **msg.yssWSUrl** if needed! Flow will provide you with webSoc
 
 # yss panel Prototype
 
+How to make your site section. Some explanation how you can start using it Now! You have all you need on your computer. 
+
+## site.json to .deb
+
+Every **site** has a site.json file describing it's relation to your instance of yss.
+
+```json
+{
+    "oName": "s_basicSailPage",
+    "o": null,
+    "dir": "basic_sail",
+    "jssrc":["s_basicSailPage.js", "s_basicSail.js"],
+    "enable": true,
+    "author": "B.Ceglik <yoyoek@wp.pl>",
+    "ver": "0.1",
+    "desc": "Numerical based instrument panel for sailing. Big magnetic heading and some aditional drawings. For sailing.",
+    "screenShot": ["screen01.png"],
+    "otdm":{
+        "playground": false,
+        "icon": "ico_sailboat_256_256.png",
+        "url-home": "https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/basic_sail"
+    }
+}
+```
+
+This will bind the worlds of **site** and .deb (otdm). oiyshTerminal **Debian Manager**. I want all this to come from this source. Wrap everything to the level that it will apeare after installation no mater in what status your machine is. If you don't have a mysql and site requires it as a dependency it will be handle by dpkg, apt, ....
+
+## the basics
+
 Most basic page is ./s_blankPage.js
 
 ```javascript
@@ -275,11 +286,11 @@ class s_blankPage{
 }
 ```
 
-You need to add your stuff in coresponding sections. In future there will be a prototype to inherit from but for now it is what it is. Those are the functions/methodes as a minimum  to make site working.
+You need to add your stuff in corresponding sections. In future there will be a prototype to inherit from but for now it is what it is. Those are the functions/methods as a minimum  to make site working.
 
 ---
 
-# On top off .svg files
+## On top off .svg files
 
 **examples:** ./s_testFunctsPage.js or ./s_basicSailPage.js
 
@@ -289,7 +300,7 @@ This is a s_basicSailPage.js it is a .svg page example.
 
 ---
 
-# On top off Three.js
+## On top off Three.js
 
 **examples:** ./s_illoNav3D.js or ./s_3dCompass1.js
 

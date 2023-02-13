@@ -240,7 +240,7 @@
 
 - [Master plan](otdm-yss#Master-plan)
 
- . . . . . - [Branching a site.](otdm-yss#Branching-a-site)
+ . - [Branching a site.](otdm-yss#Branching-a-site)
 
  . . . . . - [Sites manager.](otdm-yss#Sites-manager)
 
@@ -254,9 +254,13 @@
 
 - [yss panel Prototype](otdm-yss#yss-panel-Prototype)
 
-- [On top off .svg files](otdm-yss#On-top-off-svg-files)
+ . - [site.json to .deb](otdm-yss#sitejson-to-deb)
 
-- [On top off Three.js](otdm-yss#On-top-off-Threejs)
+ . - [the basics](otdm-yss#the-basics)
+
+ . - [On top off .svg files](otdm-yss#On-top-off-svg-files)
+
+ . - [On top off Three.js](otdm-yss#On-top-off-Threejs)
 
  . - [Functions / methods of t4y](otdm-yss#Functions--methods-of-t4y)
 
@@ -297,4 +301,4 @@
 
 
 ---
-**generated**: Mon 13 Feb 2023 04:23:54 PM EST
+**generated**: Mon 13 Feb 2023 04:59:14 PM EST
