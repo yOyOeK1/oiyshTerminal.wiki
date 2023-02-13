@@ -2,9 +2,9 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-mqtt-installer-dummy-debcontrol)
 
-		[- info from deb package](#Depends)
+		[- Depends:](otdm-mqtt-installer-dummy#Depends)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-mqtt-installer-dummy#CHANGELOG)
 
 
 

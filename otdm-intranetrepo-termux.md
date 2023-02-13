@@ -2,7 +2,7 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-intranetrepo-termux-debcontrol)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-intranetrepo-termux#CHANGELOG)
 
 
 

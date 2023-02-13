@@ -2,9 +2,9 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-node-red-installer-debcontrol)
 
-		[- info from deb package](#Depends)
+		[- Depends:](otdm-node-red-installer#Depends)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-node-red-installer#CHANGELOG)
 
 
 

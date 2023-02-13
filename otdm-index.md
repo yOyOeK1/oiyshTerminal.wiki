@@ -10,11 +10,11 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-cmqtt2mysql-debcontrol)
 
-		[- info from deb package](#Depends)
+		[- Depends:](otdm-cmqtt2mysql#Depends)
 
-	[- info from deb package](#otdm-cmqtt2mysql)
+	[- otdm-cmqtt2mysql](otdm-cmqtt2mysql#otdm-cmqtt2mysql)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-cmqtt2mysql#CHANGELOG)
 
 
 
@@ -22,9 +22,9 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-db-init-debcontrol)
 
-		[- info from deb package](#Depends)
+		[- Depends:](otdm-db-init#Depends)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-db-init#CHANGELOG)
 
 
 
@@ -32,9 +32,9 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-db-init-dummy-debcontrol)
 
-		[- info from deb package](#Depends)
+		[- Depends:](otdm-db-init-dummy#Depends)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-db-init-dummy#CHANGELOG)
 
 
 
@@ -42,7 +42,7 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-grafana-ds-MySql-debcontrol)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-grafana-ds-MySql#CHANGELOG)
 
 
 
@@ -50,9 +50,9 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-installer-dummy-debcontrol)
 
-		[- info from deb package](#Depends)
+		[- Depends:](otdm-installer-dummy#Depends)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-installer-dummy#CHANGELOG)
 
 
 
@@ -60,7 +60,7 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-intranetrepo-debianish-debcontrol)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-intranetrepo-debianish#CHANGELOG)
 
 
 
@@ -68,7 +68,7 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-intranetrepo-termux-debcontrol)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-intranetrepo-termux#CHANGELOG)
 
 
 
@@ -76,11 +76,11 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-mqtt-installer-debcontrol)
 
-		[- info from deb package](#Depends)
+		[- Depends:](otdm-mqtt-installer#Depends)
 
-	[- info from deb package](#otdm-mqtt-installer)
+	[- otdm-mqtt-installer](otdm-mqtt-installer#otdm-mqtt-installer)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-mqtt-installer#CHANGELOG)
 
 
 
@@ -88,9 +88,9 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-mqtt-installer-dummy-debcontrol)
 
-		[- info from deb package](#Depends)
+		[- Depends:](otdm-mqtt-installer-dummy#Depends)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-mqtt-installer-dummy#CHANGELOG)
 
 
 
@@ -98,9 +98,9 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-mrepo-debcontrol)
 
-		[- info from deb package](#Depends)
+		[- Depends:](otdm-mrepo#Depends)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-mrepo#CHANGELOG)
 
 
 
@@ -108,11 +108,11 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-termux-wake-lock-debcontrol)
 
-		[- info from deb package](#Depends)
+		[- Depends:](otdm-termux-wake-lock#Depends)
 
-	[- info from deb package](#otdm-termux-wake-lock)
+	[- otdm-termux-wake-lock](otdm-termux-wake-lock#otdm-termux-wake-lock)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-termux-wake-lock#CHANGELOG)
 
 
 
@@ -120,9 +120,9 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-node-red-installer-debcontrol)
 
-		[- info from deb package](#Depends)
+		[- Depends:](otdm-node-red-installer#Depends)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-node-red-installer#CHANGELOG)
 
 
 
@@ -130,9 +130,9 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-node-red-installer-dummy-debcontrol)
 
-		[- info from deb package](#Depends)
+		[- Depends:](otdm-node-red-installer-dummy#Depends)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-node-red-installer-dummy#CHANGELOG)
 
 
 
@@ -140,11 +140,11 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-nrf-yss-debcontrol)
 
-	[- info from deb package](#yss-nrf-yss)
+	[- yss-nrf-yss](otdm-nrf-yss#yss-nrf-yss)
 
-		[- info from deb package](#Installation--uninstall)
+		[- uninstall](otdm-nrf-yss#Installation--uninstall)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-nrf-yss#CHANGELOG)
 
 
 
@@ -152,11 +152,11 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-nrf-ot-test-debcontrol)
 
-	[- info from deb package](#otdm-nrf-ot-test)
+	[- otdm-nrf-ot-test](otdm-nrf-ot-test#otdm-nrf-ot-test)
 
-		[- info from deb package](#Installation--uninstall)
+		[- uninstall](otdm-nrf-ot-test#Installation--uninstall)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-nrf-ot-test#CHANGELOG)
 
 
 
@@ -164,11 +164,11 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-nrf-audio-onhost-debcontrol)
 
-	[- info from deb package](#otdm-nrf-audio-onhost)
+	[- otdm-nrf-audio-onhost](otdm-nrf-audio-onhost#otdm-nrf-audio-onhost)
 
-		[- info from deb package](#Installation--uninstall)
+		[- uninstall](otdm-nrf-audio-onhost#Installation--uninstall)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-nrf-audio-onhost#CHANGELOG)
 
 
 
@@ -176,53 +176,53 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-nrf-hhbell-binary-debcontrol)
 
-		[- info from deb package](#Installation--uninstall)
+		[- uninstall](otdm-nrf-hhbell-binary#Installation--uninstall)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-nrf-hhbell-binary#CHANGELOG)
 
 
 
 ## otdm-yss
 
-	[- info from deb package](#What-is-in-it-)
+	[- ?](otdm-yss#What-is-in-it-)
 
-	[- info from deb package](#Introduction)
+	[- Introduction](otdm-yss#Introduction)
 
-	[- info from deb package](#Master-plan)
+	[- plan](otdm-yss#Master-plan)
 
-					[- info from deb package](#Below-is-the-definition-what-will-be-loaded-Its-a-temporary-solution)
+					[- solution.](otdm-yss#Below-is-the-definition-what-will-be-loaded-Its-a-temporary-solution)
 
-						[- info from deb package](#Branching-a-site)
+						[- site.](otdm-yss#Branching-a-site)
 
-						[- info from deb package](#Sites-manager)
+						[- manager.](otdm-yss#Sites-manager)
 
-	[- info from deb package](#Instalation-stand-alone)
+	[- alone)](otdm-yss#Instalation-stand-alone)
 
-		[- info from deb package](#Requirements)
+		[- Requirements:](otdm-yss#Requirements)
 
-		[- info from deb package](#Installation-from-otdm-)
+		[- otdm-](otdm-yss#Installation-from-otdm-)
 
-		[- info from deb package](#Installation-manually)
+		[- manually](otdm-yss#Installation-manually)
 
-	[- info from deb package](#yss-panel-Prototype)
+	[- Prototype](otdm-yss#yss-panel-Prototype)
 
-	[- info from deb package](#On-top-off-svg-files)
+	[- files](otdm-yss#On-top-off-svg-files)
 
-	[- info from deb package](#On-top-off-Threejs)
+	[- Three.js](otdm-yss#On-top-off-Threejs)
 
-		[- info from deb package](#Functions--methods-of-t4y)
+		[- t4y:](otdm-yss#Functions--methods-of-t4y)
 
-	[- info from deb package](#TODO)
+	[- TODO](otdm-yss#TODO)
 
-	[- info from deb package](#NOTES)
+	[- NOTES](otdm-yss#NOTES)
 
-	[- info from deb package](#CHANGELOG)
+	[- CHANGELOG](otdm-yss#CHANGELOG)
 
-	[- info from deb package](#BENCHTABLE)
+	[- BENCHTABLE](otdm-yss#BENCHTABLE)
 
-		[- info from deb package](#Depends)
+		[- Depends:](otdm-yss#Depends)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-yss#CHANGELOG)
 
 
 
@@ -230,23 +230,23 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-tools-debcontrol)
 
-		[- info from deb package](#Depends)
+		[- Depends:](otdm-tools#Depends)
 
-	[- info from deb package](#otdm-tools)
+	[- otdm-tools](otdm-tools#otdm-tools)
 
-		[- info from deb package](#Why-I-need-it)
+		[- it?](otdm-tools#Why-I-need-it)
 
-			[- info from deb package](#Idea-of-otdmDriverProtopy)
+			[- otdmDriverProto.py](otdm-tools#Idea-of-otdmDriverProtopy)
 
-		[- info from deb package](#Examples-of-using-it)
+		[- it:](otdm-tools#Examples-of-using-it)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-tools#CHANGELOG)
 
-		[- info from deb package](#NOTES)
+		[- NOTES](otdm-tools#NOTES)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-tools#CHANGELOG)
 
 
 
 ---
-generated: Mon 13 Feb 2023 02:49:19 PM EST
+generated: Mon 13 Feb 2023 02:50:34 PM EST

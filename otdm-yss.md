@@ -1,44 +1,44 @@
 ## Legend:
 
-	[- info from deb package](#What-is-in-it-)
+	[- ?](otdm-yss#What-is-in-it-)
 
-	[- info from deb package](#Introduction)
+	[- Introduction](otdm-yss#Introduction)
 
-	[- info from deb package](#Master-plan)
+	[- plan](otdm-yss#Master-plan)
 
-					[- info from deb package](#Below-is-the-definition-what-will-be-loaded-Its-a-temporary-solution)
+					[- solution.](otdm-yss#Below-is-the-definition-what-will-be-loaded-Its-a-temporary-solution)
 
-						[- info from deb package](#Branching-a-site)
+						[- site.](otdm-yss#Branching-a-site)
 
-						[- info from deb package](#Sites-manager)
+						[- manager.](otdm-yss#Sites-manager)
 
-	[- info from deb package](#Instalation-stand-alone)
+	[- alone)](otdm-yss#Instalation-stand-alone)
 
-		[- info from deb package](#Requirements)
+		[- Requirements:](otdm-yss#Requirements)
 
-		[- info from deb package](#Installation-from-otdm-)
+		[- otdm-](otdm-yss#Installation-from-otdm-)
 
-		[- info from deb package](#Installation-manually)
+		[- manually](otdm-yss#Installation-manually)
 
-	[- info from deb package](#yss-panel-Prototype)
+	[- Prototype](otdm-yss#yss-panel-Prototype)
 
-	[- info from deb package](#On-top-off-svg-files)
+	[- files](otdm-yss#On-top-off-svg-files)
 
-	[- info from deb package](#On-top-off-Threejs)
+	[- Three.js](otdm-yss#On-top-off-Threejs)
 
-		[- info from deb package](#Functions--methods-of-t4y)
+		[- t4y:](otdm-yss#Functions--methods-of-t4y)
 
-	[- info from deb package](#TODO)
+	[- TODO](otdm-yss#TODO)
 
-	[- info from deb package](#NOTES)
+	[- NOTES](otdm-yss#NOTES)
 
-	[- info from deb package](#CHANGELOG)
+	[- CHANGELOG](otdm-yss#CHANGELOG)
 
-	[- info from deb package](#BENCHTABLE)
+	[- BENCHTABLE](otdm-yss#BENCHTABLE)
 
-		[- info from deb package](#Depends)
+		[- Depends:](otdm-yss#Depends)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-yss#CHANGELOG)
 
 
 

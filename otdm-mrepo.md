@@ -2,9 +2,9 @@
 
 			[- info from deb package](#Automatic-information-from-otdm-mrepo-debcontrol)
 
-		[- info from deb package](#Depends)
+		[- Depends:](otdm-mrepo#Depends)
 
-		[- info from deb package](#CHANGELOG)
+		[- CHANGELOG](otdm-mrepo#CHANGELOG)
 
 
 
