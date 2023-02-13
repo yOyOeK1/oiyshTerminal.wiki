@@ -517,7 +517,7 @@ Maintainer: yoyoek@wp.pl
 
 Homepage: https://github.com/yOyOeK1/oiyshTerminal/ySS_calibration
 
-Description: ySS base package. In otdm family.
+Description: ySS base package. In otdm family. Web base yss interface / file. 
 
 ## CHANGELOG
 
