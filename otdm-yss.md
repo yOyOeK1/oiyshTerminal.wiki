@@ -18,7 +18,9 @@
 
 [- Requirements](#Requirements)
 
-[- Instalation steps](#Instalation-steps)
+[- Installation from otdm-](#Installation-from-otdm-)
+
+[- Installation manually](#Installation-manually)
 
 [- yss panel Prototype](#yss-panel-Prototype)
 
@@ -26,7 +28,7 @@
 
 [- On top off Three.js](#On-top-off-Threejs)
 
-[- Functions / methodes of t4y](#Functions--methodes-of-t4y)
+[- Functions / methods of t4y](#Functions--methods-of-t4y)
 
 [- TODO](#TODO)
 
@@ -43,9 +45,9 @@
 
 
 
-**yss** Is a set of helping functions and mechanisms to get a web browser page with menu, shaders, colors invert, red-black, rotation, ... It also provides a remote Screens Managment functionality (in action: https://www.youtube.com/watch?v=fz_WaZtpGYo).
-
 # What is in it ?
+
+**yss** Is a set of helping functions and mechanisms to get a web browser page with menu, shaders, colors invert, red-black, rotation, ... It also provides a remote Screens Managment functionality (in action: https://www.youtube.com/watch?v=fz_WaZtpGYo).
 
 It gives you access to librarys: three.js, jquery, jquery mobile, d3.js, svg.js, websocket, rapheal, ml5, ..... It will be a base to start with your site for your need. It's now coming with some examples. But nothing is obligatory :) You can fill free to edit any section of the project and if you create something cool share with all of as!
 
@@ -187,7 +189,15 @@ It's a description of instalation steps for you. And it's the hard way. It's a s
 - access to Node-red
 - access to the file system that the Node-red instance is running on
 
-## Instalation steps
+## Installation from otdm-
+
+Assuming you have repository setup. Run command...
+
+```bash
+$ apt install otdm-yss
+```
+
+## Installation manually
 
 1. Importing flow from this repository:
    
@@ -293,7 +303,7 @@ This is a s_threeTestPage.js it is a Three.js page example.
 
 The Main Atraction is handled by instance in "t4y" variable.
 
-## Functions / methodes of t4y:
+## Functions / methods of t4y:
 
 ```javascript
 t4y.getHtml();
