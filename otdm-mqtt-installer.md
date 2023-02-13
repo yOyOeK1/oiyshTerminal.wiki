@@ -1,12 +1,12 @@
 ## Legend:
 
-[- info from deb package](#Automatic-information-from-otdm-mqtt-installer-.deb-control)
+[- info from deb package](#)
 
-[- Depends](#Depends)
+[- Depends](#)
 
-[- otdm-mqtt-installer](#otdm-mqtt-installer)
+[- otdm-mqtt-installer](#)
 
-[- CHANGELOG](#CHANGELOG)
+[- CHANGELOG](#)
 
 
 
