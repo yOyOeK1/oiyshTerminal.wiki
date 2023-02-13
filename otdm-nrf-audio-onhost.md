@@ -1,12 +1,12 @@
 ## Legend:
 
- 	 	 	[- info from deb package](#Automatic-information-from-otdm-nrf-audio-onhost-debcontrol)
+ - [info from deb package](#Automatic-information-from-otdm-nrf-audio-onhost-debcontrol)
 
- 	[- otdm-nrf-audio-onhost](otdm-nrf-audio-onhost#otdm-nrf-audio-onhost)
+ - [otdm-nrf-audio-onhost](otdm-nrf-audio-onhost#otdm-nrf-audio-onhost)
 
- 	 	[- Installation / uninstall](otdm-nrf-audio-onhost#Installation--uninstall)
+ - [Installation / uninstall](otdm-nrf-audio-onhost#Installation--uninstall)
 
- 	 	[- CHANGELOG](otdm-nrf-audio-onhost#CHANGELOG)
+ - [CHANGELOG](otdm-nrf-audio-onhost#CHANGELOG)
 
 
 

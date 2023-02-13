@@ -1,10 +1,10 @@
 ## Legend:
 
- 	 	 	[- info from deb package](#Automatic-information-from-otdm-node-red-installer-debcontrol)
+ - [info from deb package](#Automatic-information-from-otdm-node-red-installer-debcontrol)
 
- 	 	[- Depends](otdm-node-red-installer#Depends)
+ - [Depends](otdm-node-red-installer#Depends)
 
- 	 	[- CHANGELOG](otdm-node-red-installer#CHANGELOG)
+ - [CHANGELOG](otdm-node-red-installer#CHANGELOG)
 
 
 
