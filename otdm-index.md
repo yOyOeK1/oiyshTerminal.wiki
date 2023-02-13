@@ -240,19 +240,17 @@
 
 - [Master plan](otdm-yss#Master-plan)
 
- . . . . - [Below is the definition what will be loaded. It's a temporary solution.](otdm-yss#Below-is-the-definition-what-will-be-loaded-Its-a-temporary-solution)
-
  . . . . . - [Branching a site.](otdm-yss#Branching-a-site)
 
  . . . . . - [Sites manager.](otdm-yss#Sites-manager)
 
-- [Instalation (stand alone)](otdm-yss#Instalation-stand-alone)
+ . . - [Installation from otdm-](otdm-yss#Installation-from-otdm-)
 
- . - [Requirements](otdm-yss#Requirements)
+ . . - [Instalation (stand alone)](otdm-yss#Instalation-stand-alone)
 
- . - [Installation from otdm-](otdm-yss#Installation-from-otdm-)
+ . . . - [Requirements](otdm-yss#Requirements)
 
- . - [Installation manually](otdm-yss#Installation-manually)
+ . . . - [Installation manually](otdm-yss#Installation-manually)
 
 - [yss panel Prototype](otdm-yss#yss-panel-Prototype)
 
@@ -299,4 +297,4 @@
 
 
 ---
-**generated**: Mon 13 Feb 2023 04:12:35 PM EST
+**generated**: Mon 13 Feb 2023 04:23:54 PM EST

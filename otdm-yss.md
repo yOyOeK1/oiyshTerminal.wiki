@@ -10,19 +10,17 @@
 
 - [Master plan](#Master-plan)
 
- . . . . - [Below is the definition what will be loaded. It's a temporary solution.](#Below-is-the-definition-what-will-be-loaded-Its-a-temporary-solution)
-
  . . . . . - [Branching a site.](#Branching-a-site)
 
  . . . . . - [Sites manager.](#Sites-manager)
 
-- [Instalation (stand alone)](#Instalation-stand-alone)
+ . . - [Installation from otdm-](#Installation-from-otdm-)
 
- . - [Requirements](#Requirements)
+ . . - [Instalation (stand alone)](#Instalation-stand-alone)
 
- . - [Installation from otdm-](#Installation-from-otdm-)
+ . . . - [Requirements](#Requirements)
 
- . - [Installation manually](#Installation-manually)
+ . . . - [Installation manually](#Installation-manually)
 
 - [yss panel Prototype](#yss-panel-Prototype)
 
@@ -122,34 +120,24 @@ As one  of my favorite role models said "Take over the World!".
 
 Now
 
-##### Below is the definition what will be loaded. It's a temporary solution.
+In main directory of the yss you have directory **./sites** in it you have file `.sites.json`
 
-In Node-reds' flow in the "Main engine" node is a definition of array
+```json
+{
+  "dirs": [
+    "test_functions"
+  ],
+  "externals":[
+    "/home/yoyo/Apps/oiyshTerminal/ySS_calibration/sitesTestExtDir/imageHistory",
 
-```javascript
-msg.yssPages = [
-    {
-      "oName": "s_calibrationPage",
-      "o": null,
-      "dir": "calibration",
-      "jssrc":["s_calibration.js", "s_calibrationPage.js"]
-    },
-    {
-      "oName": "s_apV3SvgPage",
-      "o": null,
+  ]
+}
+
 ```
 
-**oName** - is a class name of your main class site
+Currently you need to mod file by hand. It will change.
 
-**dir** - name of a the sites' home directory
 
-**jssrc** - array of .js files to import during the load process of the yss page
-
-It's only a draft. What I'm aiming for.
-
-In main directory of the yss you have directory **./sites** in it you have directory per site. In every directory is only stuff for one site.
-
-In Node-red flow we have a section responsible for pomping those directories and files to get imports of .js files and others when interface is loading.
 
 Every **site** has a site.json file describing it's relation to your instance of yss.
 
@@ -196,18 +184,7 @@ This section is coming.
 
 ---
 
-# Instalation (stand alone)
-
-**Have in mind it's an ongoing project.**
-
-It's a description of instalation steps for you. And it's the hard way. It's a stand alone installation if your kung-fu is weak we would suggest the .deb route (currently under construction).
-
-## Requirements:
-
-- access to Node-red
-- access to the file system that the Node-red instance is running on
-
-## Installation from otdm-
+### Installation from otdm-
 
 Assuming you have repository setup. Run command...
 
@@ -215,7 +192,18 @@ Assuming you have repository setup. Run command...
 $ apt install otdm-yss
 ```
 
-## Installation manually
+### Instalation (stand alone)
+
+**Have in mind it's an ongoing project.**
+
+It's a description of installation steps for you. And it's the hard way. It's a stand alone installation if your kung-fu is weak we would suggest the .deb route (currently under construction).
+
+#### Requirements:
+
+- access to Node-red
+- access to the file system that the Node-red instance is running on
+
+#### Installation manually
 
 1. Importing flow from this repository:
    
@@ -244,16 +232,6 @@ $ apt install otdm-yss
 var bPath = "/home/yoyo/Apps/oiyshTerminal/ySS_calibration/";
 // set ip address (only ip address) of your instance
 msg.yssWSUrl = "ws://192.168.43.220:1880/ws/yss";
-
-msg.yssPages = [
-    {
-      "oName": "s_calibrationPage",
-      "o": null,
-      "jssrc":["s_calibration.js", "s_calibrationPage.js"]
-    },
-    {
-      "oName": "s_ilooNavPage",
-      "o": nul
 ........
 ```
 
