@@ -1,6 +1,6 @@
 ## Legend:
 
-[- from .deb/control](#Automatic information from otdm-nrf-ot-test .deb/control)
+[- info from deb package](#Automatic information from otdm-nrf-ot-test .deb/control)
 
 [- Installation / uninstall](#Installation / uninstall)
 

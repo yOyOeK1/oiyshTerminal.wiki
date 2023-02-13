@@ -1,6 +1,6 @@
 ## Legend:
 
-[- from .deb/control](#Automatic information from otdm-mrepo .deb/control)
+[- info from deb package](#Automatic information from otdm-mrepo .deb/control)
 
 [- Depends](#Depends)
 

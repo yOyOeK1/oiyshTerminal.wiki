@@ -1,6 +1,6 @@
 ## Legend:
 
-[- from .deb/control](#Automatic information from otdm-intranetrepo-debianish .deb/control)
+[- info from deb package](#Automatic information from otdm-intranetrepo-debianish .deb/control)
 
 [- CHANGELOG](#CHANGELOG)
 
