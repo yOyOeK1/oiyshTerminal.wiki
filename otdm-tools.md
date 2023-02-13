@@ -1,22 +1,22 @@
 ## Legend:
 
-			[- info from deb package](#Automatic-information-from-otdm-tools-debcontrol)
+[			- info from deb package](#Automatic-information-from-otdm-tools-debcontrol)
 
-		[- Depends:](otdm-tools#Depends)
+[		 Depends:](otdm-tools#Depends)
 
-	[- otdm-tools](otdm-tools#otdm-tools)
+[	 otdm-tools](otdm-tools#otdm-tools)
 
-		[- it?](otdm-tools#Why-I-need-it)
+[		 it?](otdm-tools#Why-I-need-it)
 
-			[- otdmDriverProto.py](otdm-tools#Idea-of-otdmDriverProtopy)
+[			 otdmDriverProto.py](otdm-tools#Idea-of-otdmDriverProtopy)
 
-		[- it:](otdm-tools#Examples-of-using-it)
+[		 it:](otdm-tools#Examples-of-using-it)
 
-		[- CHANGELOG](otdm-tools#CHANGELOG)
+[		 CHANGELOG](otdm-tools#CHANGELOG)
 
-		[- NOTES](otdm-tools#NOTES)
+[		 NOTES](otdm-tools#NOTES)
 
-		[- CHANGELOG](otdm-tools#CHANGELOG)
+[		 CHANGELOG](otdm-tools#CHANGELOG)
 
 
 

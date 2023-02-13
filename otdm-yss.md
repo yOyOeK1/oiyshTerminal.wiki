@@ -1,44 +1,44 @@
 ## Legend:
 
-	[- ?](otdm-yss#What-is-in-it-)
+[	 ?](otdm-yss#What-is-in-it-)
 
-	[- Introduction](otdm-yss#Introduction)
+[	 Introduction](otdm-yss#Introduction)
 
-	[- plan](otdm-yss#Master-plan)
+[	 plan](otdm-yss#Master-plan)
 
-					[- solution.](otdm-yss#Below-is-the-definition-what-will-be-loaded-Its-a-temporary-solution)
+[					 solution.](otdm-yss#Below-is-the-definition-what-will-be-loaded-Its-a-temporary-solution)
 
-						[- site.](otdm-yss#Branching-a-site)
+[						 site.](otdm-yss#Branching-a-site)
 
-						[- manager.](otdm-yss#Sites-manager)
+[						 manager.](otdm-yss#Sites-manager)
 
-	[- alone)](otdm-yss#Instalation-stand-alone)
+[	 alone)](otdm-yss#Instalation-stand-alone)
 
-		[- Requirements:](otdm-yss#Requirements)
+[		 Requirements:](otdm-yss#Requirements)
 
-		[- otdm-](otdm-yss#Installation-from-otdm-)
+[		 otdm-](otdm-yss#Installation-from-otdm-)
 
-		[- manually](otdm-yss#Installation-manually)
+[		 manually](otdm-yss#Installation-manually)
 
-	[- Prototype](otdm-yss#yss-panel-Prototype)
+[	 Prototype](otdm-yss#yss-panel-Prototype)
 
-	[- files](otdm-yss#On-top-off-svg-files)
+[	 files](otdm-yss#On-top-off-svg-files)
 
-	[- Three.js](otdm-yss#On-top-off-Threejs)
+[	 Three.js](otdm-yss#On-top-off-Threejs)
 
-		[- t4y:](otdm-yss#Functions--methods-of-t4y)
+[		 t4y:](otdm-yss#Functions--methods-of-t4y)
 
-	[- TODO](otdm-yss#TODO)
+[	 TODO](otdm-yss#TODO)
 
-	[- NOTES](otdm-yss#NOTES)
+[	 NOTES](otdm-yss#NOTES)
 
-	[- CHANGELOG](otdm-yss#CHANGELOG)
+[	 CHANGELOG](otdm-yss#CHANGELOG)
 
-	[- BENCHTABLE](otdm-yss#BENCHTABLE)
+[	 BENCHTABLE](otdm-yss#BENCHTABLE)
 
-		[- Depends:](otdm-yss#Depends)
+[		 Depends:](otdm-yss#Depends)
 
-		[- CHANGELOG](otdm-yss#CHANGELOG)
+[		 CHANGELOG](otdm-yss#CHANGELOG)
 
 
 
