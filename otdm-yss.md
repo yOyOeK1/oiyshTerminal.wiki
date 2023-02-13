@@ -525,7 +525,7 @@ dpkg (0.1.0) unstable; urgency=low
 
   [ B.Ceglik ]
   * first version
-  * push from atom
+  * push from atom 2
   -- B.Ceglik <yoyoek@wp.pl  23-02-09
 
 ---
