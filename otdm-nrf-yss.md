@@ -4,7 +4,7 @@
 
 [	 yss-nrf-yss](otdm-nrf-yss#yss-nrf-yss)
 
-[		 uninstall](otdm-nrf-yss#Installation--uninstall)
+[		 Installation / uninstall](otdm-nrf-yss#Installation--uninstall)
 
 [		 CHANGELOG](otdm-nrf-yss#CHANGELOG)
 

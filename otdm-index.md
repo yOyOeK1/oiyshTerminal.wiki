@@ -10,7 +10,7 @@
 
 [			- info from deb package](#Automatic-information-from-otdm-cmqtt2mysql-debcontrol)
 
-[		 Depends:](otdm-cmqtt2mysql#Depends)
+[		 Depends](otdm-cmqtt2mysql#Depends)
 
 [	 otdm-cmqtt2mysql](otdm-cmqtt2mysql#otdm-cmqtt2mysql)
 
@@ -22,7 +22,7 @@
 
 [			- info from deb package](#Automatic-information-from-otdm-db-init-debcontrol)
 
-[		 Depends:](otdm-db-init#Depends)
+[		 Depends](otdm-db-init#Depends)
 
 [		 CHANGELOG](otdm-db-init#CHANGELOG)
 
@@ -32,7 +32,7 @@
 
 [			- info from deb package](#Automatic-information-from-otdm-db-init-dummy-debcontrol)
 
-[		 Depends:](otdm-db-init-dummy#Depends)
+[		 Depends](otdm-db-init-dummy#Depends)
 
 [		 CHANGELOG](otdm-db-init-dummy#CHANGELOG)
 
@@ -50,7 +50,7 @@
 
 [			- info from deb package](#Automatic-information-from-otdm-installer-dummy-debcontrol)
 
-[		 Depends:](otdm-installer-dummy#Depends)
+[		 Depends](otdm-installer-dummy#Depends)
 
 [		 CHANGELOG](otdm-installer-dummy#CHANGELOG)
 
@@ -76,7 +76,7 @@
 
 [			- info from deb package](#Automatic-information-from-otdm-mqtt-installer-debcontrol)
 
-[		 Depends:](otdm-mqtt-installer#Depends)
+[		 Depends](otdm-mqtt-installer#Depends)
 
 [	 otdm-mqtt-installer](otdm-mqtt-installer#otdm-mqtt-installer)
 
@@ -88,7 +88,7 @@
 
 [			- info from deb package](#Automatic-information-from-otdm-mqtt-installer-dummy-debcontrol)
 
-[		 Depends:](otdm-mqtt-installer-dummy#Depends)
+[		 Depends](otdm-mqtt-installer-dummy#Depends)
 
 [		 CHANGELOG](otdm-mqtt-installer-dummy#CHANGELOG)
 
@@ -98,7 +98,7 @@
 
 [			- info from deb package](#Automatic-information-from-otdm-mrepo-debcontrol)
 
-[		 Depends:](otdm-mrepo#Depends)
+[		 Depends](otdm-mrepo#Depends)
 
 [		 CHANGELOG](otdm-mrepo#CHANGELOG)
 
@@ -108,7 +108,7 @@
 
 [			- info from deb package](#Automatic-information-from-otdm-termux-wake-lock-debcontrol)
 
-[		 Depends:](otdm-termux-wake-lock#Depends)
+[		 Depends](otdm-termux-wake-lock#Depends)
 
 [	 otdm-termux-wake-lock](otdm-termux-wake-lock#otdm-termux-wake-lock)
 
@@ -120,7 +120,7 @@
 
 [			- info from deb package](#Automatic-information-from-otdm-node-red-installer-debcontrol)
 
-[		 Depends:](otdm-node-red-installer#Depends)
+[		 Depends](otdm-node-red-installer#Depends)
 
 [		 CHANGELOG](otdm-node-red-installer#CHANGELOG)
 
@@ -130,7 +130,7 @@
 
 [			- info from deb package](#Automatic-information-from-otdm-node-red-installer-dummy-debcontrol)
 
-[		 Depends:](otdm-node-red-installer-dummy#Depends)
+[		 Depends](otdm-node-red-installer-dummy#Depends)
 
 [		 CHANGELOG](otdm-node-red-installer-dummy#CHANGELOG)
 
@@ -142,7 +142,7 @@
 
 [	 yss-nrf-yss](otdm-nrf-yss#yss-nrf-yss)
 
-[		 uninstall](otdm-nrf-yss#Installation--uninstall)
+[		 Installation / uninstall](otdm-nrf-yss#Installation--uninstall)
 
 [		 CHANGELOG](otdm-nrf-yss#CHANGELOG)
 
@@ -154,7 +154,7 @@
 
 [	 otdm-nrf-ot-test](otdm-nrf-ot-test#otdm-nrf-ot-test)
 
-[		 uninstall](otdm-nrf-ot-test#Installation--uninstall)
+[		 Installation / uninstall](otdm-nrf-ot-test#Installation--uninstall)
 
 [		 CHANGELOG](otdm-nrf-ot-test#CHANGELOG)
 
@@ -166,7 +166,7 @@
 
 [	 otdm-nrf-audio-onhost](otdm-nrf-audio-onhost#otdm-nrf-audio-onhost)
 
-[		 uninstall](otdm-nrf-audio-onhost#Installation--uninstall)
+[		 Installation / uninstall](otdm-nrf-audio-onhost#Installation--uninstall)
 
 [		 CHANGELOG](otdm-nrf-audio-onhost#CHANGELOG)
 
@@ -176,7 +176,7 @@
 
 [			- info from deb package](#Automatic-information-from-otdm-nrf-hhbell-binary-debcontrol)
 
-[		 uninstall](otdm-nrf-hhbell-binary#Installation--uninstall)
+[		 Installation / uninstall](otdm-nrf-hhbell-binary#Installation--uninstall)
 
 [		 CHANGELOG](otdm-nrf-hhbell-binary#CHANGELOG)
 
@@ -184,33 +184,33 @@
 
 ## otdm-yss
 
-[	 ?](otdm-yss#What-is-in-it-)
+[	 What is in it ?](otdm-yss#What-is-in-it-)
 
 [	 Introduction](otdm-yss#Introduction)
 
-[	 plan](otdm-yss#Master-plan)
+[	 Master plan](otdm-yss#Master-plan)
 
-[					 solution.](otdm-yss#Below-is-the-definition-what-will-be-loaded-Its-a-temporary-solution)
+[					 Below is the definition what will be loaded. It's a temporary solution.](otdm-yss#Below-is-the-definition-what-will-be-loaded-Its-a-temporary-solution)
 
-[						 site.](otdm-yss#Branching-a-site)
+[						 Branching a site.](otdm-yss#Branching-a-site)
 
-[						 manager.](otdm-yss#Sites-manager)
+[						 Sites manager.](otdm-yss#Sites-manager)
 
-[	 alone)](otdm-yss#Instalation-stand-alone)
+[	 Instalation (stand alone)](otdm-yss#Instalation-stand-alone)
 
-[		 Requirements:](otdm-yss#Requirements)
+[		 Requirements](otdm-yss#Requirements)
 
-[		 otdm-](otdm-yss#Installation-from-otdm-)
+[		 Installation from otdm-](otdm-yss#Installation-from-otdm-)
 
-[		 manually](otdm-yss#Installation-manually)
+[		 Installation manually](otdm-yss#Installation-manually)
 
-[	 Prototype](otdm-yss#yss-panel-Prototype)
+[	 yss panel Prototype](otdm-yss#yss-panel-Prototype)
 
-[	 files](otdm-yss#On-top-off-svg-files)
+[	 On top off .svg files](otdm-yss#On-top-off-svg-files)
 
-[	 Three.js](otdm-yss#On-top-off-Threejs)
+[	 On top off Three.js](otdm-yss#On-top-off-Threejs)
 
-[		 t4y:](otdm-yss#Functions--methods-of-t4y)
+[		 Functions / methods of t4y](otdm-yss#Functions--methods-of-t4y)
 
 [	 TODO](otdm-yss#TODO)
 
@@ -220,7 +220,7 @@
 
 [	 BENCHTABLE](otdm-yss#BENCHTABLE)
 
-[		 Depends:](otdm-yss#Depends)
+[		 Depends](otdm-yss#Depends)
 
 [		 CHANGELOG](otdm-yss#CHANGELOG)
 
@@ -230,15 +230,15 @@
 
 [			- info from deb package](#Automatic-information-from-otdm-tools-debcontrol)
 
-[		 Depends:](otdm-tools#Depends)
+[		 Depends](otdm-tools#Depends)
 
 [	 otdm-tools](otdm-tools#otdm-tools)
 
-[		 it?](otdm-tools#Why-I-need-it)
+[		 Why I need it?](otdm-tools#Why-I-need-it)
 
-[			 otdmDriverProto.py](otdm-tools#Idea-of-otdmDriverProtopy)
+[			 Idea of otdmDriverProto.py](otdm-tools#Idea-of-otdmDriverProtopy)
 
-[		 it:](otdm-tools#Examples-of-using-it)
+[		 Examples of using it](otdm-tools#Examples-of-using-it)
 
 [		 CHANGELOG](otdm-tools#CHANGELOG)
 
@@ -249,4 +249,4 @@
 
 
 ---
-generated: Mon 13 Feb 2023 02:53:34 PM EST
+generated: Mon 13 Feb 2023 02:54:09 PM EST

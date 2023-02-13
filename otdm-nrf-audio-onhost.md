@@ -4,7 +4,7 @@
 
 [	 otdm-nrf-audio-onhost](otdm-nrf-audio-onhost#otdm-nrf-audio-onhost)
 
-[		 uninstall](otdm-nrf-audio-onhost#Installation--uninstall)
+[		 Installation / uninstall](otdm-nrf-audio-onhost#Installation--uninstall)
 
 [		 CHANGELOG](otdm-nrf-audio-onhost#CHANGELOG)
 

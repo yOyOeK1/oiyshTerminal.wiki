@@ -2,7 +2,7 @@
 
 [			- info from deb package](#Automatic-information-from-otdm-termux-wake-lock-debcontrol)
 
-[		 Depends:](otdm-termux-wake-lock#Depends)
+[		 Depends](otdm-termux-wake-lock#Depends)
 
 [	 otdm-termux-wake-lock](otdm-termux-wake-lock#otdm-termux-wake-lock)
 

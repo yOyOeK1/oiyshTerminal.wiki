@@ -4,7 +4,7 @@
 
 [	 otdm-nrf-ot-test](otdm-nrf-ot-test#otdm-nrf-ot-test)
 
-[		 uninstall](otdm-nrf-ot-test#Installation--uninstall)
+[		 Installation / uninstall](otdm-nrf-ot-test#Installation--uninstall)
 
 [		 CHANGELOG](otdm-nrf-ot-test#CHANGELOG)
 
