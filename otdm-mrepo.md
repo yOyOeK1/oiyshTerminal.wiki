@@ -38,7 +38,11 @@ Description: Add otdm main repository to github.
 #Depends:
 jq
 [otdm-tools](./otdm-tools)
-\n\n---\n\n
+
+
+---
+
+
 otdm-mrepo
 
 Adds main git hub oiyshTerminal repository for apt / dpkg systems.

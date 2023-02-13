@@ -73,7 +73,11 @@ Description: ySS base package. In otdm family. Web base yss interface / file.
     
 cowsay
 [otdm-nrf-yss](./otdm-nrf-yss)
-\n\n---\n\n
+
+
+---
+
+
 # What is in it ?
 
 **yss** Is a set of helping functions and mechanisms to get a web browser page with menu, shaders, colors invert, red-black, rotation, ... It also provides a remote Screens Managment functionality (in action: https://www.youtube.com/watch?v=fz_WaZtpGYo).

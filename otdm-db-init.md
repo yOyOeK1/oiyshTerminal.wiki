@@ -41,7 +41,11 @@ Description: It will install if not installed then setup mariadb or mysql
 mariadb-static
 mariadb-server
 mariadb
-\n\n---\n\n
+
+
+---
+
+
 otdm-db-init
 
 It will install if not installed in the system mariadb or mysql. Then it will

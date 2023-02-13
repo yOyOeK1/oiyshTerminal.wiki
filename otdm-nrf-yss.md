@@ -38,7 +38,11 @@ Description: Node-red flow for making yss possible.
 [otdm-tools](./otdm-tools)
 [otdm-node-red-installer](./otdm-node-red-installer)
 [otdm-node-red-installer-dummy](./otdm-node-red-installer-dummy)
-\n\n---\n\n
+
+
+---
+
+
 # yss-nrf-yss
 
 This one will install if it's not there a flow for yss back-end. It sets flow with:

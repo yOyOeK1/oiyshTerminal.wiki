@@ -49,7 +49,11 @@ jq
 python
 (>=3.0)
 python3
-\n\n---\n\n
+
+
+---
+
+
 otdm-installer-dummy
 
 It's a path to break a tool list dependency. 

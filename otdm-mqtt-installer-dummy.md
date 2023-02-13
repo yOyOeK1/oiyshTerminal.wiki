@@ -44,7 +44,11 @@ Description: It's a dummy package to break a tool of dependencis
 #Depends:
 jq
 [otdm-tools](./otdm-tools)
-\n\n---\n\n
+
+
+---
+
+
 otdm-mqtt-installer-dummy
 
 It's a path to break a tool list dependency.

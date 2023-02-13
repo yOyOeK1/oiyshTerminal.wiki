@@ -38,7 +38,11 @@ Description: Node-red flow for testing oiyshTerminal instance.
 [otdm-tools](./otdm-tools)
 [otdm-node-red-installer](./otdm-node-red-installer)
 [otdm-node-red-installer-dummy](./otdm-node-red-installer-dummy)
-\n\n---\n\n
+
+
+---
+
+
 # otdm-nrf-ot-test
 
 Node-RED flow for testing oiyshTerminal status. It checks:
