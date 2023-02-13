@@ -14,7 +14,7 @@
 
 [- Sites manager.](#Sites-manager)
 
-[- Instalation (stand alone)](#Instalation-(stand-alone))
+[- Instalation (stand alone)](#Instalation-stand-alone)
 
 [- Requirements](#Requirements)
 
