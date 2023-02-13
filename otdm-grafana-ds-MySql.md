@@ -2,7 +2,7 @@
 
 [- info from deb package](#Automatic-information-from-otdm-grafana-ds-MySql-debcontrol)
 
-[- CHANGELOG](#CHANGELOG)
+[- CHANGELOG](otdm-grafana-ds-MySql#CHANGELOG)
 
 
 

@@ -2,7 +2,7 @@
 
 [- info from deb package](#Automatic-information-from-otdm-intranetrepo-debianish-debcontrol)
 
-[- CHANGELOG](#CHANGELOG)
+[- CHANGELOG](otdm-intranetrepo-debianish#CHANGELOG)
 
 
 

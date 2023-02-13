@@ -2,9 +2,9 @@
 
 [- info from deb package](#Automatic-information-from-otdm-db-init-dummy-debcontrol)
 
-[- Depends](#Depends)
+[- Depends](otdm-db-init-dummy#Depends)
 
-[- CHANGELOG](#CHANGELOG)
+[- CHANGELOG](otdm-db-init-dummy#CHANGELOG)
 
 
 

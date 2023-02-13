@@ -2,11 +2,11 @@
 
 [- info from deb package](#Automatic-information-from-otdm-nrf-audio-onhost-debcontrol)
 
-[- otdm-nrf-audio-onhost](#otdm-nrf-audio-onhost)
+[- otdm-nrf-audio-onhost](otdm-nrf-audio-onhost#otdm-nrf-audio-onhost)
 
-[- Installation / uninstall](#Installation--uninstall)
+[- Installation / uninstall](otdm-nrf-audio-onhost#Installation--uninstall)
 
-[- CHANGELOG](#CHANGELOG)
+[- CHANGELOG](otdm-nrf-audio-onhost#CHANGELOG)
 
 
 

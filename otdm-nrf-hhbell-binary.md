@@ -2,9 +2,9 @@
 
 [- info from deb package](#Automatic-information-from-otdm-nrf-hhbell-binary-debcontrol)
 
-[- Installation / uninstall](#Installation--uninstall)
+[- Installation / uninstall](otdm-nrf-hhbell-binary#Installation--uninstall)
 
-[- CHANGELOG](#CHANGELOG)
+[- CHANGELOG](otdm-nrf-hhbell-binary#CHANGELOG)
 
 
 

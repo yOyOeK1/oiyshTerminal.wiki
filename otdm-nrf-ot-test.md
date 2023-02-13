@@ -2,11 +2,11 @@
 
 [- info from deb package](#Automatic-information-from-otdm-nrf-ot-test-debcontrol)
 
-[- otdm-nrf-ot-test](#otdm-nrf-ot-test)
+[- otdm-nrf-ot-test](otdm-nrf-ot-test#otdm-nrf-ot-test)
 
-[- Installation / uninstall](#Installation--uninstall)
+[- Installation / uninstall](otdm-nrf-ot-test#Installation--uninstall)
 
-[- CHANGELOG](#CHANGELOG)
+[- CHANGELOG](otdm-nrf-ot-test#CHANGELOG)
 
 
 

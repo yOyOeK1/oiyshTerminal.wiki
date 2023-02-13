@@ -2,11 +2,11 @@
 
 [- info from deb package](#Automatic-information-from-otdm-cmqtt2mysql-debcontrol)
 
-[- Depends](#Depends)
+[- Depends](otdm-cmqtt2mysql#Depends)
 
-[- otdm-cmqtt2mysql](#otdm-cmqtt2mysql)
+[- otdm-cmqtt2mysql](otdm-cmqtt2mysql#otdm-cmqtt2mysql)
 
-[- CHANGELOG](#CHANGELOG)
+[- CHANGELOG](otdm-cmqtt2mysql#CHANGELOG)
 
 
 

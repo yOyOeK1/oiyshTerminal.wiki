@@ -2,11 +2,11 @@
 
 [- info from deb package](#Automatic-information-from-otdm-nrf-yss-debcontrol)
 
-[- yss-nrf-yss](#yss-nrf-yss)
+[- yss-nrf-yss](otdm-nrf-yss#yss-nrf-yss)
 
-[- Installation / uninstall](#Installation--uninstall)
+[- Installation / uninstall](otdm-nrf-yss#Installation--uninstall)
 
-[- CHANGELOG](#CHANGELOG)
+[- CHANGELOG](otdm-nrf-yss#CHANGELOG)
 
 
 

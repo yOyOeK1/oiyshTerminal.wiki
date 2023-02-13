@@ -2,11 +2,11 @@
 
 [- info from deb package](#Automatic-information-from-otdm-mqtt-installer-debcontrol)
 
-[- Depends](#Depends)
+[- Depends](otdm-mqtt-installer#Depends)
 
-[- otdm-mqtt-installer](#otdm-mqtt-installer)
+[- otdm-mqtt-installer](otdm-mqtt-installer#otdm-mqtt-installer)
 
-[- CHANGELOG](#CHANGELOG)
+[- CHANGELOG](otdm-mqtt-installer#CHANGELOG)
 
 
 
