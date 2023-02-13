@@ -1,10 +1,10 @@
 ## Legend:
 
-[- info from deb package](#Automatic-information-from-otdm-mrepo-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-mrepo-debcontrol)
 
-[- Depends](otdm-mrepo#Depends)
+		[- info from deb package](#Depends)
 
-[- CHANGELOG](otdm-mrepo#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 

@@ -1,12 +1,12 @@
 ## Legend:
 
-[- info from deb package](#Automatic-information-from-otdm-cmqtt2mysql-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-cmqtt2mysql-debcontrol)
 
-[- Depends](otdm-cmqtt2mysql#Depends)
+		[- info from deb package](#Depends)
 
-[- otdm-cmqtt2mysql](otdm-cmqtt2mysql#otdm-cmqtt2mysql)
+	[- info from deb package](#otdm-cmqtt2mysql)
 
-[- CHANGELOG](otdm-cmqtt2mysql#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 

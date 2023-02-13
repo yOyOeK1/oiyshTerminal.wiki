@@ -1,12 +1,12 @@
 ## Legend:
 
-[- info from deb package](#Automatic-information-from-otdm-termux-wake-lock-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-termux-wake-lock-debcontrol)
 
-[- Depends](otdm-termux-wake-lock#Depends)
+		[- info from deb package](#Depends)
 
-[- otdm-termux-wake-lock](otdm-termux-wake-lock#otdm-termux-wake-lock)
+	[- info from deb package](#otdm-termux-wake-lock)
 
-[- CHANGELOG](otdm-termux-wake-lock#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 

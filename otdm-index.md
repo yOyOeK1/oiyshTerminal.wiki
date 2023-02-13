@@ -8,245 +8,245 @@
 
 ## otdm-cmqtt2mysql
 
-[- info from deb package](#Automatic-information-from-otdm-cmqtt2mysql-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-cmqtt2mysql-debcontrol)
 
-[- Depends](otdm-cmqtt2mysql#Depends)
+		[- info from deb package](#Depends)
 
-[- otdm-cmqtt2mysql](otdm-cmqtt2mysql#otdm-cmqtt2mysql)
+	[- info from deb package](#otdm-cmqtt2mysql)
 
-[- CHANGELOG](otdm-cmqtt2mysql#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-db-init
 
-[- info from deb package](#Automatic-information-from-otdm-db-init-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-db-init-debcontrol)
 
-[- Depends](otdm-db-init#Depends)
+		[- info from deb package](#Depends)
 
-[- CHANGELOG](otdm-db-init#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-db-init-dummy
 
-[- info from deb package](#Automatic-information-from-otdm-db-init-dummy-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-db-init-dummy-debcontrol)
 
-[- Depends](otdm-db-init-dummy#Depends)
+		[- info from deb package](#Depends)
 
-[- CHANGELOG](otdm-db-init-dummy#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-grafana-ds-MySql
 
-[- info from deb package](#Automatic-information-from-otdm-grafana-ds-MySql-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-grafana-ds-MySql-debcontrol)
 
-[- CHANGELOG](otdm-grafana-ds-MySql#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-installer-dummy
 
-[- info from deb package](#Automatic-information-from-otdm-installer-dummy-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-installer-dummy-debcontrol)
 
-[- Depends](otdm-installer-dummy#Depends)
+		[- info from deb package](#Depends)
 
-[- CHANGELOG](otdm-installer-dummy#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-intranetrepo-debianish
 
-[- info from deb package](#Automatic-information-from-otdm-intranetrepo-debianish-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-intranetrepo-debianish-debcontrol)
 
-[- CHANGELOG](otdm-intranetrepo-debianish#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-intranetrepo-termux
 
-[- info from deb package](#Automatic-information-from-otdm-intranetrepo-termux-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-intranetrepo-termux-debcontrol)
 
-[- CHANGELOG](otdm-intranetrepo-termux#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-mqtt-installer
 
-[- info from deb package](#Automatic-information-from-otdm-mqtt-installer-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-mqtt-installer-debcontrol)
 
-[- Depends](otdm-mqtt-installer#Depends)
+		[- info from deb package](#Depends)
 
-[- otdm-mqtt-installer](otdm-mqtt-installer#otdm-mqtt-installer)
+	[- info from deb package](#otdm-mqtt-installer)
 
-[- CHANGELOG](otdm-mqtt-installer#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-mqtt-installer-dummy
 
-[- info from deb package](#Automatic-information-from-otdm-mqtt-installer-dummy-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-mqtt-installer-dummy-debcontrol)
 
-[- Depends](otdm-mqtt-installer-dummy#Depends)
+		[- info from deb package](#Depends)
 
-[- CHANGELOG](otdm-mqtt-installer-dummy#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-mrepo
 
-[- info from deb package](#Automatic-information-from-otdm-mrepo-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-mrepo-debcontrol)
 
-[- Depends](otdm-mrepo#Depends)
+		[- info from deb package](#Depends)
 
-[- CHANGELOG](otdm-mrepo#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-termux-wake-lock
 
-[- info from deb package](#Automatic-information-from-otdm-termux-wake-lock-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-termux-wake-lock-debcontrol)
 
-[- Depends](otdm-termux-wake-lock#Depends)
+		[- info from deb package](#Depends)
 
-[- otdm-termux-wake-lock](otdm-termux-wake-lock#otdm-termux-wake-lock)
+	[- info from deb package](#otdm-termux-wake-lock)
 
-[- CHANGELOG](otdm-termux-wake-lock#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-node-red-installer
 
-[- info from deb package](#Automatic-information-from-otdm-node-red-installer-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-node-red-installer-debcontrol)
 
-[- Depends](otdm-node-red-installer#Depends)
+		[- info from deb package](#Depends)
 
-[- CHANGELOG](otdm-node-red-installer#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-node-red-installer-dummy
 
-[- info from deb package](#Automatic-information-from-otdm-node-red-installer-dummy-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-node-red-installer-dummy-debcontrol)
 
-[- Depends](otdm-node-red-installer-dummy#Depends)
+		[- info from deb package](#Depends)
 
-[- CHANGELOG](otdm-node-red-installer-dummy#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-nrf-yss
 
-[- info from deb package](#Automatic-information-from-otdm-nrf-yss-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-nrf-yss-debcontrol)
 
-[- yss-nrf-yss](otdm-nrf-yss#yss-nrf-yss)
+	[- info from deb package](#yss-nrf-yss)
 
-[- Installation / uninstall](otdm-nrf-yss#Installation--uninstall)
+		[- info from deb package](#Installation--uninstall)
 
-[- CHANGELOG](otdm-nrf-yss#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-nrf-ot-test
 
-[- info from deb package](#Automatic-information-from-otdm-nrf-ot-test-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-nrf-ot-test-debcontrol)
 
-[- otdm-nrf-ot-test](otdm-nrf-ot-test#otdm-nrf-ot-test)
+	[- info from deb package](#otdm-nrf-ot-test)
 
-[- Installation / uninstall](otdm-nrf-ot-test#Installation--uninstall)
+		[- info from deb package](#Installation--uninstall)
 
-[- CHANGELOG](otdm-nrf-ot-test#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-nrf-audio-onhost
 
-[- info from deb package](#Automatic-information-from-otdm-nrf-audio-onhost-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-nrf-audio-onhost-debcontrol)
 
-[- otdm-nrf-audio-onhost](otdm-nrf-audio-onhost#otdm-nrf-audio-onhost)
+	[- info from deb package](#otdm-nrf-audio-onhost)
 
-[- Installation / uninstall](otdm-nrf-audio-onhost#Installation--uninstall)
+		[- info from deb package](#Installation--uninstall)
 
-[- CHANGELOG](otdm-nrf-audio-onhost#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-nrf-hhbell-binary
 
-[- info from deb package](#Automatic-information-from-otdm-nrf-hhbell-binary-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-nrf-hhbell-binary-debcontrol)
 
-[- Installation / uninstall](otdm-nrf-hhbell-binary#Installation--uninstall)
+		[- info from deb package](#Installation--uninstall)
 
-[- CHANGELOG](otdm-nrf-hhbell-binary#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-yss
 
-[- What is in it ?](otdm-yss#What-is-in-it-)
+	[- info from deb package](#What-is-in-it-)
 
-[- Introduction](otdm-yss#Introduction)
+	[- info from deb package](#Introduction)
 
-[- Master plan](otdm-yss#Master-plan)
+	[- info from deb package](#Master-plan)
 
-[- Below is the definition what will be loaded. It's a temporary solution.](otdm-yss#Below-is-the-definition-what-will-be-loaded-Its-a-temporary-solution)
+					[- info from deb package](#Below-is-the-definition-what-will-be-loaded-Its-a-temporary-solution)
 
-[- Branching a site.](otdm-yss#Branching-a-site)
+						[- info from deb package](#Branching-a-site)
 
-[- Sites manager.](otdm-yss#Sites-manager)
+						[- info from deb package](#Sites-manager)
 
-[- Instalation (stand alone)](otdm-yss#Instalation-stand-alone)
+	[- info from deb package](#Instalation-stand-alone)
 
-[- Requirements](otdm-yss#Requirements)
+		[- info from deb package](#Requirements)
 
-[- Installation from otdm-](otdm-yss#Installation-from-otdm-)
+		[- info from deb package](#Installation-from-otdm-)
 
-[- Installation manually](otdm-yss#Installation-manually)
+		[- info from deb package](#Installation-manually)
 
-[- yss panel Prototype](otdm-yss#yss-panel-Prototype)
+	[- info from deb package](#yss-panel-Prototype)
 
-[- On top off .svg files](otdm-yss#On-top-off-svg-files)
+	[- info from deb package](#On-top-off-svg-files)
 
-[- On top off Three.js](otdm-yss#On-top-off-Threejs)
+	[- info from deb package](#On-top-off-Threejs)
 
-[- Functions / methods of t4y](otdm-yss#Functions--methods-of-t4y)
+		[- info from deb package](#Functions--methods-of-t4y)
 
-[- TODO](otdm-yss#TODO)
+	[- info from deb package](#TODO)
 
-[- NOTES](otdm-yss#NOTES)
+	[- info from deb package](#NOTES)
 
-[- CHANGELOG](otdm-yss#CHANGELOG)
+	[- info from deb package](#CHANGELOG)
 
-[- BENCHTABLE](otdm-yss#BENCHTABLE)
+	[- info from deb package](#BENCHTABLE)
 
-[- Depends](otdm-yss#Depends)
+		[- info from deb package](#Depends)
 
-[- CHANGELOG](otdm-yss#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ## otdm-tools
 
-[- info from deb package](#Automatic-information-from-otdm-tools-debcontrol)
+			[- info from deb package](#Automatic-information-from-otdm-tools-debcontrol)
 
-[- Depends](otdm-tools#Depends)
+		[- info from deb package](#Depends)
 
-[- otdm-tools](otdm-tools#otdm-tools)
+	[- info from deb package](#otdm-tools)
 
-[- Why I need it?](otdm-tools#Why-I-need-it)
+		[- info from deb package](#Why-I-need-it)
 
-[- Idea of otdmDriverProto.py](otdm-tools#Idea-of-otdmDriverProtopy)
+			[- info from deb package](#Idea-of-otdmDriverProtopy)
 
-[- Examples of using it](otdm-tools#Examples-of-using-it)
+		[- info from deb package](#Examples-of-using-it)
 
-[- CHANGELOG](otdm-tools#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
-[- NOTES](otdm-tools#NOTES)
+		[- info from deb package](#NOTES)
 
-[- CHANGELOG](otdm-tools#CHANGELOG)
+		[- info from deb package](#CHANGELOG)
 
 
 
 ---
-generated: Mon 13 Feb 2023 02:31:32 PM EST
+generated: Mon 13 Feb 2023 02:49:19 PM EST
