@@ -1,5 +1,7 @@
 ## Legend:
 
+ . . - [info from deb package](#Automatic-information-from-otdm-yss-debcontrol)
+
 - [What is in it ?](otdm-yss#What-is-in-it-)
 
 - [Introduction](otdm-yss#Introduction)
@@ -139,6 +141,29 @@
 
 
 
+
+
+### Automatic information from otdm-yss .deb/control
+
+Package: otdm-yss
+
+Version: 0.1.4
+
+Section: base
+
+Priority: optional
+
+Architecture: all
+
+Depends: cowsay, otdm-nrf-yss
+
+Maintainer: yoyoek@wp.pl
+
+Homepage: https://github.com/yOyOeK1/oiyshTerminal/ySS_calibration
+
+Description: ySS base package. In otdm family. Web base yss interface / file.
+
+  Fast and easy way to build your HMI
 # What is in it ?
 
 **yss** Is a set of helping functions and mechanisms to get a web browser page with menu, shaders, colors invert, red-black, rotation, ... It also provides a remote Screens Managment functionality (in action: https://www.youtube.com/watch?v=fz_WaZtpGYo).

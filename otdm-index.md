@@ -220,6 +220,8 @@
 
 ## otdm-yss
 
+ . . - [info from deb package](#Automatic-information-from-otdm-yss-debcontrol)
+
 - [What is in it ?](otdm-yss#What-is-in-it-)
 
 - [Introduction](otdm-yss#Introduction)
@@ -383,4 +385,4 @@
 
 
 ---
-generated: Mon 13 Feb 2023 03:40:04 PM EST
+generated: Mon 13 Feb 2023 03:43:19 PM EST
