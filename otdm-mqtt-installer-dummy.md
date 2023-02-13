@@ -11,7 +11,7 @@
 
 
 
-### Automatic information from  otdm-mqtt-installer-dummy .deb/control
+### Automatic information from otdm-mqtt-installer-dummy .deb/control
 
 Package:otdm-mqtt-installer-dummy
 

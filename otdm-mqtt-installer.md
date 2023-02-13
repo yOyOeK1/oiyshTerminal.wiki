@@ -13,7 +13,7 @@
 
 
 
-### Automatic information from  otdm-mqtt-installer .deb/control
+### Automatic information from otdm-mqtt-installer .deb/control
 
 Package:otdm-mqtt-installer
 

@@ -11,7 +11,7 @@
 
 
 
-### Automatic information from  otdm-db-init .deb/control
+### Automatic information from otdm-db-init .deb/control
 
 Package:otdm-db-init
 

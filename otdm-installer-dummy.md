@@ -11,7 +11,7 @@
 
 
 
-### Automatic information from  otdm-installer-dummy .deb/control
+### Automatic information from otdm-installer-dummy .deb/control
 
 Package:otdm-installer-dummy
 

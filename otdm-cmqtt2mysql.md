@@ -13,7 +13,7 @@
 
 
 
-### Automatic information from  otdm-cmqtt2mysql .deb/control
+### Automatic information from otdm-cmqtt2mysql .deb/control
 
 Package:otdm-cmqtt2mysql
 

@@ -11,7 +11,7 @@
 
 
 
-### Automatic information from  otdm-mrepo .deb/control
+### Automatic information from otdm-mrepo .deb/control
 
 Package:otdm-mrepo
 

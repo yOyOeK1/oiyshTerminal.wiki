@@ -9,7 +9,7 @@
 
 
 
-### Automatic information from  otdm-grafana-ds-MySql .deb/control
+### Automatic information from otdm-grafana-ds-MySql .deb/control
 
 Package: otdm-grafana-ds-mysql
 

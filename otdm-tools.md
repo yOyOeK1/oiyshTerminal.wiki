@@ -23,7 +23,7 @@
 
 
 
-### Automatic information from  otdm-tools .deb/control
+### Automatic information from otdm-tools .deb/control
 
 Package:otdm-tools
 

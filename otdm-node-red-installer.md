@@ -11,7 +11,7 @@
 
 
 
-### Automatic information from  otdm-node-red-installer .deb/control
+### Automatic information from otdm-node-red-installer .deb/control
 
 Package:otdm-node-red-installer
 

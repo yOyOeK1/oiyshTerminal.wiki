@@ -9,7 +9,7 @@
 
 
 
-### Automatic information from  otdm-intranetrepo-termux .deb/control
+### Automatic information from otdm-intranetrepo-termux .deb/control
 
 Package: otdm-intranetrepo-termux
 

@@ -9,7 +9,7 @@
 
 
 
-### Automatic information from  otdm-intranetrepo-debianish .deb/control
+### Automatic information from otdm-intranetrepo-debianish .deb/control
 
 Package: otdm-intranetrepo-debianish
 

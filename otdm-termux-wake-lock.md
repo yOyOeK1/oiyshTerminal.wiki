@@ -13,7 +13,7 @@
 
 
 
-### Automatic information from  otdm-termux-wake-lock .deb/control
+### Automatic information from otdm-termux-wake-lock .deb/control
 
 Package: otdm-termux-wake-lock
 
