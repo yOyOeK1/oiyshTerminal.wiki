@@ -8,13 +8,15 @@
 
 - [Introduction](#Introduction)
 
+ . - [Videos with yss in action](#Videos-with-yss-in-action)
+
 - [Master plan](#Master-plan)
 
  . - [Branching a site.](#Branching-a-site)
 
  . . . . . - [Sites manager.](#Sites-manager)
 
- . . - [Installation from otdm-](#Installation-from-otdm-)
+ . . - [Installation from dpkg / apk / pkg / ....](#Installation-from-dpkg--apk--pkg--)
 
  . . - [Instalation (stand alone)](#Instalation-stand-alone)
 
@@ -94,6 +96,14 @@ It gives you access to librarys: three.js, jquery, jquery mobile, d3.js, svg.js,
 
 It is a part of a oiyshTerminal ecosystem. As a solution to have an alterative to node-dashboard or other custom-built web pages. It is providing you a set of helpers to make your page live fast! The fact that you don't have to touch css for me is perfect! My plan is to make your eye candy instrument / view / site easy simply by drawing it in svg :) or in blender making glb file. As you draw it that way it is.
 
+
+
+## Videos with yss in action:
+
+Use url: https://www.youtube.com/results?search_query=yoyoke1+yss
+
+
+
 **Example scenario:** Something that you would like to monitor and you have some "live" view of sensor readings in sleek form. You know how to make nice image in .svg or .glb. You draw it. Numbers are temporary in drawing app. They need to be text not curves. They need to have a name set up as objects for identification. This .svg can be animated using yss. Data comming from your sensor can be passed to Node-red. Then you "link it" in the flow nodes. **msg** is as expected :)
 
 *In Node-red*
@@ -140,8 +150,6 @@ In main directory of the yss you have directory **./sites** in it you have file 
 
 Currently you need to mod file by hand. It will change.
 
-
-
 ## Branching a site.
 
 One button branching solution.
@@ -160,11 +168,11 @@ Make Branching of a selected one.
 
 List all posible to install / upgrade / uninstall from local instance and repositoy. (Somehow this needs to talk to dpkg on your system or get data from yy git ?)
 
-This section is coming.
+This section is coming as **otdm-yss-otdm** [link...](https://github.com/yOyOeK1/oiyshTerminal/blob/main/ySS_calibration/sitesTestExtDir/otdm/README.md)
 
 ---
 
-### Installation from otdm-
+### Installation from dpkg / apk / pkg / ....
 
 If you don't have repository setup on your system select one for you: [ubuntu](https://github.com/yOyOeK1/oiyshTerminal/blob/main/otdm-ubuntu-vanilla-install.md), [termux](https://github.com/yOyOeK1/oiyshTerminal/blob/main/OTDM_Termux.md). Then...
 

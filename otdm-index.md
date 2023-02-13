@@ -238,13 +238,15 @@
 
 - [Introduction](otdm-yss#Introduction)
 
+ . - [Videos with yss in action](otdm-yss#Videos-with-yss-in-action)
+
 - [Master plan](otdm-yss#Master-plan)
 
  . - [Branching a site.](otdm-yss#Branching-a-site)
 
  . . . . . - [Sites manager.](otdm-yss#Sites-manager)
 
- . . - [Installation from otdm-](otdm-yss#Installation-from-otdm-)
+ . . - [Installation from dpkg / apk / pkg / ....](otdm-yss#Installation-from-dpkg--apk--pkg--)
 
  . . - [Instalation (stand alone)](otdm-yss#Instalation-stand-alone)
 
@@ -301,4 +303,4 @@
 
 
 ---
-**generated**: Mon 13 Feb 2023 04:59:14 PM EST
+**generated**: Mon 13 Feb 2023 05:08:16 PM EST
