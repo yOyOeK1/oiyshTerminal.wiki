@@ -258,6 +258,102 @@
 
  . - [Depends](otdm-yss#Depends)
 
+- [What is in it ?](otdm-yss#What-is-in-it-)
+
+- [Table of Contents](otdm-yss#Table-of-Contents)
+
+- [Introduction](otdm-yss#Introduction)
+
+- [Master plan](otdm-yss#Master-plan)
+
+ . . . . - [Below is the definition what will be loaded. It's a temporary solution.](otdm-yss#Below-is-the-definition-what-will-be-loaded-Its-a-temporary-solution)
+
+ . . . . . - [Branching a site.](otdm-yss#Branching-a-site)
+
+ . . . . . - [Sites manager.](otdm-yss#Sites-manager)
+
+- [Instalation (stand alone)](otdm-yss#Instalation-stand-alone)
+
+ . - [Requirements](otdm-yss#Requirements)
+
+ . - [Instalation steps](otdm-yss#Instalation-steps)
+
+- [yss panel Prototype](otdm-yss#yss-panel-Prototype)
+
+- [On top off .svg files](otdm-yss#On-top-off-svg-files)
+
+- [On top off Three.js](otdm-yss#On-top-off-Threejs)
+
+ . - [Functions / methodes of t4y](otdm-yss#Functions--methodes-of-t4y)
+
+- [TODO](otdm-yss#TODO)
+
+- [NOTES](otdm-yss#NOTES)
+
+- [CHANGELOG](otdm-yss#CHANGELOG)
+
+- [BENCHTABLE](otdm-yss#BENCHTABLE)
+
+- [What is in it ?](otdm-yss#What-is-in-it-)
+
+- [yss panel Prototype](otdm-yss#yss-panel-Prototype)
+
+- [On top off .svg files](otdm-yss#On-top-off-svg-files)
+
+- [On top off Three.js](otdm-yss#On-top-off-Threejs)
+
+- [TODO](otdm-yss#TODO)
+
+- [CHANGELOG](otdm-yss#CHANGELOG)
+
+ . - [MgOpen typefaces](otdm-yss#MgOpen-typefaces)
+
+- [Source and License](otdm-yss#Source-and-License)
+
+- [Usage](otdm-yss#Usage)
+
+- [Kenney Fonts](otdm-yss#Kenney-Fonts)
+
+ . - [Source](otdm-yss#Source)
+
+ . - [License](otdm-yss#License)
+
+- [Draco 3D Data Compression](otdm-yss#Draco-3D-Data-Compression)
+
+ . - [Contents](otdm-yss#Contents)
+
+ . - [License](otdm-yss#License)
+
+- [Basis Universal GPU Texture Compression](otdm-yss#Basis-Universal-GPU-Texture-Compression)
+
+ . - [Transcoders](otdm-yss#Transcoders)
+
+ . - [License](otdm-yss#License)
+
+- [What is in it ?](otdm-yss#What-is-in-it-)
+
+- [Table of Contents](otdm-yss#Table-of-Contents)
+
+- [Intrudaction](otdm-yss#Intrudaction)
+
+- [Installing it stand alone](otdm-yss#Installing-it-stand-alone)
+
+- [yss panel Prototype](otdm-yss#yss-panel-Prototype)
+
+- [On top off .svg files](otdm-yss#On-top-off-svg-files)
+
+- [On top off Three.js](otdm-yss#On-top-off-Threejs)
+
+ . - [Functions / methodes of t4y](otdm-yss#Functions--methodes-of-t4y)
+
+- [TODO](otdm-yss#TODO)
+
+- [NOTES](otdm-yss#NOTES)
+
+- [CHANGELOG](otdm-yss#CHANGELOG)
+
+- [BENCHTABLE](otdm-yss#BENCHTABLE)
+
  . - [CHANGELOG](otdm-yss#CHANGELOG)
 
 
@@ -287,4 +383,4 @@
 
 
 ---
-generated: Mon 13 Feb 2023 03:34:04 PM EST
+generated: Mon 13 Feb 2023 03:40:04 PM EST
