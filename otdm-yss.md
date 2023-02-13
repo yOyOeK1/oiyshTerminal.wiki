@@ -8,7 +8,7 @@
 
 [- Master plan](#Master-plan)
 
-[- Below is the definition what will be loaded. It's a temporary solution.](#Below-is-the-definition-what-will-be-loaded-It's-a-temporary-solution)
+[- Below is the definition what will be loaded. It's a temporary solution.](#Below-is-the-definition-what-will-be-loaded-Its-a-temporary-solution)
 
 [- Branching a site.](#Branching-a-site)
 
