@@ -1,10 +1,10 @@
 ## Legend:
 
-[- info from deb package](#)
+[- info from deb package](#Automatic-information-from-otdm-nrf-hhbell-binary-deb-control)
 
-[- Installation / uninstall](#)
+[- Installation / uninstall](#Installation---uninstall)
 
-[- CHANGELOG](#)
+[- CHANGELOG](#CHANGELOG)
 
 
 

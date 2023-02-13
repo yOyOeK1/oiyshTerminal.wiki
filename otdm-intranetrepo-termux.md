@@ -1,8 +1,8 @@
 ## Legend:
 
-[- info from deb package](#)
+[- info from deb package](#Automatic-information-from-otdm-intranetrepo-termux-deb-control)
 
-[- CHANGELOG](#)
+[- CHANGELOG](#CHANGELOG)
 
 
 

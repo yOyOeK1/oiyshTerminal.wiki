@@ -1,10 +1,10 @@
 ## Legend:
 
-[- info from deb package](#)
+[- info from deb package](#Automatic-information-from-otdm-db-init-deb-control)
 
-[- Depends](#)
+[- Depends](#Depends)
 
-[- CHANGELOG](#)
+[- CHANGELOG](#CHANGELOG)
 
 
 

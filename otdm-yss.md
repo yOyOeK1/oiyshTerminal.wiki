@@ -1,20 +1,20 @@
 ## Legend:
 
-[- -Below is the definition what will be loaded. It's a temporary solution.](#)
+[- -Below is the definition what will be loaded. It's a temporary solution.](#-Below-is-the-definition-what-will-be-loaded-It's-a-temporary-solution)
 
-[- -Branching a site.](#)
+[- -Branching a site.](#-Branching-a-site)
 
-[- -Sites manager.](#)
+[- -Sites manager.](#-Sites-manager)
 
-[- Requirements](#)
+[- Requirements](#Requirements)
 
-[- Instalation steps](#)
+[- Instalation steps](#Instalation-steps)
 
-[- Functions / methodes of t4y](#)
+[- Functions / methodes of t4y](#Functions---methodes-of-t4y)
 
-[- Depends](#)
+[- Depends](#Depends)
 
-[- CHANGELOG](#)
+[- CHANGELOG](#CHANGELOG)
 
 
 

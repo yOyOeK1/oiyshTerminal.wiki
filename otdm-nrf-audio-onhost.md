@@ -1,12 +1,12 @@
 ## Legend:
 
-[- info from deb package](#)
+[- info from deb package](#Automatic-information-from-otdm-nrf-audio-onhost-deb-control)
 
-[- otdm-nrf-audio-onhost](#)
+[- otdm-nrf-audio-onhost](#otdm-nrf-audio-onhost)
 
-[- Installation / uninstall](#)
+[- Installation / uninstall](#Installation---uninstall)
 
-[- CHANGELOG](#)
+[- CHANGELOG](#CHANGELOG)
 
 
 
