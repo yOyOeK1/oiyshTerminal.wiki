@@ -35,15 +35,13 @@ Description: It will install if not installed then setup mariadb or mysql
 
   ass it's settup in .otdm/config.json in section .mysql
 
-## Depends:
-
+    ## Depends:
+    
 [otdm-tools](./otdm-tools)
 mariadb-static
 mariadb-server
 mariadb
-
----
-        
+\n\n---\n\n
 otdm-db-init
 
 It will install if not installed in the system mariadb or mysql. Then it will

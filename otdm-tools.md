@@ -59,8 +59,8 @@ Description: It's a set of tool to help with the work
 
   files in Node-red in flows.
 
-## Depends:
-
+    ## Depends:
+    
 jq
 python
 (>=3.0)
@@ -70,9 +70,7 @@ python3
 (>=0.1)
 [otdm-installer-dummy](./otdm-installer-dummy)
 (>=0.1)
-
----
-        
+\n\n---\n\n
 # otdm-tools
 
 With grate power comse grate responsibility. It's a power user tool.

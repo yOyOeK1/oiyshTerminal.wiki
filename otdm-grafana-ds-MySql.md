@@ -2,6 +2,8 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-grafana-ds-MySql-debcontrol)
 
+ . - [Depends](otdm-grafana-ds-MySql#Depends)
+
  . - [CHANGELOG](otdm-grafana-ds-MySql#CHANGELOG)
 
 
@@ -30,6 +32,15 @@ Maintainer: yoyoek@wp.pl
 Description: Grafana datasource injection to have predictable datasource. When It will dpkg will add different otdm-stuffs then it will have fast comon ds to mysql. It's adding mysql datasource in
 
   to a Grafana. It will be used in rest of otdm stuff.
+
+    ## Depends:
+    
+#Depends:
+jq
+Pre-Depends:
+[otdm-tools](./otdm-tools)
+(>=0.20)
+\n\n---\n\n
 
 ## CHANGELOG
 

@@ -2,6 +2,8 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-nrf-ot-test-debcontrol)
 
+ . - [Depends](otdm-nrf-ot-test#Depends)
+
 - [otdm-nrf-ot-test](otdm-nrf-ot-test#otdm-nrf-ot-test)
 
  . - [Installation / uninstall](otdm-nrf-ot-test#Installation--uninstall)
@@ -30,6 +32,13 @@ Depends: otdm-tools, otdm-node-red-installer | otdm-node-red-installer-dummy
 Maintainer: yoyoek@wp.pl
 
 Description: Node-red flow for testing oiyshTerminal instance.
+
+    ## Depends:
+    
+[otdm-tools](./otdm-tools)
+[otdm-node-red-installer](./otdm-node-red-installer)
+[otdm-node-red-installer-dummy](./otdm-node-red-installer-dummy)
+\n\n---\n\n
 # otdm-nrf-ot-test
 
 Node-RED flow for testing oiyshTerminal status. It checks:

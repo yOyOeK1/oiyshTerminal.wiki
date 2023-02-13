@@ -33,15 +33,13 @@ Homepage: https://github.com/yOyOeK1/oiyshTerminal
 
 Description: It will install Node-red stuff around oiyshTerminal
 
-## Depends:
-
+    ## Depends:
+    
 nodejs-lts
 nodejs
 [otdm-tools](./otdm-tools)
 wget
-
----
-        
+\n\n---\n\n
 otdm-node-red-installer
 
 Installer for Node-red on debianish operating systems. It will install nodejs and

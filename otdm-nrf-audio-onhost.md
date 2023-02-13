@@ -2,6 +2,8 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-nrf-audio-onhost-debcontrol)
 
+ . - [Depends](otdm-nrf-audio-onhost#Depends)
+
 - [otdm-nrf-audio-onhost](otdm-nrf-audio-onhost#otdm-nrf-audio-onhost)
 
  . - [Installation / uninstall](otdm-nrf-audio-onhost#Installation--uninstall)
@@ -38,6 +40,15 @@ Description: Node-red flow for playing sound / mp3 on host device.
   It need to be full path of a mp3 file to play.
 
   .wav files are coming from alsa big thenks for there job!
+
+    ## Depends:
+    
+termux-api
+alsa-utils
+[otdm-tools](./otdm-tools)
+[otdm-node-red-installer](./otdm-node-red-installer)
+[otdm-node-red-installer-dummy](./otdm-node-red-installer-dummy)
+\n\n---\n\n
 # otdm-nrf-audio-onhost
 
 It will give you a link `play audio on host` to which you can send `msg.mp3` as a `String` path to .mp3 | .wav file.

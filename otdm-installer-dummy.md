@@ -37,8 +37,10 @@ Description: It's a dummy package to break a tool of dependencis
 
 	NICE !
 
-## Depends:
-
+    ## Depends:
+    
+#Depends:
+jq
 #Pre-Depends:
 [otdm-installer](./otdm-installer)
 (>=0.1)
@@ -47,9 +49,7 @@ Description: It's a dummy package to break a tool of dependencis
 python
 (>=3.0)
 python3
-
----
-        
+\n\n---\n\n
 otdm-installer-dummy
 
 It's a path to break a tool list dependency. 

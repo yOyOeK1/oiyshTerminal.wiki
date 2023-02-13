@@ -39,13 +39,13 @@ X-Otdm: abc,cba,aaa,cc,{'ala':['kot','papuga']}
 
 Description: It will install if not installed then setup mqtt to work with oiyshTerminal ecosystem
 
-## Depends:
-
+    ## Depends:
+    
+#Depends:
+jq
 [otdm-tools](./otdm-tools)
 mosquitto
-
----
-        
+\n\n---\n\n
 # otdm-mqtt-installer
 
 It will install if not installed in the system mosquitto and mosquitto-clients.

@@ -2,6 +2,8 @@
 
 - [x] [info from deb package](#Automatic-information-from-otdm-yss-debcontrol)
 
+ . - [Depends](otdm-yss#Depends)
+
 - [What is in it ?](otdm-yss#What-is-in-it-)
 
 - [Introduction](otdm-yss#Introduction)
@@ -37,8 +39,6 @@
 - [CHANGELOG](otdm-yss#CHANGELOG)
 
 - [BENCHTABLE](otdm-yss#BENCHTABLE)
-
- . - [Depends](otdm-yss#Depends)
 
 - [What is in it ?](otdm-yss#What-is-in-it-)
 
@@ -164,6 +164,12 @@ Homepage: https://github.com/yOyOeK1/oiyshTerminal/ySS_calibration
 Description: ySS base package. In otdm family. Web base yss interface / file.
 
   Fast and easy way to build your HMI
+
+    ## Depends:
+    
+cowsay
+[otdm-nrf-yss](./otdm-nrf-yss)
+\n\n---\n\n
 # What is in it ?
 
 **yss** Is a set of helping functions and mechanisms to get a web browser page with menu, shaders, colors invert, red-black, rotation, ... It also provides a remote Screens Managment functionality (in action: https://www.youtube.com/watch?v=fz_WaZtpGYo).
@@ -649,14 +655,6 @@ yoyoek1
 * 2301131221  basic sail -      0m1.768s  0m5.246s
 
 ***
-
-## Depends:
-
-cowsay
-[otdm-nrf-yss](./otdm-nrf-yss)
-
----
-        
 otdm-yss
 
 ySS base package. In otdm family.

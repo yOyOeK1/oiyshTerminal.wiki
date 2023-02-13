@@ -41,12 +41,12 @@ Description: It's a dummy package to break a tool of dependencis
 
 	NICE !
 
-## Depends:
-
+    ## Depends:
+    
+#Depends:
+jq
 [otdm-tools](./otdm-tools)
-
----
-        
+\n\n---\n\n
 otdm-db-init-dummy
 
 It's a path to break a tool list dependency.

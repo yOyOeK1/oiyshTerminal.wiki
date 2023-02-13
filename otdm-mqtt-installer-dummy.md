@@ -39,12 +39,12 @@ Description: It's a dummy package to break a tool of dependencis
 
 	it asums you have mqtt broker runing at setting as in config.json
 
-## Depends:
-
+    ## Depends:
+    
+#Depends:
+jq
 [otdm-tools](./otdm-tools)
-
----
-        
+\n\n---\n\n
 otdm-mqtt-installer-dummy
 
 It's a path to break a tool list dependency.

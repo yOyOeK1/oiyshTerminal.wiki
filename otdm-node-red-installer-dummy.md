@@ -39,12 +39,10 @@ Description: It's a dummy package to break a tool of dependencis
 
 	NICE !
 
-## Depends:
-
+    ## Depends:
+    
 [otdm-tools](./otdm-tools)
-
----
-        
+\n\n---\n\n
 otdm-noe-red-installer-dummy
 
 It's a path to break a tool list dependency.

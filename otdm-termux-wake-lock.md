@@ -33,12 +33,10 @@ Homepage: https://github.com/yOyOeK1/oiyshTerminal
 
 Description: Sets on termux wake-lock. So it have a chance to work in background.
 
-## Depends:
-
+    ## Depends:
+    
 [otdm-tools](./otdm-tools)
-
----
-        
+\n\n---\n\n
 # otdm-termux-wake-lock
 
 Sets wake-lock in .bashrc so app have a chance to try to work in background.

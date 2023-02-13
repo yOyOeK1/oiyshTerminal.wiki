@@ -33,12 +33,12 @@ Homepage: https://github.com/yOyOeK1/oiyshTerminal
 
 Description: Add otdm main repository to github.
 
-## Depends:
-
+    ## Depends:
+    
+#Depends:
+jq
 [otdm-tools](./otdm-tools)
-
----
-        
+\n\n---\n\n
 otdm-mrepo
 
 Adds main git hub oiyshTerminal repository for apt / dpkg systems.
