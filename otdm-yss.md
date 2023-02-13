@@ -1,6 +1,6 @@
 ## Legend:
 
-[- What is in it ?](#What-is-in-it-?)
+[- What is in it ?](#What-is-in-it-)
 
 [- Table of Contents](#Table-of-Contents)
 
