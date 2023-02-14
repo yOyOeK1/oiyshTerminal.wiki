@@ -25,7 +25,7 @@ Maintainer: B.Ceglik <yoyoek@wp.pl>
 
 Depends: otdm-yss
 
-Description: Site testing three.js functions in yss.
+Description: Site testing three.js functions in yss. Orbit and osd
 
 
 

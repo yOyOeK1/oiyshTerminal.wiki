@@ -27,11 +27,11 @@ Priority: optional
 
 Architecture: all
 
-Maintainer: null
+Maintainer: B.Ceglik <yoyoek@wp.pl>
 
 Depends: otdm-yss
 
-Description: null
+Description: yss Autopilot interface.
 
 
 

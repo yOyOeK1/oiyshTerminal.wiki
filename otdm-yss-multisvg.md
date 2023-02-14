@@ -35,7 +35,7 @@ Homepage: https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sit
 
 Depends: otdm-yss
 
-Description: Automaticli generated sites on only .svg files and names of objects in it.
+Description: yss Site for starting clean .svg files and fast fast HMI !
 
 
 

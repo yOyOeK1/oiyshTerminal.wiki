@@ -25,7 +25,7 @@ Maintainer: B.Ceglik <yoyoek@wp.pl>
 
 Depends: otdm-yss
 
-Description: Site to check all fonctions in .svg s
+Description: Site to check all functions in .svg s
 
 
 

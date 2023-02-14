@@ -25,7 +25,7 @@ Maintainer: null
 
 Depends: otdm-yss, otdm-nrf-calibration
 
-Description: Calibration of orientation of IMU.
+Description: yss Calibration site of orientation of IMU.
 
 
 
