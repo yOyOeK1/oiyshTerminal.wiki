@@ -22,7 +22,7 @@
 [- for Three.js sites with .obj .stl .gbl files](#for-Threejs-sites-with-obj-stl-gbl-files)
 
 
-[- ](#)
+[- example ( Make your site ) - yss site .svg base data from mqtt](#example--Make-your-site----yss-site-svg-base-data-from-mqtt)
 
 
 
@@ -334,15 +334,17 @@ methode to init your scene frome file.
 
 
 ---
-# 
-### yss-page-example
+# example ( Make your site ) - yss site .svg base data from mqtt
+### yssPageExample
  [To index](#)
 <a name="s_basicSailPage"></a>
 
 ## s\_basicSailPage
 Example yss site with description how to do it your self.
 This class need to be in directory of your project.
+
 check .otdm/yss/sites/
+
 This is minimum of overiting to set up your page. or grab blank :)
 
 **Kind**: global class  
