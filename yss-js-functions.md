@@ -22,6 +22,9 @@
 [- for Three.js sites with .obj .stl .gbl files](#for-Threejs-sites-with-obj-stl-gbl-files)
 
 
+[- ](#)
+
+
 
 ---
 
@@ -329,3 +332,86 @@ methode to init your scene frome file.
 | glbFileModel | <code>string</code> | The path to .glb file |
 | extras | <code>json</code> | extsas to pass: {      //'camPos': [12.530088021598306, 62.72307047093599, 26.921712853935578],      //'camRot': [-0.945604247598529, 0.16391450066952107, 0.22234511182624667],      'controls': false,      'lightPos': [0,80,-80],      'camDeb': false    } |
 
+
+---
+# 
+### yss-page-example
+ [To index](#)
+<a name="s_basicSailPage"></a>
+
+## s\_basicSailPage
+Example yss site with description how to do it your self.
+This class need to be in directory of your project.
+check .otdm/yss/sites/
+This is minimum of overiting to set up your page. or grab blank :)
+
+**Kind**: global class  
+
+* [s_basicSailPage](#s_basicSailPage)
+    * [.getName](#s_basicSailPage+getName)
+    * [.getDefaultBackgroundColor](#s_basicSailPage+getDefaultBackgroundColor)
+    * [.getHtml](#s_basicSailPage+getHtml)
+    * [.svgDyno](#s_basicSailPage+svgDyno)
+    * [.looperIter()](#s_basicSailPage+looperIter)
+    * [.getHtmlAfterLoad()](#s_basicSailPage+getHtmlAfterLoad)
+    * [.svgDynoAfterLoad()](#s_basicSailPage+svgDynoAfterLoad)
+    * [.onMessageCallBack()](#s_basicSailPage+onMessageCallBack)
+
+<a name="s_basicSailPage+getName"></a>
+
+### s_basicSailPage.getName
+overrite function and set your site title
+
+**Kind**: instance property of [<code>s\_basicSailPage</code>](#s_basicSailPage)  
+<a name="s_basicSailPage+getDefaultBackgroundColor"></a>
+
+### s_basicSailPage.getDefaultBackgroundColor
+overrite function and set default background color of your site
+
+**Kind**: instance property of [<code>s\_basicSailPage</code>](#s_basicSailPage)  
+<a name="s_basicSailPage+getHtml"></a>
+
+### s_basicSailPage.getHtml
+overrite function
+need to return html of your site
+
+**Kind**: instance property of [<code>s\_basicSailPage</code>](#s_basicSailPage)  
+<a name="s_basicSailPage+svgDyno"></a>
+
+### s_basicSailPage.svgDyno
+overrite functon and set
+need to return xml object of .svg or nothing
+
+**Kind**: instance property of [<code>s\_basicSailPage</code>](#s_basicSailPage)  
+<a name="s_basicSailPage+looperIter"></a>
+
+### s_basicSailPage.looperIter()
+overrite methode and set
+looper if you need one
+
+**Kind**: instance method of [<code>s\_basicSailPage</code>](#s_basicSailPage)  
+<a name="s_basicSailPage+getHtmlAfterLoad"></a>
+
+### s_basicSailPage.getHtmlAfterLoad()
+overrite methode and set
+will be called after .getHtml
+
+**Kind**: instance method of [<code>s\_basicSailPage</code>](#s_basicSailPage)  
+<a name="s_basicSailPage+svgDynoAfterLoad"></a>
+
+### s_basicSailPage.svgDynoAfterLoad()
+overrite methode and set
+invoke after svgDyno
+
+**Kind**: instance method of [<code>s\_basicSailPage</code>](#s_basicSailPage)  
+<a name="s_basicSailPage+onMessageCallBack"></a>
+
+### s_basicSailPage.onMessageCallBack()
+overrite function / methode
+call on every msg comming from webSocket /ws/yss
+it's a place to put your callbacks
+
+**Kind**: instance method of [<code>s\_basicSailPage</code>](#s_basicSailPage)  
+
+---
+**Powered by**: [jsdoc2md](https://github.com/jsdoc2md)
