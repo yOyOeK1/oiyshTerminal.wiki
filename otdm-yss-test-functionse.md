@@ -21,11 +21,11 @@ Priority: optional
 
 Architecture: all
 
-Maintainer: null
+Maintainer: B.Ceglik <yoyoek@wp.pl>
 
 Depends: otdm-yss
 
-Description: null
+Description: Site to test .svg and externel location in yss.
 
 
 
