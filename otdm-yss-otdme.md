@@ -33,7 +33,7 @@ Maintainer: B.Ceglik <yoyoek@wp.pl>
 
 Homepage: https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sitesTestExtDir/otdm
 
-Depends: otdm-yss
+Depends: otdm-yss, otdm-nrf-otdm
 
 Description: otdm for yss.
 
@@ -42,6 +42,7 @@ Description: otdm for yss.
 ## Dependencies:
     
 [otdm-yss](./otdm-yss)
+otdm-nrf-otdm
 
 
 ---
@@ -80,9 +81,9 @@ to find .debs maching your need of your current instance.
 
 Otdm in menu. If all is ok you should see it in side menu.
 
-<img title="" src="https://raw.githubusercontent.com/yOyOeK1/oiyshTerminal/main/ySS_calibration/sitesTestExtDir/otdm/screenshots/01inMenu.png" alt="otdm in menu" data-align="inline">
+![](https://raw.githubusercontent.com/yOyOeK1/oiyshTerminal/main/ySS_calibration/sitesTestExtDir/otdm/screenshots/01inMenu.png)
 
----
+
 
 List of installed sites on your instance.
 
@@ -102,7 +103,7 @@ Application detail view.
 
 ---
 
-Connecting web page user expirience with dpkg **.deb** user space. Integration with [otdm-tools](https://github.com/yOyOeK1/oiyshTerminal/blob/main/otdm-tools/DEBIAN/README.md).
+Connecting web page user expirience with dpkg **.deb** user space. Integration with [otdm-tools](https://github.com/yOyOeK1/oiyshTerminal/blob/main/otdm-tools/).
 
 ![from dpkg passing otdmtools](https://raw.githubusercontent.com/yOyOeK1/oiyshTerminal/main/ySS_calibration/sitesTestExtDir/otdm/screenshots/05ListFromDpkgSearchOtdm.png)
 
@@ -149,4 +150,4 @@ Fore using diff, patch
 ## otdm family:
 
 
-[index](./otdm-index)  [yss-otdme](./otdm-yss-otdme)  
+[index](./otdm-index)  [cmqtt2mysql](./otdm-cmqtt2mysql)  [db-init](./otdm-db-init)  [db-init-dummy](./otdm-db-init-dummy)  [grafana-ds-MySql](./otdm-grafana-ds-MySql)  [installer-dummy](./otdm-installer-dummy)  [intranetrepo-debianish](./otdm-intranetrepo-debianish)  [intranetrepo-termux](./otdm-intranetrepo-termux)  [mqtt-installer](./otdm-mqtt-installer)  [mqtt-installer-dummy](./otdm-mqtt-installer-dummy)  [mrepo](./otdm-mrepo)  [termux-wake-lock](./otdm-termux-wake-lock)  [node-red-installer](./otdm-node-red-installer)  [node-red-installer-dummy](./otdm-node-red-installer-dummy)  [nrf-yss](./otdm-nrf-yss)  [nrf-ot-test](./otdm-nrf-ot-test)  [nrf-audio-onhost](./otdm-nrf-audio-onhost)  [nrf-hhbell-binary](./otdm-nrf-hhbell-binary)  [yss](./otdm-yss)  [yss-calibration](./otdm-yss-calibration)  [yss-autopilot-v3-svg](./otdm-yss-autopilot-v3-svg)  [yss-multisvg](./otdm-yss-multisvg)  [yss-basic-sail](./otdm-yss-basic-sail)  [yss-iloo-nav](./otdm-yss-iloo-nav)  [yss-music-sync](./otdm-yss-music-sync)  [yss-iloo-nav-3d](./otdm-yss-iloo-nav-3d)  [yss-3d-compass1](./otdm-yss-3d-compass1)  [yss-test-three-js](./otdm-yss-test-three-js)  [yss-test-functions](./otdm-yss-test-functions)  [yss-imagehistorye](./otdm-yss-imagehistorye)  [yss-test-functionse](./otdm-yss-test-functionse)  [yss-otdme](./otdm-yss-otdme)  [tools](./otdm-tools)  

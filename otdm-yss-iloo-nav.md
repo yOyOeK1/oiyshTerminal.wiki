@@ -2,6 +2,8 @@
 
 - [x] [Info from deb package](#Automatic-information-from-otdm-yss-iloo-nav-debcontrol)
 
+- [x] [Dependencies](#Dependencies)
+
 
 
 
@@ -21,7 +23,18 @@ Architecture: all
 
 Maintainer: null
 
+Depends: otdm-yss
+
 Description: null
+
+
+
+## Dependencies:
+    
+[otdm-yss](./otdm-yss)
+
+
+---
 
 
 

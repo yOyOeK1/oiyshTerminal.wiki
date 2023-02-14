@@ -2,6 +2,8 @@
 
 - [x] [Info from deb package](#Automatic-information-from-otdm-yss-autopilot-v3-svg-debcontrol)
 
+- [x] [Dependencies](#Dependencies)
+
 - [Autopilot v3 svg](#Autopilot-v3-svg)
 
  . - [Screenshots](#Screenshots)
@@ -27,7 +29,18 @@ Architecture: all
 
 Maintainer: null
 
+Depends: otdm-yss
+
 Description: null
+
+
+
+## Dependencies:
+    
+[otdm-yss](./otdm-yss)
+
+
+---
 
 
 # Autopilot v3 svg

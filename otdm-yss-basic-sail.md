@@ -2,6 +2,8 @@
 
 - [x] [Info from deb package](#Automatic-information-from-otdm-yss-basic-sail-debcontrol)
 
+- [x] [Dependencies](#Dependencies)
+
 - [Basic sail](#Basic-sail)
 
  . - [Screenshots](#Screenshots)
@@ -27,7 +29,18 @@ Maintainer: B.Ceglik <yoyoek@wp.pl>
 
 Homepage: https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/basic_sail
 
+Depends: otdm-yss
+
 Description: Numerical based instrument panel for sailing. Big magnetic heading and some aditional drawings. For sailing.
+
+
+
+## Dependencies:
+    
+[otdm-yss](./otdm-yss)
+
+
+---
 
 
 # Basic sail

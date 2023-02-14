@@ -2,6 +2,8 @@
 
 - [x] [Info from deb package](#Automatic-information-from-otdm-yss-multisvg-debcontrol)
 
+- [x] [Dependencies](#Dependencies)
+
 - [multi SVG](#multi-SVG)
 
  . - [adding your svg to list](#adding-your-svg-to-list)
@@ -31,7 +33,18 @@ Maintainer: B.Ceglik <yoyoek@wp.pl>
 
 Homepage: https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/multiSVG
 
+Depends: otdm-yss
+
 Description: Automaticli generated sites on only .svg files and names of objects in it.
+
+
+
+## Dependencies:
+    
+[otdm-yss](./otdm-yss)
+
+
+---
 
 
 # multi SVG

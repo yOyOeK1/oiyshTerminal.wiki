@@ -2,6 +2,8 @@
 
 - [x] [Info from deb package](#Automatic-information-from-otdm-yss-music-sync-debcontrol)
 
+- [x] [Dependencies](#Dependencies)
+
 - [music sinc](#music-sinc)
 
  . - [Master plan! bum bum.](#Master-plan!-bum-bum)
@@ -29,7 +31,18 @@ Maintainer: B.Ceglik <yoyoek@wp.pl>
 
 Homepage: https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/music_sync
 
+Depends: otdm-yss
+
 Description: It's a party! bum bum. Sync all audio devices watching the site!
+
+
+
+## Dependencies:
+    
+[otdm-yss](./otdm-yss)
+
+
+---
 
 
 # music sinc

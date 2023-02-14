@@ -2,6 +2,8 @@
 
 - [x] [Info from deb package](#Automatic-information-from-otdm-yss-imagehistorye-debcontrol)
 
+- [x] [Dependencies](#Dependencies)
+
 
 
 
@@ -21,7 +23,18 @@ Architecture: all
 
 Maintainer: B.Ceglik <yoyoek@wp.pl>
 
+Depends: otdm-yss
+
 Description: It's one of image history viewers. This one is now for panamaCanal weather radar.
+
+
+
+## Dependencies:
+    
+[otdm-yss](./otdm-yss)
+
+
+---
 
 
 

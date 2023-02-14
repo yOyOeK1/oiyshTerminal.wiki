@@ -2,6 +2,8 @@
 
 - [x] [Info from deb package](#Automatic-information-from-otdm-yss-calibration-debcontrol)
 
+- [x] [Dependencies](#Dependencies)
+
 
 
 
@@ -21,7 +23,19 @@ Architecture: all
 
 Maintainer: null
 
-Description: null
+Depends: otdm-yss, otdm-nrf-calibration
+
+Description: Calibration of orientation of IMU.
+
+
+
+## Dependencies:
+    
+[otdm-yss](./otdm-yss)
+otdm-nrf-calibration
+
+
+---
 
 
 
