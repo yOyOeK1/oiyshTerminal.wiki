@@ -23,6 +23,8 @@ Architecture: all
 
 Maintainer: B.Ceglik <yoyoek@wp.pl>
 
+Homepage: https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/test_Three.js
+
 Depends: otdm-yss
 
 Description: Site testing three.js functions in yss. Orbit and osd

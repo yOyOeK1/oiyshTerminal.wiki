@@ -23,6 +23,8 @@ Architecture: all
 
 Maintainer: null
 
+Homepage: https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/calibration
+
 Depends: otdm-yss, otdm-nrf-calibration
 
 Description: yss Calibration site of orientation of IMU.

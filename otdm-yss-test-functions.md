@@ -23,6 +23,8 @@ Architecture: all
 
 Maintainer: B.Ceglik <yoyoek@wp.pl>
 
+Homepage: https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/test_functions
+
 Depends: otdm-yss
 
 Description: Site to check all functions in .svg s

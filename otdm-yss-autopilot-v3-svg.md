@@ -29,6 +29,8 @@ Architecture: all
 
 Maintainer: B.Ceglik <yoyoek@wp.pl>
 
+Homepage: https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/autopilot_v3_svg
+
 Depends: otdm-yss
 
 Description: yss Autopilot interface.

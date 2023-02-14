@@ -23,6 +23,8 @@ Architecture: all
 
 Maintainer: B.Ceglik <yoyoek@wp.pl>
 
+Homepage: https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/iloo_nav_3d
+
 Depends: otdm-yss
 
 Description: yss Site cloning otdm-yss-iloo-nav but in Three.js :)

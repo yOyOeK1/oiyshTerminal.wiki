@@ -23,6 +23,8 @@ Architecture: all
 
 Maintainer: B.Ceglik <yoyoek@wp.pl>
 
+Homepage: https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/imageHistory
+
 Depends: otdm-yss
 
 Description: It's one of image history viewers. This one is now for panamaCanal weather radar.

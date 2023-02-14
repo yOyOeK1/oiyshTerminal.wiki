@@ -23,6 +23,8 @@ Architecture: all
 
 Maintainer: B.Ceglik <yoyoek@wp.pl>
 
+Homepage: https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/3d_compass1
+
 Depends: otdm-yss
 
 Description: Site testing three.js options. Shadows and rotations.
