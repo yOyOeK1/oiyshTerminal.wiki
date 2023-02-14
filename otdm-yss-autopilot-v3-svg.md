@@ -57,7 +57,7 @@ Ok to a way point set up on openCpn "**<mark>RNB</mark>**" mode (I call it).
 
 ## Screenshots
 
-![](../../screenShots/autopilotAndOpencpnRMB.png)
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/ySS_calibration/sites/autopilot_v3_svg/../../screenShots/autopilotAndOpencpnRMB.png)
 
 *running next to opencpn. Communication ower nmea0183 RMB package process by autopilot and going to waypoint **002***
 
@@ -65,7 +65,7 @@ Ok to a way point set up on openCpn "**<mark>RNB</mark>**" mode (I call it).
 
 
 
-![](../../screenShots/calibrateScreen.png)
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/ySS_calibration/sites/autopilot_v3_svg/../../screenShots/calibrateScreen.png)
 
 *calibration step, aligning heel, pitch, magnetic heading*
 
