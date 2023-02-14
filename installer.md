@@ -5,11 +5,13 @@
 
 This is a new path to go. It will have more functions soon !
 
+After making above tasks you can go to [otdm-index](./otdm-index) to find something you want interesting.
+
+All things for now can be installed or uninstalled by: dpkg / apk / pkg / ... so this instruction is to all operations [instruction](./otdm-yss#Installation-from-dpkg--apk--pkg--)
 
 
-Old path is starting to be deprecated.
 
- 
+!!! Old path is starting to be deprecated !!!
 
 # Ufff one click installer :)
 
