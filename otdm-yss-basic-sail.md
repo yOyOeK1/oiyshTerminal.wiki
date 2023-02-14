@@ -45,12 +45,12 @@ Description: Numerical based instrument panel for sailing. Big magnetic heading 
 
 # Basic sail
 
-![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-yss-basic-sail/data/data/com.termux/files/home/.otdm/yss-basic-sail/ico_sailboat_256_256.png)
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/ySS_calibration/sites/basic_sail/otdm-yss-basic-sail/data/data/com.termux/files/home/.otdm/yss-basic-sail/ico_sailboat_256_256.png)
 Ma flavore of fast data visualization.
 
 ## Screenshots
 
-![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-yss-basic-sail/data/data/com.termux/files/home/.otdm/yss-basic-sail/screen01.png)
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/ySS_calibration/sites/basic_sail/otdm-yss-basic-sail/data/data/com.termux/files/home/.otdm/yss-basic-sail/screen01.png)
 
 ---
         

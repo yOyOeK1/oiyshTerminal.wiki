@@ -51,7 +51,7 @@ Bum bumbum bum bum. It's nice to have nice sound system rigdup. In my case I hav
 
 ## Master plan! bum bum.
 
-![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-yss-music-sync/data/data/com.termux/files/home/.otdm/yss-music-sync/sMainList.png)
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/ySS_calibration/sites/music_sync/otdm-yss-music-sync/data/data/com.termux/files/home/.otdm/yss-music-sync/sMainList.png)
 
 All devices are on music sinc site. Someone is becoming **Me master!** Selecting song from list and on all connected devices speakers are is use now, ~~sync and playing in union!
 
@@ -63,7 +63,7 @@ It's creating interesting party delay / echo vibe.
 
 All devices have different delay in processing to spitting out sound. Sometimes it's close to 5ms. But bluetooth speaker will do 300ms delay. So now every speaker in system hove Advanced ms per speaker :)
 
-![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-yss-music-sync/data/data/com.termux/files/home/.otdm/yss-music-sync/sSpeakers.png)
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/ySS_calibration/sites/music_sync/otdm-yss-music-sync/data/data/com.termux/files/home/.otdm/yss-music-sync/sSpeakers.png)
 
 Or **My delay** on device to the relation of the rest.
 
