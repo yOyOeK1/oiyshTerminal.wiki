@@ -280,6 +280,86 @@
 
 ---
 
+## otdm-yss-calibration
+
+- [x] [Info from deb package](otdm-yss-calibration#Automatic-information-from-otdm-yss-calibration-debcontrol)
+
+
+
+---
+
+## otdm-yss-autopilot_v3_svg
+
+
+
+---
+
+## otdm-yss-multiSVG
+
+
+
+---
+
+## otdm-yss-basic_sail
+
+
+
+---
+
+## otdm-yss-iloo_nav
+
+
+
+---
+
+## otdm-yss-music_sync
+
+
+
+---
+
+## otdm-yss-iloo_nav_3d
+
+
+
+---
+
+## otdm-yss-3d_compass1
+
+
+
+---
+
+## otdm-yss-test_Three.js
+
+
+
+---
+
+## otdm-yss-test_functions
+
+
+
+---
+
+## otdm-yss-imageHistoryE
+
+
+
+---
+
+## otdm-yss-test_functionsE
+
+
+
+---
+
+## otdm-yss-otdmE
+
+
+
+---
+
 ## otdm-tools
 
 - [x] [Info from deb package](otdm-tools#Automatic-information-from-otdm-tools-debcontrol)
@@ -303,4 +383,4 @@
 
 
 ---
-**generated**: Mon 13 Feb 2023 05:22:49 PM EST
+**generated**: Mon 13 Feb 2023 10:29:06 PM EST
