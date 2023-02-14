@@ -354,7 +354,7 @@
 
 - [x] [Dependencies](otdm-yss-music-sync#Dependencies)
 
-- [music sinc](otdm-yss-music-sync#music-sinc)
+- [music sync](otdm-yss-music-sync#music-sync)
 
  . - [Master plan! bum bum.](otdm-yss-music-sync#Master-plan!-bum-bum)
 
@@ -465,4 +465,4 @@
 
 
 ---
-**generated**: Tue 14 Feb 2023 10:09:58 AM EST
+**generated**: Tue 14 Feb 2023 10:13:04 AM EST

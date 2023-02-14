@@ -4,7 +4,7 @@
 
 - [x] [Dependencies](#Dependencies)
 
-- [music sinc](#music-sinc)
+- [music sync](#music-sync)
 
  . - [Master plan! bum bum.](#Master-plan!-bum-bum)
 
@@ -46,15 +46,15 @@ otdm-nrf-music-sync
 ---
 
 
-# music sinc
+# music sync
 
-Bum bumbum bum bum. It's nice to have nice sound system rigdup. In my case I have a car stereo with bluethooth, bluetooth speaker and many other devices with wifi and spekers. YYY what? Phone/ tablet / laptop / every thing with web brawser and working speaker will do!
+Bum bumbum bum bum. It's nice to have nice sound system rigdup. In my case I have a car stereo with bluethooth, bluetooth speaker and many other devices with wifi and spekers. YYY what? Phone/ tablet / laptop / every thing with web browser and working speaker will do!
 
 ## Master plan! bum bum.
 
 ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/ySS_calibration/sites/music_sync/sMainList.png)
 
-All devices are on music sinc site. Someone is becoming **Me master!** Selecting song from list and on all connected devices speakers are is use now, ~~sync and playing in union!
+All devices are on music sync site. Someone is becoming **Me master!** Selecting song from list and on all connected devices speakers are is use now, ~~sync and playing in union!
 
 Bum bum.
 
