@@ -16,8 +16,6 @@
 
 - [OTDM in yss](otdm-yss-otdme#OTDM-in-yss)
 
-- [It need some explanation what is going on!?!@yss is a web site helping in hosting sites. OTDM is oiyshTerminal Debian Manager. I'm currently trying to fuse them together...](otdm-yss-otdme#It-need-some-explanation-what-is-going-on!!@yss-is-a-web-site-helping-in-hosting-sites-OTDM-is-oiyshTerminal-Debian-Manager-Im-currently-trying-to-fuse-them-together)
-
  . - [Status of coding...](otdm-yss-otdme#Status-of-coding)
 
  . - [ScreenShots](otdm-yss-otdme#ScreenShots)
@@ -27,4 +25,4 @@
 
 
 ---
-**generated**: Tue 14 Feb 2023 07:57:40 AM EST
+**generated**: Tue 14 Feb 2023 07:59:03 AM EST
