@@ -6,7 +6,7 @@
 
 - [music sync](#music-sync)
 
- . - [Master plan! bum bum.](#Master-plan!-bum-bum)
+ . - [Master plan! bum bum.](#Master-plan-bum-bum)
 
  . - [Future / Bug](#Future--Bug)
 

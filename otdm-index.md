@@ -356,7 +356,7 @@
 
 - [music sync](otdm-yss-music-sync#music-sync)
 
- . - [Master plan! bum bum.](otdm-yss-music-sync#Master-plan!-bum-bum)
+ . - [Master plan! bum bum.](otdm-yss-music-sync#Master-plan-bum-bum)
 
  . - [Future / Bug](otdm-yss-music-sync#Future--Bug)
 
@@ -465,4 +465,4 @@
 
 
 ---
-**generated**: Tue 14 Feb 2023 10:13:04 AM EST
+**generated**: Tue 14 Feb 2023 10:15:18 AM EST
