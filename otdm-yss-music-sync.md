@@ -31,7 +31,7 @@ Maintainer: B.Ceglik <yoyoek@wp.pl>
 
 Homepage: https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/music_sync
 
-Depends: otdm-yss
+Depends: otdm-yss, otdm-nrf-music-sync
 
 Description: It's a party! bum bum. Sync all audio devices watching the site!
 
@@ -40,6 +40,7 @@ Description: It's a party! bum bum. Sync all audio devices watching the site!
 ## Dependencies:
     
 [otdm-yss](./otdm-yss)
+otdm-nrf-music-sync
 
 
 ---
