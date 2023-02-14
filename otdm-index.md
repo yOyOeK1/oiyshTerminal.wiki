@@ -288,73 +288,131 @@
 
 ---
 
-## otdm-yss-autopilot_v3_svg
+## otdm-yss-autopilot-v3-svg
+
+- [x] [Info from deb package](otdm-yss-autopilot-v3-svg#Automatic-information-from-otdm-yss-autopilot-v3-svg-debcontrol)
+
+- [Autopilot v3 svg](otdm-yss-autopilot-v3-svg#Autopilot-v3-svg)
+
+ . - [Screenshots](otdm-yss-autopilot-v3-svg#Screenshots)
+
+ . . - [TODO](otdm-yss-autopilot-v3-svg#TODO)
 
 
 
 ---
 
-## otdm-yss-multiSVG
+## otdm-yss-multisvg
+
+- [x] [Info from deb package](otdm-yss-multisvg#Automatic-information-from-otdm-yss-multisvg-debcontrol)
+
+- [multi SVG](otdm-yss-multisvg#multi-SVG)
+
+ . - [adding your svg to list](otdm-yss-multisvg#adding-your-svg-to-list)
+
+ . - [supported triks](otdm-yss-multisvg#supported-triks)
+
+ . . - [TODO](otdm-yss-multisvg#TODO)
 
 
 
 ---
 
-## otdm-yss-basic_sail
+## otdm-yss-basic-sail
+
+- [x] [Info from deb package](otdm-yss-basic-sail#Automatic-information-from-otdm-yss-basic-sail-debcontrol)
+
+- [Basic sail](otdm-yss-basic-sail#Basic-sail)
+
+ . - [Screenshots](otdm-yss-basic-sail#Screenshots)
 
 
 
 ---
 
-## otdm-yss-iloo_nav
+## otdm-yss-iloo-nav
+
+- [x] [Info from deb package](otdm-yss-iloo-nav#Automatic-information-from-otdm-yss-iloo-nav-debcontrol)
 
 
 
 ---
 
-## otdm-yss-music_sync
+## otdm-yss-music-sync
+
+- [x] [Info from deb package](otdm-yss-music-sync#Automatic-information-from-otdm-yss-music-sync-debcontrol)
+
+- [music sinc](otdm-yss-music-sync#music-sinc)
+
+ . - [Master plan! bum bum.](otdm-yss-music-sync#Master-plan!-bum-bum)
+
+ . - [Future / Bug](otdm-yss-music-sync#Future--Bug)
 
 
 
 ---
 
-## otdm-yss-iloo_nav_3d
+## otdm-yss-iloo-nav-3d
+
+- [x] [Info from deb package](otdm-yss-iloo-nav-3d#Automatic-information-from-otdm-yss-iloo-nav-3d-debcontrol)
 
 
 
 ---
 
-## otdm-yss-3d_compass1
+## otdm-yss-3d-compass1
+
+- [x] [Info from deb package](otdm-yss-3d-compass1#Automatic-information-from-otdm-yss-3d-compass1-debcontrol)
 
 
 
 ---
 
-## otdm-yss-test_Three.js
+## otdm-yss-test-three-js
+
+- [x] [Info from deb package](otdm-yss-test-three-js#Automatic-information-from-otdm-yss-test-three-js-debcontrol)
 
 
 
 ---
 
-## otdm-yss-test_functions
+## otdm-yss-test-functions
+
+- [x] [Info from deb package](otdm-yss-test-functions#Automatic-information-from-otdm-yss-test-functions-debcontrol)
 
 
 
 ---
 
-## otdm-yss-imageHistoryE
+## otdm-yss-imagehistorye
+
+- [x] [Info from deb package](otdm-yss-imagehistorye#Automatic-information-from-otdm-yss-imagehistorye-debcontrol)
 
 
 
 ---
 
-## otdm-yss-test_functionsE
+## otdm-yss-test-functionse
+
+- [x] [Info from deb package](otdm-yss-test-functionse#Automatic-information-from-otdm-yss-test-functionse-debcontrol)
 
 
 
 ---
 
-## otdm-yss-otdmE
+## otdm-yss-otdme
+
+- [x] [Info from deb package](otdm-yss-otdme#Automatic-information-from-otdm-yss-otdme-debcontrol)
+
+- [OTDM in yss](otdm-yss-otdme#OTDM-in-yss)
+
+- [It need some explanation what is going on!?!@yss is a web site helping in hosting sites. OTDM is oiyshTerminal Debian Manager. I'm currently trying to fuse them together...](otdm-yss-otdme#It-need-some-explanation-what-is-going-on!!@yss-is-a-web-site-helping-in-hosting-sites-OTDM-is-oiyshTerminal-Debian-Manager-Im-currently-trying-to-fuse-them-together)
+
+ . - [Status of coding...](otdm-yss-otdme#Status-of-coding)
+
+ . - [ScreenShots](otdm-yss-otdme#ScreenShots)
+
+ . . - [NOTES](otdm-yss-otdme#NOTES)
 
 
 
@@ -383,4 +441,4 @@
 
 
 ---
-**generated**: Mon 13 Feb 2023 10:29:06 PM EST
+**generated**: Mon 13 Feb 2023 10:34:43 PM EST
