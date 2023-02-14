@@ -26,9 +26,9 @@
 
 - [yss panel Prototype](#yss-panel-Prototype)
 
- . - [site.json to .deb](#sitejson-to-deb)
+ . - [1. site.json to .deb](#1-sitejson-to-deb)
 
- . - [the basics](#the-basics)
+ . - [2. The basic page](#2-The-basic-page)
 
  . - [Build in yss helper functions](#Build-in-yss-helper-functions)
 
@@ -235,7 +235,7 @@ Edit **bPath** and **msg.yssWSUrl** if needed! Flow will provide you with webSoc
 
 How to make your site section. Some explanation how you can start using it Now! You have all you need on your computer. 
 
-## site.json to .deb
+## 1. site.json to .deb
 
 Every **site** has a site.json file describing it's relation to your instance of yss.
 
@@ -260,9 +260,9 @@ Every **site** has a site.json file describing it's relation to your instance of
 
 This will bind the worlds of **site** and .deb (otdm). oiyshTerminal **Debian Manager**. I want all this to come from this source. Wrap everything to the level that it will apeare after installation no mater in what status your machine is. If you don't have a mysql and site requires it as a dependency it will be handle by dpkg, apt, ....
 
-## the basics
+## 2. The basic page
 
-Most basic page is ./s_blankPage.js
+Most basic site. 
 
 ```javascript
 class s_blankPage{
@@ -294,6 +294,8 @@ class s_blankPage{
 
 You need to add your stuff in corresponding sections. In future there will be a prototype to inherit from but for now it is what it is. Those are the functions/methods as a minimum  to make site working.
 
+**example site**: [s_basic_sail.js - source as a example code on - GitHub](https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/basic_sail)
+
 ---
 
 ## Build in yss helper functions
@@ -304,21 +306,27 @@ List of function with description can be found in wiki: [yss-js-functions](https
 
 ---
 
-
-
 ## On top off .svg files
 
-**examples:** ./s_testFunctsPage.js or ./s_basicSailPage.js
+example site: [s_basic_sail.js - source as a example code on - GitHub](https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/basic_sail)
+
+full documentation to example site: [s_basic_sail - function by function](https://github.com/yOyOeK1/oiyshTerminal/wiki/yss-js-functions#yss-page-example)
+
+it use: [.svg mOperation helper](https://github.com/yOyOeK1/oiyshTerminal/wiki/yss-js-functions#for-svg-mOperation-helper), [mMath and string helper](https://github.com/yOyOeK1/oiyshTerminal/wiki/yss-js-functions#mMath-and-string-helper)
+
+
 
 ![yss basic sail page](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/screenShots/basicSailing_newMenu.png)
 
-This is a s_basicSailPage.js it is a .svg page example.
+
 
 ---
 
 ## On top off Three.js
 
-**examples:** ./s_illoNav3D.js or ./s_3dCompass1.js
+source code for this one: [otdm-yss-iloo-nav-3d - GitHub](https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/iloo_nav_3d)
+
+it use: [Three.js sites with .obj .stl .gbl files](https://github.com/yOyOeK1/oiyshTerminal/wiki/yss-js-functions#for-Threejs-sites-to-help-with-animation-taskers), [mMath and string helper](https://github.com/yOyOeK1/oiyshTerminal/wiki/yss-js-functions#mMath-and-string-helper)
 
 ![yss iloo nav 3d page](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/screenShots/ilooNav3D_ver0.1.png)
 
@@ -328,13 +336,17 @@ The Main Atraction is handled by instance in "t4y" variable.
 
 ## Functions / methods of t4y:
 
+In depth documentation is at [link ... - Three.js sites to help with animation taskers](https://github.com/yOyOeK1/oiyshTerminal/wiki/yss-js-functions#for-Threejs-sites-to-help-with-animation-taskers)
 
+Fast over view what it can do.
 
 ```javascript
 t4y.getHtml();
 ```
 
 Returns string getHtml data needed in getHtml() of your page.
+
+([documentation](https://github.com/yOyOeK1/oiyshTerminal/wiki/yss-js-functions#s_basicsailpagegethtml))
 
 ```javascript
 t4y.getHtmlAfterLoad( 's_ilooNav3D.glb',
@@ -349,13 +361,17 @@ t4y.getHtmlAfterLoad( 's_ilooNav3D.glb',
 
 To getHtmlAfterLoad in page building step. To get working 3d model from file, 's_ilooNav3D.glb' and set some attributes.
 
+([documentation](https://github.com/yOyOeK1/oiyshTerminal/wiki/yss-js-functions#s_basicsailpagegethtmlafterload))
+
 ```javascript
 t4y.doAni( t4y.otsce.getObjectByName("Empty"), {
     'rotateY': 10
 });
 ```
 
-Will find object Empty and rotate by Y axis to angle deg 10. Do animation setup.
+Will find object Empty and rotate by Y axis to angle deg 10. Do animation setup. 
+
+([documentation](https://github.com/yOyOeK1/oiyshTerminal/wiki/yss-js-functions#t4y_anidoaniitd-whattodo)) 
 
 ```javascript
 t4y.putText( "heel: 11",{
@@ -373,6 +389,8 @@ t4y.putText( "heel: 11",{
 ```
 
 Replace text in current scean. Will look for HeelText to replace it with this one with name HeelText. handle: [cb|lb|lt|rt|rb] aligning.
+
+([documentation](https://github.com/yOyOeK1/oiyshTerminal/wiki/yss-js-functions#t4y_puttextputtextmsg-args))
 
 ---
 

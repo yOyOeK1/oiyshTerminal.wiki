@@ -256,9 +256,9 @@
 
 - [yss panel Prototype](otdm-yss#yss-panel-Prototype)
 
- . - [site.json to .deb](otdm-yss#sitejson-to-deb)
+ . - [1. site.json to .deb](otdm-yss#1-sitejson-to-deb)
 
- . - [the basics](otdm-yss#the-basics)
+ . - [2. The basic page](otdm-yss#2-The-basic-page)
 
  . - [Build in yss helper functions](otdm-yss#Build-in-yss-helper-functions)
 
@@ -467,4 +467,4 @@
 
 
 ---
-**generated**: Tue 14 Feb 2023 02:17:11 PM EST
+**generated**: Tue 14 Feb 2023 02:46:10 PM EST
