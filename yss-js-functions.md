@@ -1,3 +1,35 @@
+# Index
+
+
+[- mMath and string helper](#mMath-and-string-helper)
+
+
+[- for .svg mOperation helper](#for-svg-mOperation-helper)
+
+
+[- for Three.js sites to help with animation taskers](#for-Threejs-sites-to-help-with-animation-taskers)
+
+
+[- for Three.js sites give console renderer and other ingo use on screen ? key](#for-Threejs-sites-give-console-renderer-and-other-ingo-use-on-screen--key)
+
+
+[- for Three.js sites puts text / OSD](#for-Threejs-sites-puts-text--OSD)
+
+
+[- for Three.js sites invert / red black / postprocessor](#for-Threejs-sites-invert--red-black--postprocessor)
+
+
+[- for Three.js sites with .obj .stl .gbl files](#for-Threejs-sites-with-obj-stl-gbl-files)
+
+
+
+---
+
+
+---
+# mMath and string helper
+### mMath
+ [To index](#)
 ## Functions
 
 <dl>
@@ -18,16 +50,6 @@
 </dd>
 <dt><a href="#avgIt">avgIt(key, forMs, toMs)</a> ⇒ <code>number</code></dt>
 <dd><p>function to avg it - to avg key value in storage</p>
-</dd>
-<dt><a href="#cl">cl(msg)</a></dt>
-<dd><p>function to  console.log ing.... try to use this one to
-    silence down interface</p>
-</dd>
-<dt><a href="#moveOnPath">moveOnPath(objToMove, objPath, posNormal)</a> ⇒ <code>nothing</code></dt>
-<dd><p>function to  move object over path in .svg object by name</p>
-</dd>
-<dt><a href="#putText">putText(objName, text, align, chars)</a> ⇒ <code>nothing</code></dt>
-<dd><p>function to  put text in .svg object by name</p>
 </dd>
 </dl>
 
@@ -112,6 +134,32 @@ function to avg it - to avg key value in storage
 | forMs | <code>number</code> | The ms of sample to avg |
 | toMs | <code>number</code> | The ms o point |
 
+
+---
+# for .svg mOperation helper
+### mOperation
+ [To index](#)
+## Functions
+
+<dl>
+<dt><a href="#cl">cl(msg)</a></dt>
+<dd><p>function to  console.log ing.... try to use this one to
+    silence down interface</p>
+</dd>
+<dt><a href="#rotateSvgSetRC">rotateSvgSetRC(objName, objNameRc, ang)</a> ⇒ <code>nothing</code></dt>
+<dd><p>function to  rotate object over center of other object in .svg object by name</p>
+</dd>
+<dt><a href="#rotateSvg">rotateSvg(objName, haveRotateCenter, ang)</a> ⇒ <code>nothing</code></dt>
+<dd><p>function to  rotate object over center point in .svg object by name</p>
+</dd>
+<dt><a href="#moveOnPath">moveOnPath(objToMove, objPath, posNormal)</a> ⇒ <code>nothing</code></dt>
+<dd><p>function to  move object over path in .svg object by name</p>
+</dd>
+<dt><a href="#putText">putText(objName, text, align, chars)</a> ⇒ <code>nothing</code></dt>
+<dd><p>function to  put text in .svg object by name</p>
+</dd>
+</dl>
+
 <a name="cl"></a>
 
 ## cl(msg)
@@ -123,6 +171,34 @@ function to  console.log ing.... try to use this one to
 | Param | Type | Description |
 | --- | --- | --- |
 | msg | <code>string</code> | The msg to console.log |
+
+<a name="rotateSvgSetRC"></a>
+
+## rotateSvgSetRC(objName, objNameRc, ang) ⇒ <code>nothing</code>
+function to  rotate object over center of other object in .svg object by name
+
+**Kind**: global function  
+**Returns**: <code>nothing</code> - - Set rotation of object over obejct in .svg on screen  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| objName | <code>string</code> | The object name in .svg |
+| objNameRc | <code>stirng</code> | The object2 name to rotate over it center |
+| ang | <code>number</code> | The angle in deg |
+
+<a name="rotateSvg"></a>
+
+## rotateSvg(objName, haveRotateCenter, ang) ⇒ <code>nothing</code>
+function to  rotate object over center point in .svg object by name
+
+**Kind**: global function  
+**Returns**: <code>nothing</code> - - Set rotation of object over obejct in .svg on screen  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| objName | <code>string</code> | The object name in .svg |
+| haveRotateCenter | <code>bool</code> | if true then look for [object name]RC (rotation center) |
+| ang | <code>number</code> | The angle in deg |
 
 <a name="moveOnPath"></a>
 
@@ -152,4 +228,104 @@ function to  put text in .svg object by name
 | text | <code>string</code> | The text to put in .svg |
 | align | <code>string</code> | The aligment definition [c|r|] |
 | chars | <code>number</code> | The to limit length |
+
+
+---
+# for Three.js sites to help with animation taskers
+### t4y_ani
+ [To index](#)
+<a name="T4y_ani"></a>
+
+## T4y\_ani
+Three.js for yss - animation helper and tasker
+is accessable by t4y global object. It's a instance of it to use.
+
+**Kind**: global class  
+<a name="T4y_ani+doAni"></a>
+
+### t4y_ani.doAni(itd, whatToDo)
+methode to animate object in scene
+
+**Kind**: instance method of [<code>T4y\_ani</code>](#T4y_ani)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| itd | <code>object</code> | The object t4y.otsce.getObjectByName("nameOfObjectInScane") |
+| whatToDo | <code>json</code> | can make: { 'rotateY': mag } |
+
+
+---
+# for Three.js sites give console renderer and other ingo use on screen ? key
+### t4y_console
+ [To index](#)
+<a name="T4y_console"></a>
+
+## T4y\_console
+Three.js for yss - console.log infos
+by hitting "h" on Three.js site it will responce as terminal in
+console.
+is accessable by t4y global object. It's a instance of it to use.
+
+**Kind**: global class  
+
+---
+# for Three.js sites puts text / OSD
+### t4y_putText
+ [To index](#)
+<a name="T4y_putText"></a>
+
+## T4y\_putText
+Three.js for yss - put text
+is accessable by t4y global object. It's a instance of it to use.
+
+**Kind**: global class  
+<a name="T4y_putText+putText"></a>
+
+### t4y_putText.putText(msg, args)
+methode to put text on screen
+
+**Kind**: instance method of [<code>T4y\_putText</code>](#T4y_putText)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| msg | <code>string</code> | The msg to put |
+| args | <code>json</code> | The arguments example:    { name :"HDGText", - name of object in scren        color: 0xf0a32a,        size: 5,        replace: "HDGText",        handle: 'cb',        x:-20,        y:2,        z: -43,        ry:-20,        extrude: .5    } |
+
+
+---
+# for Three.js sites invert / red black / postprocessor
+### t4y_shader
+ [To index](#)
+<a name="T4y_shader"></a>
+
+## T4y\_shader
+Three.js for yss - postprocessor actions.
+can invert / red black all things on scren and is compatible with
+yss shader.
+is accessable by t4y global object. It's a instance of it to use.
+
+**Kind**: global class  
+
+---
+# for Three.js sites with .obj .stl .gbl files
+### three4yss
+ [To index](#)
+<a name="Three4Yss"></a>
+
+## Three4Yss
+Three.js for yss - Main class
+is accessable by t4y global object. It's a instance of it to use.
+
+**Kind**: global class  
+<a name="Three4Yss+getHtmlAfterLoad"></a>
+
+### three4Yss.getHtmlAfterLoad(glbFileModel, extras)
+methode to init your scene frome file.
+
+**Kind**: instance method of [<code>Three4Yss</code>](#Three4Yss)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| glbFileModel | <code>string</code> | The path to .glb file |
+| extras | <code>json</code> | extsas to pass: {      //'camPos': [12.530088021598306, 62.72307047093599, 26.921712853935578],      //'camRot': [-0.945604247598529, 0.16391450066952107, 0.22234511182624667],      'controls': false,      'lightPos': [0,80,-80],      'camDeb': false    } |
 
