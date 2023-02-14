@@ -65,11 +65,11 @@ Termux termux-media-player
 
 Flow in Node-RED
 
-![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-nrf-audio-onhost/data/data/com.termux/files/home/.otdm/nrf-audio-onhost/flow.png)
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-nrf-ot-test/data/data/com.termux/files/home/.otdm/nrf-ot-test/flow.png)
 
 And link geting `msg.mp3`
 
-![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-nrf-audio-onhost/data/data/com.termux/files/home/.otdm/nrf-audio-onhost/link.png)
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-nrf-ot-test/data/data/com.termux/files/home/.otdm/nrf-ot-test/link.png)
 
 ## Installation / uninstall
 

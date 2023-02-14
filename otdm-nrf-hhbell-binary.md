@@ -47,7 +47,7 @@ Description: Node-red flow for playing in binary full hour.
 
 Flow in Node-RED
 
-![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-nrf-hhbell-binary/data/data/com.termux/files/home/.otdm/nrf-hhbell-binary/flow.png)
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-nrf-audio-onhost/data/data/com.termux/files/home/.otdm/nrf-audio-onhost/flow.png)
 
 
 
