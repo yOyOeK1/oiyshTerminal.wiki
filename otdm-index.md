@@ -260,6 +260,8 @@
 
  . - [the basics](otdm-yss#the-basics)
 
+ . - [Build in yss helper functions](otdm-yss#Build-in-yss-helper-functions)
+
  . - [On top off .svg files](otdm-yss#On-top-off-svg-files)
 
  . - [On top off Three.js](otdm-yss#On-top-off-Threejs)
@@ -465,4 +467,4 @@
 
 
 ---
-**generated**: Tue 14 Feb 2023 12:07:53 PM EST
+**generated**: Tue 14 Feb 2023 12:20:00 PM EST

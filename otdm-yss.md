@@ -30,6 +30,8 @@
 
  . - [the basics](#the-basics)
 
+ . - [Build in yss helper functions](#Build-in-yss-helper-functions)
+
  . - [On top off .svg files](#On-top-off-svg-files)
 
  . - [On top off Three.js](#On-top-off-Threejs)
@@ -96,13 +98,9 @@ It gives you access to librarys: three.js, jquery, jquery mobile, d3.js, svg.js,
 
 It is a part of a oiyshTerminal ecosystem. As a solution to have an alterative to node-dashboard or other custom-built web pages. It is providing you a set of helpers to make your page live fast! The fact that you don't have to touch css for me is perfect! My plan is to make your eye candy instrument / view / site easy simply by drawing it in svg :) or in blender making glb file. As you draw it that way it is.
 
-
-
 ## Videos with yss in action:
 
 Use url: https://www.youtube.com/results?search_query=yoyoke1+yss
-
-
 
 **Example scenario:** Something that you would like to monitor and you have some "live" view of sensor readings in sleek form. You know how to make nice image in .svg or .glb. You draw it. Numbers are temporary in drawing app. They need to be text not curves. They need to have a name set up as objects for identification. This .svg can be animated using yss. Data comming from your sensor can be passed to Node-red. Then you "link it" in the flow nodes. **msg** is as expected :)
 
@@ -298,6 +296,16 @@ You need to add your stuff in corresponding sections. In future there will be a 
 
 ---
 
+## Build in yss helper functions
+
+My plan was to skip the beginning of your project. Setting up stuff how you like it is a time consuming process. In this case you do Bum Bum bum and you see things showing up in front of you eyes. yss is coming with some build in javascript functions to help you manipulate objects form .svg, .obj, .gbl, .html
+
+List of function with description can be found in wiki: [yss-js-functions](https://github.com/yOyOeK1/oiyshTerminal/wiki/yss-js-functions)
+
+---
+
+
+
 ## On top off .svg files
 
 **examples:** ./s_testFunctsPage.js or ./s_basicSailPage.js
@@ -319,6 +327,8 @@ This is a s_threeTestPage.js it is a Three.js page example.
 The Main Atraction is handled by instance in "t4y" variable.
 
 ## Functions / methods of t4y:
+
+
 
 ```javascript
 t4y.getHtml();
