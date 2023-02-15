@@ -1,4 +1,3 @@
-# Installation manual
 This is a new path. It will have more functions soon !
 
 ## Step 1 Installing OTDM 
