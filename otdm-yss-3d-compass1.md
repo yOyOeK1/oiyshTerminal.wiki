@@ -13,7 +13,7 @@
 
 Package: otdm-yss-3d-compass1
 
-Version: 0.2.8
+Version: 0.2.9
 
 Section: base
 
