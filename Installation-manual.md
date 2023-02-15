@@ -1,7 +1,7 @@
 This is a new path. It will have more functions soon !
 
 ## Step 1 Installing OTDM 
-- [android device](https://github.com/yOyOeK1/oiyshTerminal/blob/main/OTDM_Termux.md)
+- [android device](https://github.com/yOyOeK1/oiyshTerminal/blob/main/OTDM_Termux.md) (phone, tablet, ...)
 - [ubuntu](https://github.com/yOyOeK1/oiyshTerminal/blob/main/otdm-ubuntu-vanilla-install.md)
 
 ## Step 2 Installing OTDM packages
