@@ -1,6 +1,9 @@
 # Index
 
 
+[- for communication with tools and bash from any layer ( stdout / stdin )](#for-communication-with-tools-and-bash-from-any-layer--stdout--stdin-)
+
+
 [- mMath and string helper](#mMath-and-string-helper)
 
 
@@ -27,6 +30,82 @@
 
 
 ---
+
+
+---
+# for communication with tools and bash from any layer ( stdout / stdin )
+### mDoCmd
+ [To index](#)
+<a name="mDoCmd"></a>
+
+## mDoCmd
+mDoCmd is a helper from oiyshTerminal family - Main class
+
+you can make a instace of it to use it to run cmd communication support.
+It can do command, update on stdout/in , callbacks,....
+mqtt and otdm-nrf-yss are making a bridge from bash or otdmTool.py to
+mqtt. Then using function from this class you can interact with process or
+only make some bash work.
+
+**Kind**: global class  
+
+* [mDoCmd](#mDoCmd)
+    * [.otdmArgs(args, callBack)](#mDoCmd+otdmArgs)
+    * [.doCmd(cmd, updateObj, callBack)](#mDoCmd+doCmd)
+    * [.onWSMessageCallBackWork_onStatusDONE(r)](#mDoCmd+onWSMessageCallBackWork_onStatusDONE)
+
+<a name="mDoCmd+otdmArgs"></a>
+
+### mDoCmd.otdmArgs(args, callBack)
+methode run to command - call back on finish.
+**example**:
+```javascript
+this.mDoCmd.otdmArgs({
+  "dfs": "/tmp/abc",
+  "act": "MKDIR"
+  },(data,res)=>{cl("ok");});
+```
+*will console.log out "ok" on done.*
+
+**or**
+```javascript
+this.mDoCmd.otdmArgs({
+  "dfs": "/tmp"
+  },(data,res)=>{cl(data);});
+```
+*will console.log out list of files and directories*
+
+**Kind**: instance method of [<code>mDoCmd</code>](#mDoCmd)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| args | <code>json</code> | json structure of arguments pass same way as you    use otdmTools.py Argument is a key and value is value. |
+| callBack | <code>object</code> | can be not set - then only dump to cl( ... )    will pass data, result as arguments |
+
+<a name="mDoCmd+doCmd"></a>
+
+### mDoCmd.doCmd(cmd, updateObj, callBack)
+methode to run command and get live conection wint stdin / stdout with
+   running process. So you can intercact with thread.
+
+**Kind**: instance method of [<code>mDoCmd</code>](#mDoCmd)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| cmd | <code>json</code> | json structure of arguments pass same way as you    use otdmTools.py Argument is a key and value is value. |
+| updateObj | <code>string</code> | id of html element will update status of app stdout |
+| callBack | <code>object</code> | can be not set - then only dump to cl( ... ).    Will pass data, result arguments    if callBack is set then pass (data ,result) arguments it use pH as a key in creating new mqtt topic to establish trafic. |
+
+<a name="mDoCmd+onWSMessageCallBackWork_onStatusDONE"></a>
+
+### mDoCmd.onWSMessageCallBackWork\_onStatusDONE(r)
+methode to update worker live connection is it DONE?
+
+**Kind**: instance method of [<code>mDoCmd</code>](#mDoCmd)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| r | <code>json</code> | incomming msg from websocket server. it will look for    owne topic with pH as key. if done will come sets end of cmdWork    to false. Put it in your site onMassageCallBack if you want to update status or runn next one. If running not starting text. |
 
 
 ---
@@ -350,6 +429,7 @@ This is minimum of overwriting to set up your page. or grab blank :)
 **See**: [this code on - GitHub](https://github.com/yOyOeK1/oiyshTerminal/tree/main/ySS_calibration/sites/basic_sail)  
 
 * [s_basicSailPage](#s_basicSailPage)
+    * [new s_basicSailPage()](#new_s_basicSailPage_new)
     * [.getName](#s_basicSailPage+getName) ⇒
     * [.getDefaultBackgroundColor](#s_basicSailPage+getDefaultBackgroundColor) ⇒
     * [.getHtml](#s_basicSailPage+getHtml) ⇒
@@ -358,6 +438,11 @@ This is minimum of overwriting to set up your page. or grab blank :)
     * [.getHtmlAfterLoad()](#s_basicSailPage+getHtmlAfterLoad)
     * [.svgDynoAfterLoad()](#s_basicSailPage+svgDynoAfterLoad)
     * [.onMessageCallBack(r)](#s_basicSailPage+onMessageCallBack)
+
+<a name="new_s_basicSailPage_new"></a>
+
+### new s\_basicSailPage()
+overtire with your constructions...
 
 <a name="s_basicSailPage+getName"></a>
 

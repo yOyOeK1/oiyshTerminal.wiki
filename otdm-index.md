@@ -172,7 +172,7 @@
 
 - [x] [Dependencies](otdm-nrf-yss#Dependencies)
 
-- [yss-nrf-yss](otdm-nrf-yss#yss-nrf-yss)
+- [otdm-nrf-yss](otdm-nrf-yss#otdm-nrf-yss)
 
  . - [Installation / uninstall](otdm-nrf-yss#Installation--uninstall)
 
@@ -462,9 +462,15 @@
 
  . - [NOTES](otdm-tools#NOTES)
 
+- [otdm-tools-packitso](otdm-tools#otdm-tools-packitso)
+
+- [otdm-yss-packitso](otdm-tools#otdm-yss-packitso)
+
+- [Using it pack it so](otdm-tools#Using-it-pack-it-so)
+
  . - [CHANGELOG](otdm-tools#CHANGELOG)
 
 
 
 ---
-**generated**: Wed 15 Feb 2023 07:56:09 AM EST
+**generated**: Fri 17 Feb 2023 09:14:44 PM EST

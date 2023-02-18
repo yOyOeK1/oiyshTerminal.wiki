@@ -4,7 +4,7 @@
 
 - [x] [Dependencies](#Dependencies)
 
-- [yss-nrf-yss](#yss-nrf-yss)
+- [otdm-nrf-yss](#otdm-nrf-yss)
 
  . - [Installation / uninstall](#Installation--uninstall)
 
@@ -19,7 +19,7 @@
 
 Package: otdm-nrf-yss
 
-Version: 0.1.17
+Version: 0.1.18
 
 Section: base
 
@@ -43,7 +43,7 @@ Description: Node-red flow for making yss possible.
 ---
 
 
-# yss-nrf-yss
+# otdm-nrf-yss
 
 This one will install if it's not there a flow for yss back-end. It sets flow with:
 
@@ -69,6 +69,14 @@ This is handle by dpkg / otdm system. If you have it in flows it will tell you t
         
 
 ## CHANGELOG
+
+dpkg (0.1.18) unstable; urgency=low
+
+  [ B.Ceglik ]
+  * for hosting files now fix if requesting file.js?abc=13 as GET. Now can handle :).
+
+  -- B.Ceglik <yoyoek@wp.pl  23-02-15
+
 
 dpkg (0.1.0) unstable; urgency=low
 
