@@ -1,10 +1,10 @@
 # Index
 
 
-[- for fast touche GUI - jQuery Mobile in yss](#for-fast-touche-GUI---jQuery-Mobile-in-yss)
+[- mApp. for fast touche GUI - jQuery Mobile in yss](#mApp-for-fast-touche-GUI---jQuery-Mobile-in-yss)
 
 
-[- for communication with tools and bash from any layer ( stdout / stdin )](#for-communication-with-tools-and-bash-from-any-layer--stdout--stdin-)
+[- mDoCmd. for communication with tools and bash from any layer ( stdout / stdin )](#mDoCmd-for-communication-with-tools-and-bash-from-any-layer--stdout--stdin-)
 
 
 [- mMath and string helper](#mMath-and-string-helper)
@@ -25,7 +25,7 @@
 [- for Three.js sites invert / red black / postprocessor](#for-Threejs-sites-invert--red-black--postprocessor)
 
 
-[- for Three.js sites with .obj .stl .gbl files](#for-Threejs-sites-with-obj-stl-gbl-files)
+[- t4y. for Three.js sites with .obj .stl .gbl files](#t4y-for-Threejs-sites-with-obj-stl-gbl-files)
 
 
 [- example ( Make your site ) - yss site .svg base data from mqtt](#example--Make-your-site----yss-site-svg-base-data-from-mqtt)
@@ -36,7 +36,7 @@
 
 
 ---
-# for fast touche GUI - jQuery Mobile in yss
+# mApp. for fast touche GUI - jQuery Mobile in yss
 ### mApp
  [To index](#)
 <a name="mApp"></a>
@@ -153,7 +153,7 @@ Build in easy way list view customizable and fast touch freandly!
 
 
 ---
-# for communication with tools and bash from any layer ( stdout / stdin )
+# mDoCmd. for communication with tools and bash from any layer ( stdout / stdin )
 ### mDoCmd
  [To index](#)
 <a name="mDoCmd"></a>
@@ -544,7 +544,7 @@ is accessable by t4y global object. It's a instance of it to use.
 **Kind**: global class  
 
 ---
-# for Three.js sites with .obj .stl .gbl files
+# t4y. for Three.js sites with .obj .stl .gbl files
 ### three4yss
  [To index](#)
 <a name="Three4Yss"></a>
