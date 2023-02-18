@@ -44,94 +44,31 @@
 ## mApp
 mApp is a helper from oiyshTerminal family - Main class
 
-This one is helping with holding mobile look of your site.
-Powerd by jQuery Mobile is nice for fingers gui.
-Fast Big Buttons is what I need when I'm writing. I don't
-wast to do back button! This class is doing all for you. In
-area of simple gui for mobile.
+This one is helping with holding mobile look of your site. Powerd by jQuery Mobile is nice for fingers gui. Fast Big Buttons is what I need when I'm writing. I don't wast to do back button! This class is doing all for you. In area of simple gui for mobile.
+**use in**: [yss-otdm](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-yss-otdme), [yss-packitso](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-yss-packitso), [yss-multisvg](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-yss-multisvg)
 
 **Kind**: global class  
-
-* [mApp](#mApp)
-    * [.appFrame(args)](#mApp+appFrame) ⇒ <code>string</code>
-    * [.otdmArgs(args, callBack)](#mApp+otdmArgs)
-    * [.doCmd(cmd, updateObj, callBack)](#mApp+doCmd)
-    * [.onWSMessageCallBackWork_onStatusDONE(r)](#mApp+onWSMessageCallBackWork_onStatusDONE)
-
 <a name="mApp+appFrame"></a>
 
 ### mApp.appFrame(args) ⇒ <code>string</code>
-function returns Basic Frame of a page.
-if needed back or goTo button is there to use
-**example**:
+function returns Basic Frame of a page. if needed back or goTo button is there to use
+
+**Kind**: instance method of [<code>mApp</code>](#mApp)  
+**Returns**: <code>string</code> - to put it for example as `$('#htmlDyno').html( returnStr )`;  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| args | <code>json</code> | to set up thinks in frame.  goTo {string} - if set then past to `pager.goToByHash(goTo)` to move without reloading  backButton {string} - if set then past to `pager.goToByHash( backButton )`  content {string} - to put your content in frame |
+
+**Example**  
 ```javascript
-this.mDoCmd.otdmArgs({
-  "dfs": "/tmp/abc",
-  "act": "MKDIR"
-  },(data,res)=>{cl("ok");});
-```
-*will console.log out "ok" on done.*
-
-**Kind**: instance method of [<code>mApp</code>](#mApp)  
-**Returns**: <code>string</code> - - to put to $('#htmlDyno').html( returnStr );  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| args | <code>json</code> | to set up thinks in frame.  goTo {string} - if set then past to pager.goToByHash(goTo) to move without reloading  backButton {string} - if set then past to pager.goToByHash( backButton )  content {string} - to put your content in frame |
-
-<a name="mApp+otdmArgs"></a>
-
-### mApp.otdmArgs(args, callBack)
-methode run to command - call back on finish.
-**example**:
-```javascript
-this.mDoCmd.otdmArgs({
-  "dfs": "/tmp/abc",
-  "act": "MKDIR"
-  },(data,res)=>{cl("ok");});
-```
-*will console.log out "ok" on done.*
-
-**or**
-```javascript
-this.mDoCmd.otdmArgs({
-  "dfs": "/tmp"
-  },(data,res)=>{cl(data);});
-```
-*will console.log out list of files and directories*
-
-**Kind**: instance method of [<code>mApp</code>](#mApp)  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| args | <code>json</code> | json structure of arguments pass same way as you    use otdmTools.py Argument is a key and value is value. |
-| callBack | <code>object</code> | can be not set - then only dump to cl( ... )    will pass data, result as arguments |
-
-<a name="mApp+doCmd"></a>
-
-### mApp.doCmd(cmd, updateObj, callBack)
-methode to run command and get live conection wint stdin / stdout with
-   running process. So you can intercact with thread.
-
-**Kind**: instance method of [<code>mApp</code>](#mApp)  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| cmd | <code>json</code> | json structure of arguments pass same way as you    use otdmTools.py Argument is a key and value is value. |
-| updateObj | <code>string</code> | id of html element will update status of app stdout |
-| callBack | <code>object</code> | can be not set - then only dump to cl( ... ).    Will pass data, result arguments    if callBack is set then pass (data ,result) arguments it use pH as a key in creating new mqtt topic to establish trafic. |
-
-<a name="mApp+onWSMessageCallBackWork_onStatusDONE"></a>
-
-### mApp.onWSMessageCallBackWork\_onStatusDONE(r)
-methode to update worker live connection is it DONE?
-
-**Kind**: instance method of [<code>mApp</code>](#mApp)  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| r | <code>json</code> | incomming msg from websocket server. it will look for    owne topic with pH as key. if done will come sets end of cmdWork    to false. Put it in your site onMassageCallBack if you want to update status or runn next one. If running not starting text. |
-
+ $("#htmlDyno").html( mApp2.appFrame({
+   "content":"Hello world",
+   "goTo": "pageByName=test functions"
+ }) );
+ ```
+*will put in htmlDymo div html element App Frame with Hello world in it.
+ bonus go to button to go to test functions page.*
 
 ---
 # for communication with tools and bash from any layer ( stdout / stdin )
@@ -140,74 +77,109 @@ methode to update worker live connection is it DONE?
 <a name="mDoCmd"></a>
 
 ## mDoCmd
-mDoCmd is a helper from oiyshTerminal family - Main class
-
-you can make a instace of it to use it to run cmd communication support.
-It can do command, update on stdout/in , callbacks,....
-mqtt and otdm-nrf-yss are making a bridge from bash or otdmTool.py to
-mqtt. Then using function from this class you can interact with process or
-only make some bash work.
+Class mDoCmd is a helper from oiyshTerminal family - Main class
 
 **Kind**: global class  
 
 * [mDoCmd](#mDoCmd)
+    * [new mDoCmd()](#new_mDoCmd_new)
+    * [.cmdWork](#mDoCmd+cmdWork)
+    * [.pH](#mDoCmd+pH)
     * [.otdmArgs(args, callBack)](#mDoCmd+otdmArgs)
     * [.doCmd(cmd, updateObj, callBack)](#mDoCmd+doCmd)
+    * [.cbOnCmdGetReturnDONE(data)](#mDoCmd+cbOnCmdGetReturnDONE)
     * [.onWSMessageCallBackWork_onStatusDONE(r)](#mDoCmd+onWSMessageCallBackWork_onStatusDONE)
+    * [.otdmCallBackWebCmdSubProcess()](#mDoCmd+otdmCallBackWebCmdSubProcess)
 
+<a name="new_mDoCmd_new"></a>
+
+### new mDoCmd()
+you can make a instace of it to use it to run cmd communication support.
+ It can do command, update on stdout/in , callbacks,....
+ mqtt and otdm-nrf-yss are making a bridge from bash or otdmTool.py to
+ mqtt. Then using function from this class you can interact with process or
+ only make some bash work.
+
+<a name="mDoCmd+cmdWork"></a>
+
+### mDoCmd.cmdWork
+To know if still running. true (running..)
+
+**Kind**: instance property of [<code>mDoCmd</code>](#mDoCmd)  
+<a name="mDoCmd+pH"></a>
+
+### mDoCmd.pH
+To identify current command communication topic
+
+**Kind**: instance property of [<code>mDoCmd</code>](#mDoCmd)  
 <a name="mDoCmd+otdmArgs"></a>
 
 ### mDoCmd.otdmArgs(args, callBack)
-methode run to command - call back on finish.
-**example**:
+Methode run to command from **otdmTools** and get result - call back on finish.
+
+**Kind**: instance method of [<code>mDoCmd</code>](#mDoCmd)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| args | <code>json</code> | json structure of arguments pass same way as you use `otdmTools.py` Argument is a key and value is value. |
+| callBack | <code>object</code> | can be not set - then only dump to cl( ... ) will pass `data`, `result` as arguments |
+
+**Example**  
 ```javascript
-this.mDoCmd.otdmArgs({
+ this.mDoCmd.otdmArgs({
   "dfs": "/tmp/abc",
   "act": "MKDIR"
   },(data,res)=>{cl("ok");});
-```
-*will console.log out "ok" on done.*
-
-**or**
+ ```
+ *will console.log out "ok" on done.*
+**Example**  
 ```javascript
 this.mDoCmd.otdmArgs({
   "dfs": "/tmp"
   },(data,res)=>{cl(data);});
 ```
 *will console.log out list of files and directories*
-
-**Kind**: instance method of [<code>mDoCmd</code>](#mDoCmd)  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| args | <code>json</code> | json structure of arguments pass same way as you    use otdmTools.py Argument is a key and value is value. |
-| callBack | <code>object</code> | can be not set - then only dump to cl( ... )    will pass data, result as arguments |
-
 <a name="mDoCmd+doCmd"></a>
 
 ### mDoCmd.doCmd(cmd, updateObj, callBack)
-methode to run command and get live conection wint stdin / stdout with
-   running process. So you can intercact with thread.
+Methode to run command from **bash layer** and get live conection with stdin / stdout. It use `pH` as a key in creating new mqtt topic to establish trafic. Running process. So you can intercact with thread.
 
 **Kind**: instance method of [<code>mDoCmd</code>](#mDoCmd)  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| cmd | <code>json</code> | json structure of arguments pass same way as you    use otdmTools.py Argument is a key and value is value. |
+| cmd | <code>json</code> | json structure of arguments pass same way as you use `otdmTools.py` Argument is a key and value is value. |
 | updateObj | <code>string</code> | id of html element will update status of app stdout |
-| callBack | <code>object</code> | can be not set - then only dump to cl( ... ).    Will pass data, result arguments    if callBack is set then pass (data ,result) arguments it use pH as a key in creating new mqtt topic to establish trafic. |
+| callBack | <code>object</code> | can be not set - then only dump to cl( ... ). Will pass data, result arguments if callBack is set then pass (`data` ,`result`) arguments |
+
+<a name="mDoCmd+cbOnCmdGetReturnDONE"></a>
+
+### mDoCmd.cbOnCmdGetReturnDONE(data)
+Default callback methode for `.otdmArgs` methode on DONE. Will only spit to console.log the result.
+
+**Kind**: instance method of [<code>mDoCmd</code>](#mDoCmd)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| data | <code>json/string</code> | json / string tipically if all is ok then get json. |
 
 <a name="mDoCmd+onWSMessageCallBackWork_onStatusDONE"></a>
 
 ### mDoCmd.onWSMessageCallBackWork\_onStatusDONE(r)
-methode to update worker live connection is it DONE?
+Methode to update worker live connection is it DONE. Put it in your site **onMassageCallBack** if you want to update status or run next one. If running not starting text.
 
 **Kind**: instance method of [<code>mDoCmd</code>](#mDoCmd)  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| r | <code>json</code> | incomming msg from websocket server. it will look for    owne topic with pH as key. if done will come sets end of cmdWork    to false. Put it in your site onMassageCallBack if you want to update status or runn next one. If running not starting text. |
+| r | <code>json</code> | incomming msg from websocket server. it will look for owne topic with `pH` as key. if done will come sets end of `cmdWork` to false. |
 
+<a name="mDoCmd+otdmCallBackWebCmdSubProcess"></a>
+
+### mDoCmd.otdmCallBackWebCmdSubProcess()
+Default callback methode for `.doCmd` methode. Will only spit to console.log the result.
+
+**Kind**: instance method of [<code>mDoCmd</code>](#mDoCmd)  
 
 ---
 # mMath and string helper
