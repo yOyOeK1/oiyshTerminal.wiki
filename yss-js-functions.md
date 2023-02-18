@@ -13,7 +13,7 @@
 [- for .svg mOperation helper](#for-svg-mOperation-helper)
 
 
-[- pager. for doing som magic.. with your sits.](#pager-for-doing-som-magic-with-your-sits)
+[- pager. for doing some magic.. with your yss](#pager-for-doing-some-magic-with-your-yss)
 
 
 [- for Three.js sites to help with animation taskers](#for-Threejs-sites-to-help-with-animation-taskers)
@@ -471,7 +471,7 @@ function to  put text in .svg object by name
 
 
 ---
-# pager. for doing som magic.. with your sits.
+# pager. for doing some magic.. with your yss
 ### sPager
  [To index](#)
 <a name="sPager"></a>
@@ -480,7 +480,7 @@ function to  put text in .svg object by name
 sPager is a helper from oiyshTerminal family - Main class
 But we should refer to instance `pager`
 
-This one is helping managing sites. Having menu shaders and work with Screens manager. This is only a documentation to help you how to use it to do somethin you want!*
+This one is helping managing sites. Having menu shaders and work with Screens manager. This is only a documentation to help you how to use it to do somethin you want!
 
 **Kind**: global class  
 
@@ -491,7 +491,7 @@ This one is helping managing sites. Having menu shaders and work with Screens ma
 <a name="sPager+setPage"></a>
 
 ### sPager.setPage(pageNo)
-Shortest way to set now a different site but not the best. Chek .goToByHash
+Methode - **not recomendet** shortest way to set now a different site but not the best. Check `.goToByHash()`
 
 **Kind**: instance method of [<code>sPager</code>](#sPager)  
 
@@ -503,7 +503,7 @@ Shortest way to set now a different site but not the best. Chek .goToByHash
 
 ### sPager.goToByHash(url) ⇒ <code>string</code>
 **Kind**: instance method of [<code>sPager</code>](#sPager)  
-**Returns**: <code>string</code> - - correct string to use in `onclick="returnValue"` to sustain back in browser. Passing arguments and not reload ish  
+**Returns**: <code>string</code> - correct string to use in `onclick="returnValue"` to sustain back in browser. Passing arguments and not reload ish  
 
 | Param | Type | Description |
 | --- | --- | --- |
