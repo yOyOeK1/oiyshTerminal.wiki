@@ -42,6 +42,9 @@
 # mApp. for fast touche GUI - jQuery Mobile in yss
 ### mApp
  [To index](#)
+# mApp. for fast touche GUI - jQuery Mobile in yss
+### mApp
+ [To index](./yss-js-functions#index)
 <a name="mApp"></a>
 
 ## mApp
@@ -159,6 +162,9 @@ Build in easy way list view customizable and fast touch freandly!
 # mDoCmd. for communication with tools and bash from any layer ( stdout / stdin )
 ### mDoCmd
  [To index](#)
+# mDoCmd. for communication with tools and bash from any layer ( stdout / stdin )
+### mDoCmd
+ [To index](./yss-js-functions#index)
 <a name="mDoCmd"></a>
 
 ## mDoCmd
@@ -270,6 +276,9 @@ Default callback methode for `.doCmd` methode. Will only spit to console.log the
 # mMath and string helper
 ### mMath
  [To index](#)
+# mMath and string helper
+### mMath
+ [To index](./yss-js-functions#index)
 ## Functions
 
 <dl>
@@ -379,6 +388,9 @@ function to avg it - to avg key value in storage
 # for .svg mOperation helper
 ### mOperation
  [To index](#)
+# for .svg mOperation helper
+### mOperation
+ [To index](./yss-js-functions#index)
 ## Functions
 
 <dl>
@@ -474,10 +486,13 @@ function to  put text in .svg object by name
 # pager. for doing some magic.. with your yss
 ### sPager
  [To index](#)
+# pager. for doing some magic.. with your yss
+### sPager
+ [To index](./yss-js-functions#index)
 <a name="sPager"></a>
 
 ## sPager
-sPager is a helper from oiyshTerminal family - Main class
+Class sPager is a helper from oiyshTerminal family - Main class
 But we should refer to instance `pager`
 
 This one is helping managing sites. Having menu shaders and work with Screens manager. This is only a documentation to help you how to use it to do somethin you want!
@@ -510,9 +525,10 @@ Methode - **not recomendet** shortest way to set now a different site but not th
 | url | <code>string</code> | in zone of yss |
 
 **Example**  
-```js
-pager.goToByHash('pageByName=pack it so')
-*clean and ads timestamp at end as updater to reduce chaching*
+```javascript
+// clean way to change a page and ads timestamp
+// at end as updater to reduce chaching
+pager.goToByHash('pageByName=pack it so');
 ```
 
 ---
@@ -595,6 +611,9 @@ is accessable by t4y global object. It's a instance of it to use.
 # t4y. for Three.js sites with .obj .stl .gbl files
 ### three4yss
  [To index](#)
+# t4y. for Three.js sites with .obj .stl .gbl files
+### three4yss
+ [To index](./yss-js-functions#index)
 <a name="Three4Yss"></a>
 
 ## Three4Yss
@@ -619,6 +638,9 @@ methode to init your scene frome file.
 # example ( Make your site ) - yss site .svg base data from mqtt
 ### yssPageExample
  [To index](#)
+# example ( Make your site ) - yss site .svg base data from mqtt
+### yssPageExample
+ [To index](./yss-js-functions#index)
 <a name="s_basicSailPage"></a>
 
 ## s\_basicSailPage
