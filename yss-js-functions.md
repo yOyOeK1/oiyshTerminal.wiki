@@ -13,6 +13,9 @@
 [- for .svg mOperation helper](#for-svg-mOperation-helper)
 
 
+[- pager. for doing som magic.. with your sits.](#pager-for-doing-som-magic-with-your-sits)
+
+
 [- for Three.js sites to help with animation taskers](#for-Threejs-sites-to-help-with-animation-taskers)
 
 
@@ -466,6 +469,51 @@ function to  put text in .svg object by name
 | align | <code>string</code> | The aligment definition [c|r|] |
 | chars | <code>number</code> | The to limit length |
 
+
+---
+# pager. for doing som magic.. with your sits.
+### sPager
+ [To index](#)
+<a name="sPager"></a>
+
+## sPager
+sPager is a helper from oiyshTerminal family - Main class
+But we should refer to instance `pager`
+
+This one is helping managing sites. Having menu shaders and work with Screens manager. This is only a documentation to help you how to use it to do somethin you want!*
+
+**Kind**: global class  
+
+* [sPager](#sPager)
+    * [.setPage(pageNo)](#sPager+setPage)
+    * [.goToByHash(url)](#sPager+goToByHash) ⇒ <code>string</code>
+
+<a name="sPager+setPage"></a>
+
+### sPager.setPage(pageNo)
+Shortest way to set now a different site but not the best. Chek .goToByHash
+
+**Kind**: instance method of [<code>sPager</code>](#sPager)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| pageNo | <code>integer</code> | will sec curent site from `this.pages[pageNo]` to set now |
+
+<a name="sPager+goToByHash"></a>
+
+### sPager.goToByHash(url) ⇒ <code>string</code>
+**Kind**: instance method of [<code>sPager</code>](#sPager)  
+**Returns**: <code>string</code> - - correct string to use in `onclick="returnValue"` to sustain back in browser. Passing arguments and not reload ish  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| url | <code>string</code> | in zone of yss |
+
+**Example**  
+```js
+pager.goToByHash('pageByName=pack it so')
+*clean and ads timestamp at end as updater to reduce chaching*
+```
 
 ---
 # for Three.js sites to help with animation taskers
