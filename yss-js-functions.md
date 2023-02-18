@@ -48,17 +48,33 @@ This one is helping with holding mobile look of your site. Powerd by jQuery Mobi
 **use in**: [yss-otdm](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-yss-otdme), [yss-packitso](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-yss-packitso), [yss-multisvg](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-yss-multisvg)
 
 **Kind**: global class  
+
+* [mApp](#mApp)
+    * [.appFrame](#mApp+appFrame) ⇒ <code>string</code>
+    * [.makeNiceList](#mApp+makeNiceList) ⇒ <code>string</code>
+    * [.lvElement](#mApp+lvElement) ⇒ <code>string</code>
+    * [.lvBuild](#mApp+lvBuild) ⇒ <code>string</code>
+
 <a name="mApp+appFrame"></a>
 
-### mApp.appFrame(args) ⇒ <code>string</code>
+### mApp.appFrame ⇒ <code>string</code>
 function returns Basic Frame of a page. if needed back or goTo button is there to use
 
-**Kind**: instance method of [<code>mApp</code>](#mApp)  
+**Kind**: instance namespace of [<code>mApp</code>](#mApp)  
 **Returns**: <code>string</code> - to put it for example as `$('#htmlDyno').html( returnStr )`;  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| args | <code>json</code> | to set up thinks in frame.  goTo {string} - if set then past to `pager.goToByHash(goTo)` to move without reloading  backButton {string} - if set then past to `pager.goToByHash( backButton )`  content {string} - to put your content in frame |
+| args | <code>json</code> | to set up thinks in frame. |
+
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| args | <code>json</code> | The default values for frame arguments |
+| args.goTo | <code>string</code> | if set then past to `pager.goToByHash(goTo)` to move without reloading |
+| args.backButton | <code>string</code> | if set then past to `pager.goToByHash( backButton )` |
+| args.content | <code>string</code> | to put your content in frame |
 
 **Example**  
 ```javascript
@@ -69,6 +85,72 @@ function returns Basic Frame of a page. if needed back or goTo button is there t
  ```
 *will put in htmlDymo div html element App Frame with Hello world in it.
  bonus go to button to go to test functions page.*
+<a name="mApp+makeNiceList"></a>
+
+### mApp.makeNiceList ⇒ <code>string</code>
+wraps data with rule `key: <b>val</b></br>` fast !!
+
+**Kind**: instance namespace of [<code>mApp</code>](#mApp)  
+**Returns**: <code>string</code> - ready to put in your div or other place  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| data | <code>dict</code> | expect dict of keys: vals |
+
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| data | <code>dict</code> |  |
+| data['key' | <code>string</code> | key is a name to use as description of a value |
+| data.key | <code>string</code> | value to display strong |
+
+<a name="mApp+lvElement"></a>
+
+### mApp.lvElement ⇒ <code>string</code>
+to make your stuff in lightning speed wrap your data to nice stuff.
+
+**Kind**: instance namespace of [<code>mApp</code>](#mApp)  
+**Returns**: <code>string</code> - to put it for example as `$('#htmlDyno').html( returnStr )`;  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| head | <code>string</code> | set head of list view item |
+| content | <code>string</code> \| <code>json</code> | if {string} then put as content of item |
+| link | <code>string</code> | if set put `<a href="#" noclick="link"...` over all item |
+
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| content | <code>object</code> | set more custome things like |
+| content.content | <code>string</code> \| <code>dict</code> | put it as content or if {dict} set do automaticly a list of parameters in item. it will make `key: <strong>value</strong>` |
+| content.tip | <code>string</code> \| <code>dict</code> | set head  tip cloud in right top corner of item |
+| content.content | <code>object</code> | if is dict then do expect that is a {"key":1,"index":23} |
+| content.content | <code>dict</code> | if dictionary then use rule `key: <strong>val</strong><br>` |
+| content.tip | <code>dict</code> | if dictionary then use rule `key: <strong>val</strong><br>` |
+
+<a name="mApp+lvBuild"></a>
+
+### mApp.lvBuild ⇒ <code>string</code>
+Build in easy way list view customizable and fast touch freandly!
+
+**Kind**: instance namespace of [<code>mApp</code>](#mApp)  
+**Returns**: <code>string</code> - to put it for example as `$('#htmlDyno').html( returnStr )`;  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| data | <code>string</code> \| <code>json</code> | if {string} directly element in frame of list view |
+
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| data | <code>object</code> | if {json} set up thinks in list view to build |
+| data.header | <code>string</code> | sets header of list view |
+| headerTip | <code>string</code> | sets header tip / noti info |
+| items | <code>array</code> | array of Objects `mApp.lvElement` to list view |
+
 
 ---
 # for communication with tools and bash from any layer ( stdout / stdin )
