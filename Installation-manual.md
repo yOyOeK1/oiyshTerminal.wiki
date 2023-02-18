@@ -1,19 +1,21 @@
-# Installation manual for
+This is a new path. It will have more functions soon !
 
-- ubuntu [link ...](https://github.com/yOyOeK1/oiyshTerminal/blob/main/otdm-ubuntu-vanilla-install.md)
-- android device [link ...](https://github.com/yOyOeK1/oiyshTerminal/blob/main/OTDM_Termux.md)
+## Step 1 Installing OTDM 
+- [android device](https://github.com/yOyOeK1/oiyshTerminal/blob/main/OTDM_Termux.md) (phone, tablet, ...)
+- [ubuntu](https://github.com/yOyOeK1/oiyshTerminal/blob/main/otdm-ubuntu-vanilla-install.md)
 
-This is a new path to go. It will have more functions soon !
+## Step 2 Installing OTDM packages
+You can find the packages/functionalities of interest to you, in the [otdm-index](./otdm-index) list.  
+  
 
-After making above tasks you can go to [otdm-index](./otdm-index) to find something you want interesting.
-
-All things for now can be installed or uninstalled by: dpkg / apk / pkg / ... so this instruction is to all operations [instruction](./otdm-yss#Installation-from-dpkg--apk--pkg--)
-
+They can be installed or uninstalled using: dpkg / apk / pkg / ... 
+for more details please check [package installation instructions](./otdm-yss#Installation-from-dpkg--apk--pkg--)
 
 
-!!! Old path is starting to be deprecated !!!
+***
 
-# Ufff one click installer :)
+# Old one click installer [deprecated]
+!!! This path is starting to be deprecated !!!
 
 Ok I snapt. Installer directory have a run.sh script to make oiyshTerminal on your android device with one click. It's not a solution in my opinion. It's to make stuff fast. I highly advice you to go thru installation process by hand. That way you will know all components / puzzles. 
 Installer as it's now is supporting android >= 7.0 and termux 118
