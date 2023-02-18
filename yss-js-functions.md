@@ -1,6 +1,9 @@
 # Index
 
 
+[- for fast touche GUI - jQuery Mobile in yss](#for-fast-touche-GUI---jQuery-Mobile-in-yss)
+
+
 [- for communication with tools and bash from any layer ( stdout / stdin )](#for-communication-with-tools-and-bash-from-any-layer--stdout--stdin-)
 
 
@@ -30,6 +33,104 @@
 
 
 ---
+
+
+---
+# for fast touche GUI - jQuery Mobile in yss
+### mApp
+ [To index](#)
+<a name="mApp"></a>
+
+## mApp
+mApp is a helper from oiyshTerminal family - Main class
+
+This one is helping with holding mobile look of your site.
+Powerd by jQuery Mobile is nice for fingers gui.
+Fast Big Buttons is what I need when I'm writing. I don't
+wast to do back button! This class is doing all for you. In
+area of simple gui for mobile.
+
+**Kind**: global class  
+
+* [mApp](#mApp)
+    * [.appFrame(args)](#mApp+appFrame) ⇒ <code>string</code>
+    * [.otdmArgs(args, callBack)](#mApp+otdmArgs)
+    * [.doCmd(cmd, updateObj, callBack)](#mApp+doCmd)
+    * [.onWSMessageCallBackWork_onStatusDONE(r)](#mApp+onWSMessageCallBackWork_onStatusDONE)
+
+<a name="mApp+appFrame"></a>
+
+### mApp.appFrame(args) ⇒ <code>string</code>
+function returns Basic Frame of a page.
+if needed back or goTo button is there to use
+**example**:
+```javascript
+this.mDoCmd.otdmArgs({
+  "dfs": "/tmp/abc",
+  "act": "MKDIR"
+  },(data,res)=>{cl("ok");});
+```
+*will console.log out "ok" on done.*
+
+**Kind**: instance method of [<code>mApp</code>](#mApp)  
+**Returns**: <code>string</code> - - to put to $('#htmlDyno').html( returnStr );  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| args | <code>json</code> | to set up thinks in frame.  goTo {string} - if set then past to pager.goToByHash(goTo) to move without reloading  backButton {string} - if set then past to pager.goToByHash( backButton )  content {string} - to put your content in frame |
+
+<a name="mApp+otdmArgs"></a>
+
+### mApp.otdmArgs(args, callBack)
+methode run to command - call back on finish.
+**example**:
+```javascript
+this.mDoCmd.otdmArgs({
+  "dfs": "/tmp/abc",
+  "act": "MKDIR"
+  },(data,res)=>{cl("ok");});
+```
+*will console.log out "ok" on done.*
+
+**or**
+```javascript
+this.mDoCmd.otdmArgs({
+  "dfs": "/tmp"
+  },(data,res)=>{cl(data);});
+```
+*will console.log out list of files and directories*
+
+**Kind**: instance method of [<code>mApp</code>](#mApp)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| args | <code>json</code> | json structure of arguments pass same way as you    use otdmTools.py Argument is a key and value is value. |
+| callBack | <code>object</code> | can be not set - then only dump to cl( ... )    will pass data, result as arguments |
+
+<a name="mApp+doCmd"></a>
+
+### mApp.doCmd(cmd, updateObj, callBack)
+methode to run command and get live conection wint stdin / stdout with
+   running process. So you can intercact with thread.
+
+**Kind**: instance method of [<code>mApp</code>](#mApp)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| cmd | <code>json</code> | json structure of arguments pass same way as you    use otdmTools.py Argument is a key and value is value. |
+| updateObj | <code>string</code> | id of html element will update status of app stdout |
+| callBack | <code>object</code> | can be not set - then only dump to cl( ... ).    Will pass data, result arguments    if callBack is set then pass (data ,result) arguments it use pH as a key in creating new mqtt topic to establish trafic. |
+
+<a name="mApp+onWSMessageCallBackWork_onStatusDONE"></a>
+
+### mApp.onWSMessageCallBackWork\_onStatusDONE(r)
+methode to update worker live connection is it DONE?
+
+**Kind**: instance method of [<code>mApp</code>](#mApp)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| r | <code>json</code> | incomming msg from websocket server. it will look for    owne topic with pH as key. if done will come sets end of cmdWork    to false. Put it in your site onMassageCallBack if you want to update status or runn next one. If running not starting text. |
 
 
 ---

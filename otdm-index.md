@@ -320,6 +320,8 @@
 
  . - [supported triks](otdm-yss-multisvg#supported-triks)
 
+ . . - [Examples](otdm-yss-multisvg#Examples)
+
  . . - [TODO](otdm-yss-multisvg#TODO)
 
 
@@ -473,4 +475,4 @@
 
 
 ---
-**generated**: Fri 17 Feb 2023 09:14:44 PM EST
+**generated**: Fri 17 Feb 2023 11:14:27 PM EST

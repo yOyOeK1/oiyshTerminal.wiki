@@ -10,6 +10,8 @@
 
  . - [supported triks](#supported-triks)
 
+ . . - [Examples](#Examples)
+
  . . - [TODO](#TODO)
 
 
@@ -90,6 +92,13 @@ So you can see it's a wrapper for all possible action to use with .svg :)
   ```
 
     It will send to mqtt, topic "and/bt0" with value "click".
+
+
+
+### Examples
+[yss and Faaast site! (youtube) ](https://www.youtube.com/watch?v=7A5ByLkzaOA)  [yss Faaast Attack - as chrome extension (youtube) ](https://www.youtube.com/watch?v=ySlGNTGg7iQ)
+
+
 
 
 
