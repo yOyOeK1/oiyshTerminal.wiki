@@ -18,10 +18,6 @@
 
 - [otdm-tools-packitso](#otdm-tools-packitso)
 
-- [otdm-yss-packitso](#otdm-yss-packitso)
-
-- [Using it pack it so](#Using-it-pack-it-so)
-
  . - [CHANGELOG](#CHANGELOG)
 
 
@@ -323,34 +319,6 @@ Json is a api result of Node-red HTTP API as work in keyWork from lsWork in this
 - Getting datasource from grafana ...
 
 $ otdmTools.py -forceHost 192.168.43.1 -packitso ls -work 0 -ident 'p8Fm6u87k' -oFile '--'
-
----
-        
-# otdm-yss-packitso
-
-It is a yss site otdm-tools-packitso web front end. Pack it so it will be a .deb file in otdm- family. 
-
-Easy way to deploy your stuff to otdm- family. Otdm-tools have build in driver proto layer. This is giving as a way to make a simple work in places. Word work in in meaning swap enable actions ( Node-RED flow, Grafana dashboard, yss-site, bash script, .... ) If word work in replaceable we have a combo box to select from types of available works. Selecting what to do to .deb. It adds all marginal scripts. Prepare selection to deployment to .deb
-
-
-
-# Using it - pack it so
-
-From main select "pack it so".
-
-Easy. Select host / source from where you want to make a work on. Then select type of work. Then select what to take to deployment. Set dir, name, description, author. Deploy...
-
-Done. 
-
-
-
-
-
-
-
-
-
-
 
 ---
         
