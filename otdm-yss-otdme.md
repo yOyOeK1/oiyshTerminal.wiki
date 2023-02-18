@@ -144,9 +144,6 @@ Fore using diff, patch
 * https://www.shellhacks.com/create-patch-diff-command-linux/
 
 ---
-        
-
----
 ## otdm family:
 
 

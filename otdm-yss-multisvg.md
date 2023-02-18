@@ -113,9 +113,6 @@ So you can see it's a wrapper for all possible action to use with .svg :)
 - [ ] shader don't work good it can be yss-bug
 
 ---
-        
-
----
 ## otdm family:
 
 
