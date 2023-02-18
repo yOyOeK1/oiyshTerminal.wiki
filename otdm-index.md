@@ -408,6 +408,16 @@
 
 ---
 
+## otdm-yss-packitso
+
+- [x] [Info from deb package](otdm-yss-packitso#Automatic-information-from-otdm-yss-packitso-debcontrol)
+
+- [x] [Dependencies](otdm-yss-packitso#Dependencies)
+
+
+
+---
+
 ## otdm-yss-imagehistorye
 
 - [x] [Info from deb package](otdm-yss-imagehistorye#Automatic-information-from-otdm-yss-imagehistorye-debcontrol)
@@ -475,4 +485,4 @@
 
 
 ---
-**generated**: Fri 17 Feb 2023 11:14:27 PM EST
+**generated**: Fri 17 Feb 2023 11:16:32 PM EST
