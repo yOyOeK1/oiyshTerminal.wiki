@@ -493,7 +493,7 @@ function to  put text in .svg object by name
 
 ## sPager
 Class sPager is a helper from oiyshTerminal family - Main class
-But we should refer to instance `pager`
+But we should refer to instance `pager` Nice!
 
 This one is helping managing sites. Having menu shaders and work with Screens manager. This is only a documentation to help you how to use it to do somethin you want!
 
