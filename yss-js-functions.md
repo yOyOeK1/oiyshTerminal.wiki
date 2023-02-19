@@ -543,7 +543,7 @@ This is a programer documentation for otdmDriverProto. If you want to your owne 
  -oFile ${tm} >> /dev/null
  cat ${tm} | jq '.[].id'
  ```
- *force different host then in .otdm/config.json / use Node-RED driver proto / GETAll () to `tm` file then jq `.id` from result *
+ *force different host then in .otdm/config.json / use Node-RED driver proto / GETAll () to `tm` file then jq `.id` from result*
 
  ```bash
  $ tm=`tempfile`
@@ -563,7 +563,7 @@ This is a programer documentation for otdmDriverProto. If you want to your owne 
 .....
 ```
 
- **ver:** 0.2.1
+ **ver:** 0.2.2
 
 
  It's for inhereting and overriting some of it's function / method.
