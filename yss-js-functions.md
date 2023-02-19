@@ -523,7 +523,7 @@ mysql database using some selections. Not important :)
 If you have driverProto for it it is in otdm-
  - [x] You can use your driverProto from yss / bash / otdm- instance
  - [x] one line tasks any ware
- - [ ] will pack to .deb using packitso
+ - [ ] will do for using in packitso .deb builder
 
 By implementing your DriverProto you can extend options and join the family otdm-
 
