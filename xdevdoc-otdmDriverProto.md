@@ -31,43 +31,61 @@ class otdmDriverProto()
 ```
 
 This is a programer documentation for otdmDriverProto. If you want to your owne Driver
-this is a place to be. It's python code explenation of what is in back of the idea and functions.
-This one is running in shell layer in python3. More about otdmTools info is comming....
+ this is a place to be. It's python code explenation of what is in back of the idea and functions.
+ This one is running in shell layer in python3. More about otdmTools info is comming....
 
-## Plan in this is
-To make tasks simple. Making work will be only by saing what to do but how to make it is
-Handle by selected corect DriverProto. It know if this work is on http API or file system or
-mysql database using some selections. Not important :)
-If you have driverProto for it it is in otdm-
- - [x] You can use your driverProto from yss / bash / otdm- instance
- - [x] one line tasks any ware
- - [ ] will do for using in packitso .deb builder
+ ## Plan in this is
+ To make tasks simple. Making work will be only by saing what to do but how to make it is
+ Handle by selected corect DriverProto. It know if this work is on http API or file system or
+ mysql database using some selections. Not important :)
+ If you have driverProto for it it is in otdm-
+  - [x] You can use your driverProto from yss / bash / otdm- instance
+  - [x] one line tasks any ware
+  - [ ] will do for using in packitso .deb builder
 
-By implementing your DriverProto you can extend options and join the family otdm-
+ By implementing your DriverProto you can extend options and join the family otdm-
 
-## Example
-```bash
-$ otdmTools.py -dfs '/tmp' -oFile '--'
+ ## Example
+ ```bash
+ $ otdmTools.py -dfs '/tmp' -oFile '--'
+ ```
+ *argument dfs if is same as your keyWord your driver will be execute to do the task. `-oFile` store data to output file if -- to stdout.*
+
+ ```bash
+ $ otdmTools.py -dfs '/tmp/abc123' -act MKDIR -oFile '--'
+ ```
+ *`-act` is not GET|POST|DELETE it will try your argument in try So you can put your own function handler and argument vector is pass from otdmTool.py*
+
+ ```bash
+ $ tm=`tempfile`;otdmTools.py -forceHost 192.168.43.220 -dnrfByUid "*" -oFile ${tm} >> /dev/null; cat ${tm} |  jq '.[].id'
+ ```
+ *force different host then in .otdm/config.json / use Node-RED driver proto / GETAll () to `tm` file then jq `.id` from result *
+
+ ```bash
+ $ tm=`tempfile`;otdmTools.py -forceHost 192.168.43.220 -dfs "/tmp" -oFile ${tm}; cat ${tm} |  jq '.[] | select( .isFile == false) | {"name":.name,"path":.fullPath}'
 ```
-*argument dfs if is same as your keyWord your driver will be execute to do the task. `-oFile` store data to output file if -- to stdout.*
-
-```bash
-$ otdmTools.py -dfs '/tmp/abc123' -act MKDIR -oFile '--'
+*Returns only directory from /tmp in array order:*
+```javascript
+.....
+    "path": "//tmp/jsdoc-api"
+ }
+ {
+   "name": "pyjsdoc",
+   "path": "//tmp/pyjsdoc"
+ }
+.....
 ```
-*`-act` is not GET|POST|DELETE it will try your argument in try So you can put your own function handler and argument vector is pass from otdmTool.py*
+
+ **ver:** 0.01
 
 
+ It's for inhereting and overriting some of it's function / method.
 
-**ver:** 0.01
+ **There is a name restriction** for new files `otdmDriver`YOURNAME`.py`
+ Adding `otdmDriver`YOURNAME`Proto.py` in name will make skip your file in
+ plugin init step.
 
-
-It's for inhereting and overriting some of it's function / method.
-
-**There is a name restriction** for new files `otdmDriver`YOURNAME`.py`
-Adding `otdmDriver`YOURNAME`Proto.py` in name will make skip your file in
-plugin init step.
-
-All your driversProto should to extand by otdmDriverProto
+ All your driversProto should to extand by otdmDriverProto
 
 <a id="otdmDriverProto.otdmDriverProto.keyWord"></a>
 
