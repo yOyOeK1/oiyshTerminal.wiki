@@ -47,6 +47,8 @@ function returns Basic Frame of a page. if needed back or goTo button is there t
  ```
 *will put in htmlDymo div html element App Frame with Hello world in it.
  bonus go to button to go to test functions page.*
+
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/ySS_calibration/screenShots/ss_mApp_frame.png)
 <a name="mApp+makeNiceList"></a>
 
 ### mApp.makeNiceList ⇒ <code>string</code>
@@ -71,6 +73,8 @@ wraps data with rule `key: <b>val</b></br>` fast !!
 
 ### mApp.lvElement ⇒ <code>string</code>
 to make your stuff in lightning speed wrap your data to nice stuff.
+  ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/ySS_calibration/screenShots/ss_mAppLvBuilderImages.png)
+  ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/ySS_calibration/screenShots/ss_mAppLvBuilderData.png)
 
 **Kind**: instance namespace of [<code>mApp</code>](#mApp)  
 **Returns**: <code>string</code> - to put it for example as `$('#htmlDyno').html( returnStr )`;  
