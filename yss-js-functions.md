@@ -548,7 +548,7 @@ This is a programer documentation for otdmDriverProto. If you want to your owne 
  ```bash
  $ tm=`tempfile`
  outTemp='{"name":.name,"path":.fullPath}'
- otdmTools.py -forceHost 192.168.43.220 -dfs "/tmp" -oFile ${tm} >> /dev/null
+ otdmTools.py -dfs "/tmp" -oFile ${tm} >> /dev/null
  cat ${tm} | jq '.[] | select( .isFile == false) | '${outTemp}
 ```
 *Returns only directory from /tmp in array of dicts `{"name":.name,"path":.fullPath}`*
@@ -563,7 +563,7 @@ This is a programer documentation for otdmDriverProto. If you want to your owne 
 .....
 ```
 
- **ver:** 0.01
+ **ver:** 0.2.1
 
 
  It's for inhereting and overriting some of it's function / method.
