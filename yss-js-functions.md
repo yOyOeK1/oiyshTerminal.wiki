@@ -551,7 +551,7 @@ This is a programer documentation for otdmDriverProto. If you want to your owne 
  otdmTools.py -forceHost 192.168.43.220 -dfs "/tmp" -oFile ${tm} >> /dev/null
  cat ${tm} | jq '.[] | select( .isFile == false) | '${outTemp}
 ```
-*Returns only directory from /tmp in array of dicts `{"name":.name,"path":.fullPath}`* 
+*Returns only directory from /tmp in array of dicts `{"name":.name,"path":.fullPath}`*
 ```javascript
 .....
     "path": "//tmp/jsdoc-api"
