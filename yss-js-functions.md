@@ -130,6 +130,7 @@ to make your stuff in lightning speed wrap your data to nice stuff.
 | Name | Type | Description |
 | --- | --- | --- |
 | content | <code>object</code> | set more custome things like |
+| content.img | <code>string</code> | url for image to put on left of item |
 | content.content | <code>string</code> \| <code>dict</code> | put it as content or if {dict} set do automaticly a list of parameters in item. it will make `key: <strong>value</strong>` |
 | content.tip | <code>string</code> \| <code>dict</code> | set head  tip cloud in right top corner of item |
 | content.content | <code>object</code> | if is dict then do expect that is a {"key":1,"index":23} |
@@ -154,8 +155,9 @@ Build in easy way list view customizable and fast touch freandly!
 | --- | --- | --- |
 | data | <code>object</code> | if {json} set up thinks in list view to build |
 | data.header | <code>string</code> | sets header of list view |
-| headerTip | <code>string</code> | sets header tip / noti info |
-| items | <code>array</code> | array of Objects `mApp.lvElement` to list view |
+| data.headerTip | <code>string</code> | sets header tip / noti info |
+| data.items | <code>string</code> \| <code>array</code> \| <code>json</code> | array of Objects `mApp.lvElement` to list view |
+| data.searchOn | <code>bool</code> | [true=DefaultValue] - default on `true` |
 
 
 ---
