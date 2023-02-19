@@ -13,6 +13,9 @@
 [- for .svg mOperation helper](#for-svg-mOperation-helper)
 
 
+[- otdmDriverProto indepth explenation / documentation of prototype](#otdmDriverProto-indepth-explenation--documentation-of-prototype)
+
+
 [- pager. for doing some magic.. with your yss](#pager-for-doing-some-magic-with-your-yss)
 
 
@@ -496,6 +499,33 @@ function to  put text in .svg object by name
 | text | <code>string</code> | The text to put in .svg |
 | align | <code>string</code> | The aligment definition [c|r|] |
 | chars | <code>number</code> | The to limit length |
+
+
+---
+# otdmDriverProto indepth explenation / documentation of prototype
+### otdmDriverProto
+ [To index](#)
+# otdmDriverProto indepth explenation / documentation of prototype
+### otdmDriverProto
+ [To index](./yss-js-functions#index)
+# Table of Contents
+
+* [py2doc](#py2doc)
+  * [abc](#py2doc.abc)
+
+<a id="py2doc"></a>
+
+# py2doc
+
+<a id="py2doc.abc"></a>
+
+#### abc
+
+```python
+def abc()
+```
+
+info from auto desc abc desc
 
 
 ---
