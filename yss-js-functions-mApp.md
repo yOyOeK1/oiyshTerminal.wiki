@@ -96,12 +96,17 @@ to make your stuff in lightning speed wrap your data to nice stuff.
 | content.tip | <code>dict</code> | if dictionary then use rule `key: <strong>val</strong><br>` |
 
 **Example**  
-```js
+```javascript
+ tr+= this.app.lvBuild({
+  "header": "files in directory:",
+  "headerTip": items.length,
+  "items": items
+ });
+```
 A fast way to get consistance look
 
- ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/ySS_calibration/screenShots/ss_mAppLvBuilderImages.png)
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/ySS_calibration/screenShots/ss_mAppLvBuilderImages.png)
  ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/ySS_calibration/screenShots/ss_mAppLvBuilderData.png)
-```
 <a name="mApp+lvBuild"></a>
 
 ### mApp.lvBuild ⇒ <code>string</code>
