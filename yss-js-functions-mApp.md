@@ -79,7 +79,7 @@ to make your stuff in lightning speed wrap your data to nice stuff.
 | --- | --- | --- |
 | head | <code>string</code> | set head of list view item |
 | content | <code>string</code> \| <code>json</code> | if {string} then put as content of item |
-| link | <code>string</code> | if set put `<a href="#" noclick="link"...` over all item |
+| link | <code>string</code> | [''=DefultValue] - not set link at all or if set put `<a href="#" noclick="link"...` over all item |
 
 **Properties**
 
@@ -113,5 +113,5 @@ Build in easy way list view customizable and fast touch freandly!
 | data.header | <code>string</code> | sets header of list view |
 | data.headerTip | <code>string</code> | sets header tip / noti info |
 | data.items | <code>string</code> \| <code>array</code> \| <code>json</code> | array of Objects `mApp.lvElement` to list view |
-| data.searchOn | <code>bool</code> | [true=DefaultValue] - default on `true` |
+| data.searchOn | <code>bool</code> | [true=DefaultValue] |
 
