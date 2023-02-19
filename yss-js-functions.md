@@ -521,7 +521,9 @@ To make tasks simple. Making work will be only by saing what to do but how to ma
 Handle by selected corect DriverProto. It know if this work is on http API or file system or
 mysql database using some selections. Not important :)
 If you have driverProto for it it is in otdm-
-So it can be .deb
+ - [x] You can use your driverProto from yss / bash / otdm- instance
+ - [x] one line tasks any ware
+ - [ ] will pack to .deb using packitso
 
 By implementing your DriverProto you can extend options and join the family otdm-
 
