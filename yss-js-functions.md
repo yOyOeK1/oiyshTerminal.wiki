@@ -13,7 +13,7 @@
 [- for .svg mOperation helper](#for-svg-mOperation-helper)
 
 
-[- otdmDriverProto indepth explenation / documentation - coder edition](#otdmDriverProto-indepth-explenation--documentation---coder-edition)
+[- otdmDriverProto.py indepth explenation / documentation - coder edition](#otdmDriverProtopy-indepth-explenation--documentation---coder-edition)
 
 
 [- pager. for doing some magic.. with your yss](#pager-for-doing-some-magic-with-your-yss)
@@ -480,7 +480,7 @@ function to  put text in .svg object by name
 | align | <code>string</code> | The aligment definition [c|r|] |
 | chars | <code>number</code> | The to limit length |
 
-# otdmDriverProto indepth explenation / documentation - coder edition
+# otdmDriverProto.py indepth explenation / documentation - coder edition
 ### otdmDriverProto
  [To index](./yss-js-functions#index)
 # Table of Contents
