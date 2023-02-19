@@ -40,11 +40,6 @@
 
 ---
 
-
----
-# mApp. for fast touche GUI - jQuery Mobile in yss
-### mApp
- [To index](#)
 # mApp. for fast touche GUI - jQuery Mobile in yss
 ### mApp
  [To index](./yss-js-functions#index)
@@ -176,11 +171,6 @@ Build in easy way list view customizable and fast touch freandly!
 | data.items | <code>string</code> \| <code>array</code> \| <code>json</code> | array of Objects `mApp.lvElement` to list view |
 | data.searchOn | <code>bool</code> | [true=DefaultValue] |
 
-
----
-# mDoCmd. for communication with tools and bash from any layer ( stdout / stdin )
-### mDoCmd
- [To index](#)
 # mDoCmd. for communication with tools and bash from any layer ( stdout / stdin )
 ### mDoCmd
  [To index](./yss-js-functions#index)
@@ -290,11 +280,6 @@ Methode to update worker live connection is it DONE. Put it in your site **onMas
 Default callback methode for `.doCmd` methode. Will only spit to console.log the result.
 
 **Kind**: instance method of [<code>mDoCmd</code>](#mDoCmd)  
-
----
-# mMath and string helper
-### mMath
- [To index](#)
 # mMath and string helper
 ### mMath
  [To index](./yss-js-functions#index)
@@ -402,11 +387,6 @@ function to avg it - to avg key value in storage
 | forMs | <code>number</code> | The ms of sample to avg |
 | toMs | <code>number</code> | The ms o point |
 
-
----
-# for .svg mOperation helper
-### mOperation
- [To index](#)
 # for .svg mOperation helper
 ### mOperation
  [To index](./yss-js-functions#index)
@@ -500,11 +480,6 @@ function to  put text in .svg object by name
 | align | <code>string</code> | The aligment definition [c|r|] |
 | chars | <code>number</code> | The to limit length |
 
-
----
-# otdmDriverProto indepth explenation / documentation of prototype
-### otdmDriverProto
- [To index](#)
 # otdmDriverProto indepth explenation / documentation of prototype
 ### otdmDriverProto
  [To index](./yss-js-functions#index)
@@ -527,11 +502,6 @@ def abc()
 
 info from auto desc abc desc
 
-
----
-# pager. for doing some magic.. with your yss
-### sPager
- [To index](#)
 # pager. for doing some magic.. with your yss
 ### sPager
  [To index](./yss-js-functions#index)
@@ -652,11 +622,6 @@ yss shader.
 is accessable by t4y global object. It's a instance of it to use.
 
 **Kind**: global class  
-
----
-# t4y. for Three.js sites with .obj .stl .gbl files
-### three4yss
- [To index](#)
 # t4y. for Three.js sites with .obj .stl .gbl files
 ### three4yss
  [To index](./yss-js-functions#index)
@@ -679,11 +644,6 @@ methode to init your scene frome file.
 | glbFileModel | <code>string</code> | The path to .glb file |
 | extras | <code>json</code> | extsas to pass: {      //'camPos': [12.530088021598306, 62.72307047093599, 26.921712853935578],      //'camRot': [-0.945604247598529, 0.16391450066952107, 0.22234511182624667],      'controls': false,      'lightPos': [0,80,-80],      'camDeb': false    } |
 
-
----
-# example ( Make your site ) - yss site .svg base data from mqtt
-### yssPageExample
- [To index](#)
 # example ( Make your site ) - yss site .svg base data from mqtt
 ### yssPageExample
  [To index](./yss-js-functions#index)
