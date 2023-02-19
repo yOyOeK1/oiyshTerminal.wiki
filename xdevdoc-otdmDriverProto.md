@@ -57,20 +57,19 @@ This is a programer documentation for otdmDriverProto. If you want to your owne 
  *`-act` is not GET|POST|DELETE it will try your argument in try So you can put your own function handler and argument vector is pass from otdmTool.py*
 
  ```bash
- $ tm=`tempfile`
- otdmTools.py -forceHost 192.168.43.220 -dnrfByUid "*" -oFile ${tm} >> /dev/null
+ $ tm=`tempfile`;otdmTools.py -forceHost 192.168.43.220 -dnrfByUid "*" \
+ -oFile ${tm} >> /dev/null
  cat ${tm} | jq '.[].id'
  ```
  *force different host then in .otdm/config.json / use Node-RED driver proto / GETAll () to `tm` file then jq `.id` from result *
 
  ```bash
  $ tm=`tempfile`
- tempLate='{"name":.name,"path":.fullPath}'
- otdmTools.py -forceHost 192.168.43.220 -dfs "/tmp" -oFile ${tm}
- cat ${tm} | \
-  jq '.[] | select( .isFile == false) | ${tempLate}}'
+ outTemp='{"name":.name,"path":.fullPath}'
+ otdmTools.py -forceHost 192.168.43.220 -dfs "/tmp" -oFile ${tm} >> /dev/null
+ cat ${tm} | jq '.[] | select( .isFile == false) | '${outTemp}
 ```
-*Returns only directory from /tmp in array order:*
+*Returns only directory from /tmp in array of dicts `{"name":.name,"path":.fullPath}` 
 ```javascript
 .....
     "path": "//tmp/jsdoc-api"
