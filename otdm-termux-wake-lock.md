@@ -48,7 +48,7 @@ Every time when it's on it will run termux-wake-lock from .bashrc
 
 
 
-![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-mrepo/data/data/com.termux/files/home/.otdm/mrepo/onTermuxInNotification.png)
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-termux-wake-lock/data/data/com.termux/files/home/.otdm/termux-wake-lock/onTermuxInNotification.png)
 
 ---
         

@@ -61,7 +61,7 @@ Node-RED flow for testing oiyshTerminal status. It checks:
 
 Node-RED Flow
 
-![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-nrf-yss/data/data/com.termux/files/home/.otdm/nrf-yss/flow.png)
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-nrf-ot-test/data/data/com.termux/files/home/.otdm/nrf-ot-test/flow.png)
 
 ## Installation / uninstall
 

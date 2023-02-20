@@ -57,7 +57,7 @@ Node link  `ws_yss` is for you if you want to extend functionality.
 
 Node-RED flow
 
-![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-node-red-installer-dummy/data/data/com.termux/files/home/.otdm/node-red-installer-dummy/flow.png)
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdm-nrf-yss/data/data/com.termux/files/home/.otdm/nrf-yss/flow.png)
 
 
 
