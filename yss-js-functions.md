@@ -530,11 +530,11 @@ $ otdmTools.py -pH "pH84946_91997" -oFile "/tmp/ee.json" -webCmdSubProcess \
 ```
 Return on mqtt subP/pH84946_91997/line
 ```bash
-0:Node-RED/flow: grafana
-1:Node-RED/flow: mqtt
-2:Node-RED/flow: mysql
-3:Node-RED/flow: node-red
-4:Node-RED/flow: otdm
+0:keys in conf: grafana
+1:keys in conf: mqtt
+2:keys in conf: mysql
+3:keys in conf: node-red
+4:keys in conf: otdm
 ```
 *This will `can` file in `bash pipe` it to `jq` parse it in `jq` add prefix. Result is send to mqtt at subP/pH84946_91997*
 
