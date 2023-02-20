@@ -91,6 +91,7 @@ to make your stuff in lightning speed wrap your data to nice stuff.
 | content.img | <code>string</code> | url for image to put on left of item |
 | content.content | <code>string</code> \| <code>dict</code> | put it as content or if {dict} set do automaticly a list of parameters in item. it will make `key: <strong>value</strong>` |
 | content.tip | <code>string</code> \| <code>dict</code> | set head  tip cloud in right top corner of item |
+| content.class | <code>string</code> | set extra class at `<h2 class="..` try `ui-body-b` |
 | content.content | <code>object</code> | if is dict then do expect that is a {"key":1,"index":23} |
 | content.content | <code>dict</code> | if dictionary then use rule `key: <strong>val</strong><br>` |
 | content.tip | <code>dict</code> | if dictionary then use rule `key: <strong>val</strong><br>` |

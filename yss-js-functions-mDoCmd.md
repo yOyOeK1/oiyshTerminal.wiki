@@ -12,6 +12,7 @@ Class mDoCmd is a helper from oiyshTerminal family - Main class
     * [new mDoCmd()](#new_mDoCmd_new)
     * [.cmdWork](#mDoCmd+cmdWork)
     * [.pH](#mDoCmd+pH)
+    * [.cmdStdOut](#mDoCmd+cmdStdOut)
     * [.otdmArgs(args, callBack)](#mDoCmd+otdmArgs)
     * [.doCmd(cmd, updateObj, callBack)](#mDoCmd+doCmd)
     * [.cbOnCmdGetReturnDONE(data)](#mDoCmd+cbOnCmdGetReturnDONE)
@@ -27,6 +28,8 @@ you can make a instace of it to use it to run cmd communication support.
  mqtt. Then using function from this class you can interact with process or
  only make some bash work.
 
+ **Check** otdmTool.py site [otdmDriverWebCmdSubProcess - documentation](./xdevdoc-otdmDriverProto-web-cmd-sub-process)
+
 <a name="mDoCmd+cmdWork"></a>
 
 ### mDoCmd.cmdWork
@@ -37,6 +40,12 @@ To know if still running. true (running..)
 
 ### mDoCmd.pH
 To identify current command communication topic
+
+**Kind**: instance property of [<code>mDoCmd</code>](#mDoCmd)  
+<a name="mDoCmd+cmdStdOut"></a>
+
+### mDoCmd.cmdStdOut
+To collect data stdout from cmd from shell
 
 **Kind**: instance property of [<code>mDoCmd</code>](#mDoCmd)  
 <a name="mDoCmd+otdmArgs"></a>

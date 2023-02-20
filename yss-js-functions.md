@@ -13,7 +13,7 @@
 [- for .svg mOperation helper](#for-svg-mOperation-helper)
 
 
-[- otdmDriverProto.py indepth explenation / documentation - coder edition](#otdmDriverProtopy-indepth-explenation--documentation---coder-edition)
+[- otdmDriverWebCmdSubProcess.py indepth explenation / documentation - coder edition](#otdmDriverWebCmdSubProcesspy-indepth-explenation--documentation---coder-edition)
 
 
 [- pager. for doing some magic.. with your yss](#pager-for-doing-some-magic-with-your-yss)
@@ -133,6 +133,7 @@ to make your stuff in lightning speed wrap your data to nice stuff.
 | content.img | <code>string</code> | url for image to put on left of item |
 | content.content | <code>string</code> \| <code>dict</code> | put it as content or if {dict} set do automaticly a list of parameters in item. it will make `key: <strong>value</strong>` |
 | content.tip | <code>string</code> \| <code>dict</code> | set head  tip cloud in right top corner of item |
+| content.class | <code>string</code> | set extra class at `<h2 class="..` try `ui-body-b` |
 | content.content | <code>object</code> | if is dict then do expect that is a {"key":1,"index":23} |
 | content.content | <code>dict</code> | if dictionary then use rule `key: <strong>val</strong><br>` |
 | content.tip | <code>dict</code> | if dictionary then use rule `key: <strong>val</strong><br>` |
@@ -185,6 +186,7 @@ Class mDoCmd is a helper from oiyshTerminal family - Main class
     * [new mDoCmd()](#new_mDoCmd_new)
     * [.cmdWork](#mDoCmd+cmdWork)
     * [.pH](#mDoCmd+pH)
+    * [.cmdStdOut](#mDoCmd+cmdStdOut)
     * [.otdmArgs(args, callBack)](#mDoCmd+otdmArgs)
     * [.doCmd(cmd, updateObj, callBack)](#mDoCmd+doCmd)
     * [.cbOnCmdGetReturnDONE(data)](#mDoCmd+cbOnCmdGetReturnDONE)
@@ -200,6 +202,8 @@ you can make a instace of it to use it to run cmd communication support.
  mqtt. Then using function from this class you can interact with process or
  only make some bash work.
 
+ **Check** otdmTool.py site [otdmDriverWebCmdSubProcess - documentation](./xdevdoc-otdmDriverProto-web-cmd-sub-process)
+
 <a name="mDoCmd+cmdWork"></a>
 
 ### mDoCmd.cmdWork
@@ -210,6 +214,12 @@ To know if still running. true (running..)
 
 ### mDoCmd.pH
 To identify current command communication topic
+
+**Kind**: instance property of [<code>mDoCmd</code>](#mDoCmd)  
+<a name="mDoCmd+cmdStdOut"></a>
+
+### mDoCmd.cmdStdOut
+To collect data stdout from cmd from shell
 
 **Kind**: instance property of [<code>mDoCmd</code>](#mDoCmd)  
 <a name="mDoCmd+otdmArgs"></a>
@@ -480,250 +490,61 @@ function to  put text in .svg object by name
 | align | <code>string</code> | The aligment definition [c|r|] |
 | chars | <code>number</code> | The to limit length |
 
-# otdmDriverProto.py indepth explenation / documentation - coder edition
+# otdmDriverWebCmdSubProcess.py indepth explenation / documentation - coder edition
 ### otdmDriverProto
  [To index](./yss-js-functions#index)
 # Table of Contents
 
-* [otdmDriverProto](#otdmDriverProto)
-  * [otdmDriverProto](#otdmDriverProto.otdmDriverProto)
-    * [keyWord](#otdmDriverProto.otdmDriverProto.keyWord)
-    * [\_\_init\_\_](#otdmDriverProto.otdmDriverProto.__init__)
-    * [getHelp](#otdmDriverProto.otdmDriverProto.getHelp)
-    * [getHost](#otdmDriverProto.otdmDriverProto.getHost)
-    * [getPort](#otdmDriverProto.otdmDriverProto.getPort)
-    * [getSuffix](#otdmDriverProto.otdmDriverProto.getSuffix)
-    * [getApiPath](#otdmDriverProto.otdmDriverProto.getApiPath)
-    * [getHeaders](#otdmDriverProto.otdmDriverProto.getHeaders)
-    * [GETAll](#otdmDriverProto.otdmDriverProto.GETAll)
-    * [GET](#otdmDriverProto.otdmDriverProto.GET)
-    * [POST](#otdmDriverProto.otdmDriverProto.POST)
-    * [DELETE](#otdmDriverProto.otdmDriverProto.DELETE)
+* [otdmDriverWebCmdSubProcess](#otdmDriverWebCmdSubProcess)
+  * [otdmDriverWebCmdSubProcess](#otdmDriverWebCmdSubProcess.otdmDriverWebCmdSubProcess)
+    * [keyWord](#otdmDriverWebCmdSubProcess.otdmDriverWebCmdSubProcess.keyWord)
 
-<a id="otdmDriverProto"></a>
+<a id="otdmDriverWebCmdSubProcess"></a>
 
-# otdmDriverProto
+# otdmDriverWebCmdSubProcess
 
-<a id="otdmDriverProto.otdmDriverProto"></a>
+<a id="otdmDriverWebCmdSubProcess.otdmDriverWebCmdSubProcess"></a>
 
-## otdmDriverProto Objects
+## otdmDriverWebCmdSubProcess Objects
 
 ```python
-class otdmDriverProto()
+class otdmDriverWebCmdSubProcess(otdmSubProc, otdmDriverProto)
 ```
 
-This is a programer documentation for otdmDriverProto. If you want to your owne Driver
- this is a place to be. It's python code explenation of what is in back of the idea and functions.
- This one is running in shell layer in python3. More about otdmTools info is comming....
+to access it use:
+`$ otdmTools.py -webCmdSubProcess ......`
 
- ## Plan in this is
- To make tasks simple. Making work will be only by saing what to do but how to make it is
- Handle by selected corect DriverProto. It know if this work is on http API or file system or
- mysql database using some selections. Not important :)
- If you have driverProto for it it is in otdm-
-  - [x] You can use your driverProto from yss / bash / otdm- instance
-  - [x] one line tasks any ware
-  - [ ] will do for using in packitso .deb builder
+Web cmd sub precess driverProto brings bash and pips to a game of oiyshTerminal and otdm-tools.
+It's to run somethin externaly on different instance of otdm-tools or localy but event starting it
+can be a web page javascript funcion invoque. Or as a element in any of your dayly tasks.
 
- By implementing your DriverProto you can extend options and join the family otdm-
+Brings bash layer to web page or Node-red.
 
- ## Example
- ```bash
- $ otdmTools.py -dfs '/tmp' -oFile '--'
- ```
- *argument dfs if is same as your keyWord your driver will be execute to do the task. `-oFile` store data to output file if -- to stdout.*
+For me updating system repository
 
- ```bash
- $ otdmTools.py -dfs '/tmp/abc123' -act MKDIR -oFile '--'
- ```
- *`-act` is not GET|POST|DELETE it will try your argument in try So you can put your own function handler and argument vector is pass from otdmTool.py*
+## Example
 
- ```bash
- $ tm=`tempfile`;otdmTools.py -forceHost 192.168.43.220 -dnrfByUid "*" \
- -oFile ${tm} >> /dev/null
- cat ${tm} | jq '.[].id'
- ```
- *force different host then in .otdm/config.json / use Node-RED driver proto / GETAll () to `tm` file then jq `.id` from result*
-
- ```bash
- $ tm=`tempfile`
- outTemp='{"name":.name,"path":.fullPath}'
- otdmTools.py -dfs "/tmp" -oFile ${tm} >> /dev/null
- cat ${tm} | jq '.[] | select( .isFile == false) | '${outTemp}
+```bash
+$ otdmTools.py -pH "pH84946_91997" -oFile "/tmp/ee.json" -webCmdSubProcess \
+'[cat,/data/data/com.termux/files/home/.otdm/config.json,|,jq,"keys in conf: "+keys[],-r]'
 ```
-*Returns only directory from /tmp in array of dicts `{"name":.name,"path":.fullPath}`*
-```javascript
-.....
-    "path": "//tmp/jsdoc-api"
- }
- {
-   "name": "pyjsdoc",
-   "path": "//tmp/pyjsdoc"
- }
-.....
+*This will `can` file in `bash pipe` it to `jq` parse it in `jq` add prefix. Result is send to mqtt at subP/pH84946_91997*
+
+```bash
+$ otdmTools.py -webCmdSubProcess "[mplayer,/myMusic.mp3]" -pH "pH93419_" -oFile "--"
 ```
+This will start mqtt topic
+- subP/pH93419_/status - will public starting or done
+- subP/pH93419_/line - will give line by line from command
+- subP/pH93419_/in - it's a stdin of command so in this example sending p will pause :)
 
- **ver:** 0.2.2
+**Check:** helper on javascript site [mDoCmd - documentation](./yss-js-functions-mDoCmd)
 
-
- It's for inhereting and overriting some of it's function / method.
-
- **There is a name restriction** for new files `otdmDriver`YOURNAME`.py`
- Adding `otdmDriver`YOURNAME`Proto.py` in name will make skip your file in
- plugin init step.
-
- All your driversProto should to extand by otdmDriverProto
-
-<a id="otdmDriverProto.otdmDriverProto.keyWord"></a>
+<a id="otdmDriverWebCmdSubProcess.otdmDriverWebCmdSubProcess.keyWord"></a>
 
 #### keyWord
 
-**keyWord**: string - @overwriteIt important to invoce from arguments from console.
-
-<a id="otdmDriverProto.otdmDriverProto.__init__"></a>
-
-#### \_\_init\_\_
-
-```python
-def __init__(args, conf, name, suffix)
-```
-
-__Arguments__
-
-- __args__: dict - with argumens to parse and look for your inputs
-- __conf__: dict - from otdmTools.py instance .otdm/config.json is comming
-- __name__: string - to identyfy in .otdm/config.json
-- __suffix__: string | dict - to pass some args in instance
-
-<a id="otdmDriverProto.otdmDriverProto.getHelp"></a>
-
-#### getHelp
-
-```python
-def getHelp(implemented=0)
-```
-
-@overwriteIt - to set your own help as extra. After the default `$ otdmTools.py -h '1'`
-
-<a id="otdmDriverProto.otdmDriverProto.getHost"></a>
-
-#### getHost
-
-```python
-def getHost()
-```
-
-@overwriteIt - use rest as curl instance for http api HOST:getPort/getSuffix/getApiPath
-__Returns__
-
-[string] - host defined from config and iff set handles -forceHost (then call super)
-
-<a id="otdmDriverProto.otdmDriverProto.getPort"></a>
-
-#### getPort
-
-```python
-def getPort()
-```
-
-@overwriteIt - use rest as curl instance for http api getHost:PORT/getSuffix/getApiPath
-__Returns__
-
-[string] - port defined from config
-
-<a id="otdmDriverProto.otdmDriverProto.getSuffix"></a>
-
-#### getSuffix
-
-```python
-def getSuffix()
-```
-
-@overwriteIt - use rest as curl instance for http api getHost:getPort/suffix/getApiPath
-__Returns__
-
-[string] - suffix defined from self.suffix set on super()
-
-<a id="otdmDriverProto.otdmDriverProto.getApiPath"></a>
-
-#### getApiPath
-
-```python
-def getApiPath()
-```
-
-@overwriteIt - use rest as curl instance for http api getHost:getPort/getSuffix/path
-__Returns__
-
-[string] - suffix defined from config
-
-<a id="otdmDriverProto.otdmDriverProto.getHeaders"></a>
-
-#### getHeaders
-
-```python
-def getHeaders()
-```
-
-@overwriteIt - if want to make http api with this header or overwriteit
-
-<a id="otdmDriverProto.otdmDriverProto.GETAll"></a>
-
-#### GETAll
-
-```python
-def GETAll()
-```
-
-@overwriteIt - to hendle request of all something like all
-__Returns__
-
-[list] - of data some form
-
-<a id="otdmDriverProto.otdmDriverProto.GET"></a>
-
-#### GET
-
-```python
-def GET(d)
-```
-
-@overwriteIt - to hendle request of single work read
-__Arguments__
-
-- __d__: object - to identyfy your work to get it
-__Returns__
-
-[list] - data some form file storable json preffered
-
-<a id="otdmDriverProto.otdmDriverProto.POST"></a>
-
-#### POST
-
-```python
-def POST(d)
-```
-
-@overwriteIt - to hendle request of single work write / make / execute / do taks
-__Arguments__
-
-- __d__: object - to put in work as data input to work
-__Returns__
-
-[json] - to raport status
-
-<a id="otdmDriverProto.otdmDriverProto.DELETE"></a>
-
-#### DELETE
-
-```python
-def DELETE(d)
-```
-
-@overwriteIt - to hendle request of deleting / removing / dropping / eresing something like all
-__Returns__
-
-[list] - to raport status
+**keyWord**  **webCmdSubProcess**
 
 # pager. for doing some magic.. with your yss
 ### sPager
