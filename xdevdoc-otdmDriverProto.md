@@ -67,7 +67,7 @@ This is a programer documentation for otdmDriverProto. If you want to your owne 
  $ tm=`tempfile`
  outTemp='{"name":.name,"path":.fullPath}'
  otdmTools.py -dfs "/tmp" -oFile ${tm} >> /dev/null
- cat ${tm} | jq '.[] | select( .isFile == false) | '${outTemp}
+ cat ${tm} | jq '.[] | select( .isFile == false ) | '${outTemp}
 ```
 *Returns only directory from /tmp in array of dicts `{"name":.name,"path":.fullPath}`*
 ```javascript
@@ -91,6 +91,8 @@ This is a programer documentation for otdmDriverProto. If you want to your owne 
  plugin init step.
 
  All your driversProto should to extand by otdmDriverProto
+
+ *nice cmd:  ```python import pdb; pdb.set_trace()```*
 
 <a id="otdmDriverProto.otdmDriverProto.keyWord"></a>
 
