@@ -15,7 +15,7 @@
 
 Package:otdm-node-red-installer
 
-Version: 0.1.42
+Version: 0.2.4
 
 Section: base
 
@@ -54,11 +54,21 @@ all stuff needed by basic oiyshTerminal installation.
 
 ## CHANGELOG
 
-dpkg (0.1)
+dpkg (0.2.1)
+  [ B.Ceglik ]
+  * added +5sec sleep to wait for Node-red to start
+  * for termux fix restarting service steps
+  * installer for termux
+  * installs and setup Node-red on debianish operating systems
+  -- B.Ceglik <yoyoek@wp.pl  23-02-06
+
+dpkg (0.1.0)
+
   [ B.Ceglik ]
   * for termux fix restarting service steps
   * installer for termux
   * installs and setup Node-red on debianish operating systems
+
   -- B.Ceglik <yoyoek@wp.pl  23-02-06
 
 ---

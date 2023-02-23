@@ -29,7 +29,7 @@
 
 Package:otdm-tools
 
-Version: 0.25.1
+Version: 0.25.9
 
 Section: otdm
 
@@ -177,9 +177,9 @@ It's a definition of a universal driver. Can have:
 
 - DELETE - delete task
 
-By using this solution we can ignore what cinde of a work we want to do. And specially how? It's delegated to otdm-tools :)
+By using this solution we can ignore what kind of a work we want to do. And a specially how? It's delegated to otdm-tools :)
 
-By expanding otdmDriverProto.py you can have worker knowing what to do with:
+By expanding otdmDriverProto.py you can have workers knowing what to do with:
 
 - dpkg
 
@@ -188,14 +188,21 @@ By expanding otdmDriverProto.py you can have worker knowing what to do with:
 - Grafana:
 
   - annotations
+  *check family of otdm-grafana-an-*
 
   - dashboards by uid
+  *check family of otdm-grafana-db-*
 
   - datasources by uid
+  *check family of otdm-grafana-ds-*
 
 - Node-red:
 
   - flow(s)
+  *check family of otdm-nrf-*
+
+- [Web (.js) <=> mqtt <=> shell (sh)](https://github.com/yOyOeK1/oiyshTerminal/wiki/xdevdoc-otdmDriverProto-web-cmd-sub-process)
+*check family of otdm-p-*  
 
 ---
 
@@ -329,9 +336,11 @@ Directory where backups will appear...
 
 ## CHANGELOG
 
-dpkg (0.25.01) unstable; urgency=low
+dpkg (0.25.9) unstable; urgency=low
 
   [ B.Ceglik ]
+  * making in more quiet ... driver proto POST
+  * fix driver proto -iFile -iStr
   * added otdmSh.sh for posible gate to make pack it so more smooth
 
   -- B.Ceglik <yoyoek@wp.pl  23-02-21

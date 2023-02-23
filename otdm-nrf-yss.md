@@ -19,7 +19,7 @@
 
 Package: otdm-nrf-yss
 
-Version: 0.1.18
+Version: 0.1.24
 
 Section: base
 
