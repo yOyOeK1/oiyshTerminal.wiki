@@ -36,7 +36,7 @@ function returns Basic Frame of a page. if needed back or goTo button is there t
 | args | <code>json</code> | The default values for frame arguments |
 | args.goTo | <code>string</code> | if set then past to `pager.goToByHash(goTo)` to move without reloading |
 | args.backButton | <code>string</code> | if set then past to `onclick="backButton"` |
-| args.title | <code>string</code> | to put page headet title |
+| args.title | <code>string</code> | to put page header title |
 | args.content | <code>string</code> | to put your content in frame |
 
 **Example**  
