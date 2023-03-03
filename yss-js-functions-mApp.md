@@ -43,7 +43,7 @@ function returns Basic Frame of a page. if needed back or goTo button is there t
 ```javascript
  $("#htmlDyno").html( mApp2.appFrame({
    "content":"Hello world",
-   "goTo": "pageByName=test functions"
+   "goTo": "pager.goToByHash('pageByName=test functions')"
  }) );
  ```
 *will put in htmlDymo div html element App Frame with Hello world in it.
