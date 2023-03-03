@@ -6,6 +6,9 @@
 * [otdmDriverProto](#otdmDriverProto)
   * [otdmDriverProto](#otdmDriverProto.otdmDriverProto)
     * [keyWord](#otdmDriverProto.otdmDriverProto.keyWord)
+    * [iKey](#otdmDriverProto.otdmDriverProto.iKey)
+    * [iUid](#otdmDriverProto.otdmDriverProto.iUid)
+    * [isPackitso](#otdmDriverProto.otdmDriverProto.isPackitso)
     * [\_\_init\_\_](#otdmDriverProto.otdmDriverProto.__init__)
     * [getHelp](#otdmDriverProto.otdmDriverProto.getHelp)
     * [getHost](#otdmDriverProto.otdmDriverProto.getHost)
@@ -99,6 +102,24 @@ This is a programer documentation for otdmDriverProto. If you want to your owne 
 #### keyWord
 
 **keyWord**: string - @overwriteIt important to invoce from arguments from console.
+
+<a id="otdmDriverProto.otdmDriverProto.iKey"></a>
+
+#### iKey
+
+**iKey**: string - @overwriteIt if want to use driver in packitso
+
+<a id="otdmDriverProto.otdmDriverProto.iUid"></a>
+
+#### iUid
+
+**iUid**: string - @overwriteIt if want to use driver int packitso
+
+<a id="otdmDriverProto.otdmDriverProto.isPackitso"></a>
+
+#### isPackitso
+
+**isPackitso**: bool - @overwriteIt important to use in packitso only if ready
 
 <a id="otdmDriverProto.otdmDriverProto.__init__"></a>
 

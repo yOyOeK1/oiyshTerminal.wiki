@@ -81,6 +81,7 @@ function returns Basic Frame of a page. if needed back or goTo button is there t
 | args | <code>json</code> | The default values for frame arguments |
 | args.goTo | <code>string</code> | if set then past to `pager.goToByHash(goTo)` to move without reloading |
 | args.backButton | <code>string</code> | if set then past to `onclick="backButton"` |
+| args.title | <code>string</code> | to put page headet title |
 | args.content | <code>string</code> | to put your content in frame |
 
 **Example**  
@@ -192,6 +193,8 @@ Class mDoCmd is a helper from oiyshTerminal family - Main class
     * [.cmdStdOut](#mDoCmd+cmdStdOut)
     * [.otdmArgs(args, callBack)](#mDoCmd+otdmArgs)
     * [.doCmd(cmd, updateObj, callBack)](#mDoCmd+doCmd)
+    * [.doSh(cmd, updateObj, cbFunc)](#mDoCmd+doSh)
+    * [.doShExitCodeChk(cmd, updateObj, cbFuncOk, cbFuncErr, rAsJson)](#mDoCmd+doShExitCodeChk)
     * [.cbOnCmdGetReturnDONE(data)](#mDoCmd+cbOnCmdGetReturnDONE)
     * [.onWSMessageCallBackWork_onStatusDONE(r)](#mDoCmd+onWSMessageCallBackWork_onStatusDONE)
     * [.otdmCallBackWebCmdSubProcess()](#mDoCmd+otdmCallBackWebCmdSubProcess)
@@ -261,9 +264,37 @@ Methode to run command from **bash layer** and get live conection with stdin / s
 
 | Param | Type | Description |
 | --- | --- | --- |
-| cmd | <code>json</code> | json structure of arguments pass same way as you use `otdmTools.py` Argument is a key and value is value. |
+| cmd | <code>array</code> | array example:["ls","/tmp"] structure of arguments pass same way as you use `otdmTools.py` Argument is a key and value is value. |
 | updateObj | <code>string</code> | id of html element will update status of app stdout |
 | callBack | <code>object</code> | can be not set - then only dump to cl( ... ). Will pass data, result arguments if callBack is set then pass (`data` ,`result`) arguments |
+
+<a name="mDoCmd+doSh"></a>
+
+### mDoCmd.doSh(cmd, updateObj, cbFunc)
+Methode to run command from **bash layer** and get live conection with stdin / stdout. It use `pH` as a key in creating new mqtt topic to establish trafic. Running process. So you can intercact with thread.
+
+**Kind**: instance method of [<code>mDoCmd</code>](#mDoCmd)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| cmd | <code>string</code> | example: "df -h | grep sda" |
+| updateObj | <code>string</code> | id of html element will update status of app stdout |
+| cbFunc | <code>object</code> | can be not set - then only dump to cl( ... ). Will pass data, result arguments if callBack is set then pass (`data` ,`result`) arguments |
+
+<a name="mDoCmd+doShExitCodeChk"></a>
+
+### mDoCmd.doShExitCodeChk(cmd, updateObj, cbFuncOk, cbFuncErr, rAsJson)
+Methode to run command from **bash layer** and get live conection with stdin / stdout. It use `pH` as a key in creating new mqtt topic to establish trafic. Running process. So you can intercact with thread. Plast it do exitCode check for you.
+
+**Kind**: instance method of [<code>mDoCmd</code>](#mDoCmd)  
+
+| Param | Type | Default | Description |
+| --- | --- | --- | --- |
+| cmd | <code>string</code> |  | example: "df -h | grep sda" |
+| updateObj | <code>string</code> |  | id of html element will update status of app stdout |
+| cbFuncOk | <code>object</code> |  | calledback on OK `exitCode:0` can be not set - then only dump to cl( ... ). Will pass data, result arguments if callBack is set then pass (`data` ,`result`) arguments |
+| cbFuncErr | <code>object</code> |  | calledback on Error `exitCode:!0` can be not set - then only dump to cl( ... ). Will pass data, result arguments if callBack is set then pass (`data` ,`result`) arguments |
+| rAsJson | <code>bool</code> | <code>true</code> | true:default if true return in json if false as it came |
 
 <a name="mDoCmd+cbOnCmdGetReturnDONE"></a>
 
@@ -501,6 +532,9 @@ function to  put text in .svg object by name
 * [otdmDriverProto](#otdmDriverProto)
   * [otdmDriverProto](#otdmDriverProto.otdmDriverProto)
     * [keyWord](#otdmDriverProto.otdmDriverProto.keyWord)
+    * [iKey](#otdmDriverProto.otdmDriverProto.iKey)
+    * [iUid](#otdmDriverProto.otdmDriverProto.iUid)
+    * [isPackitso](#otdmDriverProto.otdmDriverProto.isPackitso)
     * [\_\_init\_\_](#otdmDriverProto.otdmDriverProto.__init__)
     * [getHelp](#otdmDriverProto.otdmDriverProto.getHelp)
     * [getHost](#otdmDriverProto.otdmDriverProto.getHost)
@@ -594,6 +628,24 @@ This is a programer documentation for otdmDriverProto. If you want to your owne 
 #### keyWord
 
 **keyWord**: string - @overwriteIt important to invoce from arguments from console.
+
+<a id="otdmDriverProto.otdmDriverProto.iKey"></a>
+
+#### iKey
+
+**iKey**: string - @overwriteIt if want to use driver in packitso
+
+<a id="otdmDriverProto.otdmDriverProto.iUid"></a>
+
+#### iUid
+
+**iUid**: string - @overwriteIt if want to use driver int packitso
+
+<a id="otdmDriverProto.otdmDriverProto.isPackitso"></a>
+
+#### isPackitso
+
+**isPackitso**: bool - @overwriteIt important to use in packitso only if ready
 
 <a id="otdmDriverProto.otdmDriverProto.__init__"></a>
 

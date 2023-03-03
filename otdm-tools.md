@@ -29,7 +29,7 @@
 
 Package:otdm-tools
 
-Version: 0.25.9
+Version: 0.26.1
 
 Section: otdm
 
@@ -37,7 +37,7 @@ Priority: optional
 
 Architecture: all
 
-Depends: jq, python (>=3.0) | python3
+Depends: jq, curl, python (>=3.0) | python3
 
 #Recommends: jq, python (>=3.0) | python3
 
@@ -64,6 +64,7 @@ Description: It's a set of tool to help with the work
 ## Dependencies:
     
 jq
+curl
 python
 (>=3.0)
 python3
@@ -335,6 +336,13 @@ Directory where backups will appear...
         
 
 ## CHANGELOG
+
+dpkg (0.26.1) unstable; urgency=low
+
+  [ B.Ceglik ]
+  * protoDriver get for listing isPackitso[bool] iKey, iUid to to auto matching 
+
+  -- B.Ceglik <yoyoek@wp.pl  23-02-21
 
 dpkg (0.25.9) unstable; urgency=low
 
