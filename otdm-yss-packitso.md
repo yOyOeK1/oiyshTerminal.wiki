@@ -12,8 +12,6 @@
 
  . - [Screenshots of the site](#Screenshots-of-the-site)
 
- . - [Saving](#Saving)
-
  . - [Notes](#Notes)
 
 
@@ -69,21 +67,15 @@ From main yss site select "pack it so"
 
 *you need to have it in your yss instance*
 
-
-
 Then start new by pressing
 
 ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/sites/packitso/ss_start_new.png)
 
 *click button to start making new ..*
 
-
-
 Some minimum information about your upcoming .deb release
 
 ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/sites/packitso/ss_basic_form.png)
-
-
 
 Easy. Select [ProtoDriver](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-tools#idea-of-otdmdriverprotopy) / [ident](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-tools#examples-of-using-it) from where you want to make a work on. Then select type of work. Then select what to take to deployment.
 
@@ -91,7 +83,11 @@ Easy. Select [ProtoDriver](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-to
 
 *selected driverProto as node-red next to do is to set flow to deploy*
 
+Saving
 
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/sites/packitso/ss_toastOnSave.png)
+
+*Toast to let you know on status of saving...*
 
  Pack it so** ... to get **.deb**
 
@@ -153,23 +149,9 @@ So **what we have** what **TODO**:
 
 
 
-
-
 **Editing**
 ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/sites/packitso/ss_editingPackitso.png)
 *Editing packitso ./p-nameOfPack/packitso.json This is a gate to have .deb with packitso solution*
-
-
-
-## Saving
-
-![](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/sites/packitso/ss_toastOnSave.png)
-
-*Toast to let you know on status of saving...*
-
-
-
-
 
 ## Notes
 
