@@ -8,6 +8,8 @@
 
  . - [status](#status)
 
+ . - [working on](#working-on)
+
  . - [screenshots](#screenshots)
 
  . - [notes](#notes)
@@ -51,13 +53,23 @@ Description: Projects managment system tu support you with convolutet situations
 
    It's my attempt to organize in my way the mess subject of tasks and dependencies of other tasks, shopping lists, ....  
 
-
-
 It's eliminates a lottery what is selection. This is a list Bum you can do this ....
 
 ## status
 
 Usable / some bugs / no released
+
+
+
+## working on
+
+Different way to see what you can do in tasks collection. This way I don't have pressure of time. 
+
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/sites/project_manager/ss_piGant.png)
+
+Now it's like bananas! When you can make it it's the color you know it's ready!
+
+
 
 
 
@@ -69,10 +81,6 @@ Usable / some bugs / no released
 | ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/sites/project_manager/ss_task_basic.png)     | task and some info of it. Element of a bigger project.                   |
 | ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/sites/project_manager/ss_children_tasks.png) | children's task to do first. Then task `Motor unit assembled` will be OK |
 | ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/sites/project_manager/ss_resources.png)      | it will connect to resources                                             |
-
-
-
-
 
 ## notes
 
