@@ -282,6 +282,24 @@
 
 ---
 
+## otdm-yss-project-manager
+
+- [x] [Info from deb package](otdm-yss-project-manager#Automatic-information-from-otdm-yss-project-manager-debcontrol)
+
+- [x] [Dependencies](otdm-yss-project-manager#Dependencies)
+
+ . - [otdm-yss-project-manager](otdm-yss-project-manager#otdm-yss-project-manager)
+
+ . - [status](otdm-yss-project-manager#status)
+
+ . - [screenshots](otdm-yss-project-manager#screenshots)
+
+ . - [notes](otdm-yss-project-manager#notes)
+
+
+
+---
+
 ## otdm-yss-calibration
 
 - [x] [Info from deb package](otdm-yss-calibration#Automatic-information-from-otdm-yss-calibration-debcontrol)
@@ -408,6 +426,16 @@
 
 ---
 
+## otdm-yss-test-mdynoform
+
+- [x] [Info from deb package](otdm-yss-test-mdynoform#Automatic-information-from-otdm-yss-test-mdynoform-debcontrol)
+
+- [x] [Dependencies](otdm-yss-test-mdynoform#Dependencies)
+
+
+
+---
+
 ## otdm-yss-packitso
 
 - [x] [Info from deb package](otdm-yss-packitso#Automatic-information-from-otdm-yss-packitso-debcontrol)
@@ -423,6 +451,16 @@
  . - [Screenshots of the site](otdm-yss-packitso#Screenshots-of-the-site)
 
  . - [Notes](otdm-yss-packitso#Notes)
+
+
+
+---
+
+## otdm-yss-shareitso
+
+- [x] [Info from deb package](otdm-yss-shareitso#Automatic-information-from-otdm-yss-shareitso-debcontrol)
+
+- [x] [Dependencies](otdm-yss-shareitso#Dependencies)
 
 
 
@@ -491,4 +529,4 @@
 
 
 ---
-**generated**: Sun 05 Mar 2023 08:08:23 PM EST
+**generated**: Sun 05 Mar 2023 08:11:17 PM EST
