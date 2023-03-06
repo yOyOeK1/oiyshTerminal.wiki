@@ -61,6 +61,7 @@ Usable / TODO need work in service and .deb setting up section
 
 | image                  | what is on it                                                                                                                           |
 | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/sites/shareitso/ss_thumb.jpg)    | in action show case [video link ...](https://www.youtube.com/watch?v=74lI6NzLUF8)                                                       |
 | ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/sites/shareitso/ss_inMenu.jpg)   | shareitso is in yss site set. Can be access by menu or by http://...1880/yss/#pageByName=shareitso                                      |
 | ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/sites/shareitso/ss_mainList.jpg) | list of last shareitsonized files :) Some mime type recognition, audio can be play from page. No need of installing any thing on client |
 |                        |                                                                                                                                         |
