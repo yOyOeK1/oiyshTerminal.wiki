@@ -4,6 +4,14 @@
 
 - [x] [Dependencies](#Dependencies)
 
+ . - [otdm-yss-shareitso](#otdm-yss-shareitso)
+
+ . - [status](#status)
+
+ . - [screenshots](#screenshots)
+
+ . - [notes](#notes)
+
 
 
 
@@ -39,6 +47,27 @@ Description: Intranet shareitso. Text, links, files, ...
 ---
 
 
+## otdm-yss-shareitso
+
+   Is for making sharing text, links, files fast. In internal network all devices are yours. So this is share it so to other your device on yss site. 
+
+## status
+
+Usable / TODO need work in service and .deb setting up section
+
+
+
+## screenshots
+
+| image                  | what is on it                                                                                                                           |
+| ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/sites/shareitso/ss_inMenu.jpg)   | shareitso is in yss site set. Can be access by menu or by http://...1880/yss/#pageByName=shareitso                                      |
+| ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main//ySS_calibration/sites/shareitso/ss_mainList.jpg) | list of last shareitsonized files :) Some mime type recognition, audio can be play from page. No need of installing any thing on client |
+|                        |                                                                                                                                         |
+
+
+
+## notes
 
 ---
 ## otdm family:
