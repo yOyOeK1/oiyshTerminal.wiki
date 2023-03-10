@@ -48,6 +48,22 @@
 
 ## otdm-grafana-btzoom
 
+- [x] [Info from deb package](otdm-grafana-btzoom#Automatic-information-from-otdm-grafana-btzoom-debcontrol)
+
+- [x] [Dependencies](otdm-grafana-btzoom#Dependencies)
+
+ . - [otdm-grafana-btzoom](otdm-grafana-btzoom#otdm-grafana-btzoom)
+
+ . - [100% manual installation](otdm-grafana-btzoom#100%-manual-installation)
+
+ . - [from deb installation](otdm-grafana-btzoom#from-deb-installation)
+
+ . - [status](otdm-grafana-btzoom#status)
+
+ . - [screenshots](otdm-grafana-btzoom#screenshots)
+
+ . - [notes](otdm-grafana-btzoom#notes)
+
 
 
 ---
@@ -545,4 +561,4 @@
 
 
 ---
-**generated**: Fri 10 Mar 2023 11:26:12 AM EST
+**generated**: Fri 10 Mar 2023 11:33:41 AM EST
