@@ -45,6 +45,16 @@ You can find detailed installation information on respective wiki pages
 * [otdm-tools](https://github.com/yOyOeK1/oiyshTerminal/blob/main/otdm-tools/DEBIAN/README.md) - do background work
 * otdm family: [cmqtt2mysql](./otdm-cmqtt2mysql)  [db-init](./otdm-db-init)  [db-init-dummy](./otdm-db-init-dummy)  [grafana-ds-MySql](./otdm-grafana-ds-MySql)  [installer-dummy](./otdm-installer-dummy)  [intranetrepo-debianish](./otdm-intranetrepo-debianish)  [intranetrepo-termux](./otdm-intranetrepo-termux)  [mqtt-installer](./otdm-mqtt-installer)  [mqtt-installer-dummy](./otdm-mqtt-installer-dummy)  [mrepo](./otdm-mrepo)  [termux-wake-lock](./otdm-termux-wake-lock)  [node-red-installer](./otdm-node-red-installer)  [node-red-installer-dummy](./otdm-node-red-installer-dummy)  [nrf-yss](./otdm-nrf-yss)  [nrf-ot-test](./otdm-nrf-ot-test)  [nrf-audio-onhost](./otdm-nrf-audio-onhost)  [nrf-hhbell-binary](./otdm-nrf-hhbell-binary)  [yss](./otdm-yss)  [tools](./otdm-tools)   
 
+
+
+## Communication channels and aggregations of data
+
+There is no limits or restriction what communication channels you can use in this project. Supported and preferred protocols are mqtt / websocket. In the core of yss is [Node-RED](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-node-red-installer) which simplify adding new channels of communication. If you use [cMqtt2Mysql](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-cmqtt2mysql) you will have [data base](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-db-init) as a dependency installed so aggregation of data is automatic. If you will use [yss](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-yss) you don't need to make any UI you can use [yss-multisvg](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-yss-multisvg) to make it with no codding if you want. 
+
+
+
+
+
 ## Hardware
 
 ### Required:
@@ -80,9 +90,5 @@ Most of them are extremely cheap ( couple of $) or can be salvaged from things y
 ### Can help
 
 Contact me or [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B0DFYGS)
-
-
-
-
 
 Wiki is a good place to [start...](https://github.com/yOyOeK1/oiyshTerminal/wiki)
