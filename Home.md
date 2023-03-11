@@ -49,9 +49,7 @@ You can find detailed installation information on respective wiki pages
 
 ## Communication channels and aggregations of data
 
-There is no limits or restriction what communication channels you can use in this project. Supported and preferred protocols are mqtt / websocket. In the core of yss is [Node-RED](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-node-red-installer) which simplify adding new channels of communication. If you use [cMqtt2Mysql](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-cmqtt2mysql) you will have [data base](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-db-init) as a dependency installed so aggregation of data is automatic. If you will use [yss](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-yss) you don't need to make any UI you can use [yss-multisvg](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-yss-multisvg) to make it with no codding if you want. 
-
-
+There is no limits or restriction what communication channels you can use in this project. Supported and preferred protocols are mqtt / websocket. In the core of yss is [Node-RED](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-node-red-installer) which simplify adding new channels of communication. If you use [cMqtt2Mysql](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-cmqtt2mysql) you will have [data base](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-db-init) as a dependency installed so aggregation of data is automatic from mqtt layer to database. If you will use [yss](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-yss) you don't need to make any UI you can use [yss-multisvg](https://github.com/yOyOeK1/oiyshTerminal/wiki/otdm-yss-multisvg) to make it with no codding if you want. 
 
 
 
