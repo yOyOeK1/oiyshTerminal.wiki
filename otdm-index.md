@@ -324,6 +324,44 @@
 
 ---
 
+## otdm-yss-packitso
+
+- [x] [Info from deb package](otdm-yss-packitso#Automatic-information-from-otdm-yss-packitso-debcontrol)
+
+- [x] [Dependencies](otdm-yss-packitso#Dependencies)
+
+- [otdm-yss-packitso](otdm-yss-packitso#otdm-yss-packitso)
+
+ . - [Using packitso](otdm-yss-packitso#Using-packitso)
+
+ . - [Status of coding](otdm-yss-packitso#Status-of-coding)
+
+ . - [Screenshots of the site](otdm-yss-packitso#Screenshots-of-the-site)
+
+ . - [Notes](otdm-yss-packitso#Notes)
+
+
+
+---
+
+## otdm-yss-shareitso
+
+- [x] [Info from deb package](otdm-yss-shareitso#Automatic-information-from-otdm-yss-shareitso-debcontrol)
+
+- [x] [Dependencies](otdm-yss-shareitso#Dependencies)
+
+ . - [otdm-yss-shareitso](otdm-yss-shareitso#otdm-yss-shareitso)
+
+ . - [status](otdm-yss-shareitso#status)
+
+ . - [screenshots](otdm-yss-shareitso#screenshots)
+
+ . - [notes](otdm-yss-shareitso#notes)
+
+
+
+---
+
 ## otdm-yss-calibration
 
 - [x] [Info from deb package](otdm-yss-calibration#Automatic-information-from-otdm-yss-calibration-debcontrol)
@@ -350,21 +388,19 @@
 
 ---
 
-## otdm-yss-multisvg
+## otdm-yss-remote-camera
 
-- [x] [Info from deb package](otdm-yss-multisvg#Automatic-information-from-otdm-yss-multisvg-debcontrol)
+- [x] [Info from deb package](otdm-yss-remote-camera#Automatic-information-from-otdm-yss-remote-camera-debcontrol)
 
-- [x] [Dependencies](otdm-yss-multisvg#Dependencies)
+- [x] [Dependencies](otdm-yss-remote-camera#Dependencies)
 
-- [multi SVG](otdm-yss-multisvg#multi-SVG)
+ . - [otdm-yss-remote-camera](otdm-yss-remote-camera#otdm-yss-remote-camera)
 
- . - [adding your svg to list](otdm-yss-multisvg#adding-your-svg-to-list)
+ . - [status](otdm-yss-remote-camera#status)
 
- . - [supported triks](otdm-yss-multisvg#supported-triks)
+ . - [screenshots](otdm-yss-remote-camera#screenshots)
 
- . . - [Examples](otdm-yss-multisvg#Examples)
-
- . . - [TODO](otdm-yss-multisvg#TODO)
+ . - [notes](otdm-yss-remote-camera#notes)
 
 
 
@@ -389,6 +425,26 @@
 - [x] [Info from deb package](otdm-yss-iloo-nav#Automatic-information-from-otdm-yss-iloo-nav-debcontrol)
 
 - [x] [Dependencies](otdm-yss-iloo-nav#Dependencies)
+
+
+
+---
+
+## otdm-yss-multisvg
+
+- [x] [Info from deb package](otdm-yss-multisvg#Automatic-information-from-otdm-yss-multisvg-debcontrol)
+
+- [x] [Dependencies](otdm-yss-multisvg#Dependencies)
+
+- [multi SVG](otdm-yss-multisvg#multi-SVG)
+
+ . - [adding your svg to list](otdm-yss-multisvg#adding-your-svg-to-list)
+
+ . - [supported triks](otdm-yss-multisvg#supported-triks)
+
+ . . - [Examples](otdm-yss-multisvg#Examples)
+
+ . . - [TODO](otdm-yss-multisvg#TODO)
 
 
 
@@ -430,16 +486,6 @@
 
 ---
 
-## otdm-yss-test-three-js
-
-- [x] [Info from deb package](otdm-yss-test-three-js#Automatic-information-from-otdm-yss-test-three-js-debcontrol)
-
-- [x] [Dependencies](otdm-yss-test-three-js#Dependencies)
-
-
-
----
-
 ## otdm-yss-test-functions
 
 - [x] [Info from deb package](otdm-yss-test-functions#Automatic-information-from-otdm-yss-test-functions-debcontrol)
@@ -450,49 +496,31 @@
 
 ---
 
+## otdm-yss-test-three-js
+
+- [x] [Info from deb package](otdm-yss-test-three-js#Automatic-information-from-otdm-yss-test-three-js-debcontrol)
+
+- [x] [Dependencies](otdm-yss-test-three-js#Dependencies)
+
+
+
+---
+
+## otdm-yss-test-maedv
+
+- [x] [Info from deb package](otdm-yss-test-maedv#Automatic-information-from-otdm-yss-test-maedv-debcontrol)
+
+- [x] [Dependencies](otdm-yss-test-maedv#Dependencies)
+
+
+
+---
+
 ## otdm-yss-test-mdynoform
 
 - [x] [Info from deb package](otdm-yss-test-mdynoform#Automatic-information-from-otdm-yss-test-mdynoform-debcontrol)
 
 - [x] [Dependencies](otdm-yss-test-mdynoform#Dependencies)
-
-
-
----
-
-## otdm-yss-packitso
-
-- [x] [Info from deb package](otdm-yss-packitso#Automatic-information-from-otdm-yss-packitso-debcontrol)
-
-- [x] [Dependencies](otdm-yss-packitso#Dependencies)
-
-- [otdm-yss-packitso](otdm-yss-packitso#otdm-yss-packitso)
-
- . - [Using packitso](otdm-yss-packitso#Using-packitso)
-
- . - [Status of coding](otdm-yss-packitso#Status-of-coding)
-
- . - [Screenshots of the site](otdm-yss-packitso#Screenshots-of-the-site)
-
- . - [Notes](otdm-yss-packitso#Notes)
-
-
-
----
-
-## otdm-yss-shareitso
-
-- [x] [Info from deb package](otdm-yss-shareitso#Automatic-information-from-otdm-yss-shareitso-debcontrol)
-
-- [x] [Dependencies](otdm-yss-shareitso#Dependencies)
-
- . - [otdm-yss-shareitso](otdm-yss-shareitso#otdm-yss-shareitso)
-
- . - [status](otdm-yss-shareitso#status)
-
- . - [screenshots](otdm-yss-shareitso#screenshots)
-
- . - [notes](otdm-yss-shareitso#notes)
 
 
 
@@ -561,4 +589,4 @@
 
 
 ---
-**generated**: Sat 11 Mar 2023 09:47:40 PM EST
+**generated**: Sat 11 Mar 2023 09:50:32 PM EST
