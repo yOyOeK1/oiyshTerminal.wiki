@@ -39,7 +39,7 @@ Maintainer: B. Ceglik  <yoyoek@wp.pl>
 
 Tag: oiyshTerminal, otdm, packitso
 
-Description: Node-RED flow to generate fake data in sine wave form   *This is a automatic build from packitso.json to .deb Wed 15 Mar 2023 02:29:30 PM EST packitsoSh.sh (0.0.7.17)*
+Description: Node-RED flow to generate fake data in sine wave form   *This is a automatic build from packitso.json to .deb Wed 15 Mar 2023 02:36:53 PM EST packitsoSh.sh (0.0.7.17)*
 
 
 
