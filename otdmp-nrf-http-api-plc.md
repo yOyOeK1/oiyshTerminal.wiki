@@ -43,7 +43,7 @@ Maintainer: B. Ceglik  <yoyoek@wp.pl>
 
 Tag: oiyshTerminal, otdm, packitso
 
-Description: Http api to help with plcs in the system. What there is, get some details, statistics. All over http and json as result. Now passing stuff from packitso ...   *This is a automatic build from packitso.json to .deb Wed 15 Mar 2023 12:24:40 PM EST packitsoSh.sh (0.0.7.17)*
+Description: Http api to help with plcs in the system. What there is, get some details, statistics. All over http and json as result. Now passing stuff from packitso ...   *This is a automatic build from packitso.json to .deb Wed 15 Mar 2023 12:38:27 PM EST packitsoSh.sh (0.0.7.17)*
 
 
 
@@ -64,7 +64,7 @@ otdm-installer-dummy
 
 ## otdmp-nrf-http-api-plc
 
-   Is for getting information about your plc's in your system. So if you can do http you can have some interaction / information about this system.
+   Is for getting information about your plc's in your system. So if you can do http you can have some interaction / information about this system. This a one place to explore ins and outs lets say ...
 
 ## is doing it....
 
