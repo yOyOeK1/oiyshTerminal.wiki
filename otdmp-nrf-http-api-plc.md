@@ -43,19 +43,19 @@ Maintainer: B. Ceglik  <yoyoek@wp.pl>
 
 Tag: oiyshTerminal, otdm, packitso
 
-Description: Http api to help with plcs in the system. What there is, get some details, statistics. All over http and json as result. Now passing stuff from packitso ...   *This is a automatic build from packitso.json to .deb Wed 15 Mar 2023 11:50:58 AM EST packitsoSh.sh (0.0.7.17)*
+Description: Http api to help with plcs in the system. What there is, get some details, statistics. All over http and json as result. Now passing stuff from packitso ...   *This is a automatic build from packitso.json to .deb Wed 15 Mar 2023 12:19:31 PM EST packitsoSh.sh (0.0.7.17)*
 
 
 
 ## Dependencies:
     
-[otdm-tools](./otdm-tools)
+otdm-tools
 otdm-tools-packitso
 otdmp-nrf-http-api-db
 #Pre-Depends:
-[otdm-installer](./otdm-installer)
+otdm-installer
 (>=0.1)
-[otdm-installer-dummy](./otdm-installer-dummy)
+otdm-installer-dummy
 (>=0.1)
 
 
@@ -105,6 +105,22 @@ curl -H 'q: {"echo": "abc"}' http://192.168.43.220:1880/plc | jq '.'
 
 in progress
 
+- [x] listing db topics
+  
+  - [x] statistics
+
+- [ ] listing virtual topics
+
+- [ ] topic type information / staticsics ( so description of leaf / sensor )
+  
+  - [ ] type of msg / string / int / need some post processing / scale?
+  
+  - [ ] name of it
+  
+  - [ ] unit name
+
+  
+
 
 
 ## screenshots
@@ -122,4 +138,4 @@ in progress
 ## otdm family:
 
 
-[index](./otdm-index)  [cmqtt2mysql](./otdm-cmqtt2mysql)  [db-init](./otdm-db-init)  [db-init-dummy](./otdm-db-init-dummy)  [grafana-btzoom](./otdm-grafana-btzoom)  [grafana-ds-MySql](./otdm-grafana-ds-MySql)  [installer-dummy](./otdm-installer-dummy)  [intranetrepo-debianish](./otdm-intranetrepo-debianish)  [intranetrepo-termux](./otdm-intranetrepo-termux)  [mqtt-installer](./otdm-mqtt-installer)  [mqtt-installer-dummy](./otdm-mqtt-installer-dummy)  [mrepo](./otdm-mrepo)  [termux-wake-lock](./otdm-termux-wake-lock)  [node-red-installer](./otdm-node-red-installer)  [node-red-installer-dummy](./otdm-node-red-installer-dummy)  [nrf-yss](./otdm-nrf-yss)  [nrf-ot-test](./otdm-nrf-ot-test)  [nrf-audio-onhost](./otdm-nrf-audio-onhost)  [nrf-hhbell-binary](./otdm-nrf-hhbell-binary)  [yss](./otdm-yss)  [yss-project-manager](./otdm-yss-project-manager)  [yss-packitso](./otdm-yss-packitso)  [yss-shareitso](./otdm-yss-shareitso)  [yss-calibration](./otdm-yss-calibration)  [yss-autopilot-v3-svg](./otdm-yss-autopilot-v3-svg)  [yss-remote-camera](./otdm-yss-remote-camera)  [yss-basic-sail](./otdm-yss-basic-sail)  [yss-iloo-nav](./otdm-yss-iloo-nav)  [yss-multisvg](./otdm-yss-multisvg)  [yss-music-sync](./otdm-yss-music-sync)  [yss-iloo-nav-3d](./otdm-yss-iloo-nav-3d)  [yss-3d-compass1](./otdm-yss-3d-compass1)  [yss-test-functions](./otdm-yss-test-functions)  [yss-test-three-js](./otdm-yss-test-three-js)  [yss-test-maedv](./otdm-yss-test-maedv)  [yss-test-mdynoform](./otdm-yss-test-mdynoform)  [yss-imagehistorye](./otdm-yss-imagehistorye)  [yss-test-functionse](./otdm-yss-test-functionse)  [yss-otdme](./otdm-yss-otdme)  [otdmp-nrf-http-api-plc](./otdmp-nrf-http-api-plc)  [tools](./otdm-tools)  
+[index](./otdm-index)  [otdmp-nrf-http-api-plc](./otdmp-nrf-http-api-plc)  
