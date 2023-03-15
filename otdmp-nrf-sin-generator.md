@@ -39,7 +39,7 @@ Maintainer: B. Ceglik  <yoyoek@wp.pl>
 
 Tag: oiyshTerminal, otdm, packitso
 
-Description: Node-RED flow to generate fake data in sine wave form   *This is a automatic build from packitso.json to .deb Wed 15 Mar 2023 02:41:54 PM EST packitsoSh.sh (0.0.7.17)*
+Description: Node-RED flow to generate fake data in sine wave form   *This is a automatic build from packitso.json to .deb Wed 15 Mar 2023 03:09:39 PM EST packitsoSh.sh (0.0.7.17)*
 
 
 
@@ -63,13 +63,21 @@ otdm-installer-dummy
 
 Have some sliders to broadcast data to your site to check how it's reacting. And have nice sine wave generator. 
 
-![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-nrf-sin-generator/data/data/com.termux/files/home/.otdm/p-nrf-sin-generator/ss_node-ui-and-yss.png)
+
+
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-nrf-sin-generator/data/data/com.termux/files/home/.otdm/p-nrf-sin-generator/ss_inAction.gif)
+
+
 
 ## status
 
 usable / not tested in installation 
 
 ## screenshots
+
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-nrf-sin-generator/data/data/com.termux/files/home/.otdm/p-nrf-sin-generator/ss_node-ui-and-yss.png)
+
+
 
 ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-nrf-sin-generator/data/data/com.termux/files/home/.otdm/p-nrf-sin-generator/ss_flow.png)
 
