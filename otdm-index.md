@@ -8,25 +8,21 @@
 
 ---
 
-## otdmp-nrf-http-api-plc
+## otdmp-nrf-sin-generator
 
-- [x] [Info from deb package](otdmp-nrf-http-api-plc#Automatic-information-from-otdmp-nrf-http-api-plc-debcontrol)
+- [x] [Info from deb package](otdmp-nrf-sin-generator#Automatic-information-from-otdmp-nrf-sin-generator-debcontrol)
 
-- [x] [Dependencies](otdmp-nrf-http-api-plc#Dependencies)
+- [x] [Dependencies](otdmp-nrf-sin-generator#Dependencies)
 
- . - [otdmp-nrf-http-api-plc](otdmp-nrf-http-api-plc#otdmp-nrf-http-api-plc)
+ . - [otdmp-nrf-sin-generator](otdmp-nrf-sin-generator#otdmp-nrf-sin-generator)
 
- . - [is doing it....](otdmp-nrf-http-api-plc#is-doing-it)
+ . - [status](otdmp-nrf-sin-generator#status)
 
- . - [if q {json}](otdmp-nrf-http-api-plc#if-q-{json})
+ . - [screenshots](otdmp-nrf-sin-generator#screenshots)
 
- . - [status](otdmp-nrf-http-api-plc#status)
-
- . - [screenshots](otdmp-nrf-http-api-plc#screenshots)
-
- . - [notes](otdmp-nrf-http-api-plc#notes)
+ . - [notes](otdmp-nrf-sin-generator#notes)
 
 
 
 ---
-**generated**: Wed 15 Mar 2023 12:38:36 PM EST
+**generated**: Wed 15 Mar 2023 02:30:21 PM EST
