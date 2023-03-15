@@ -43,7 +43,7 @@ Maintainer: B. Ceglik  <yoyoek@wp.pl>
 
 Tag: oiyshTerminal, otdm, packitso
 
-Description: Http api to help with plcs in the system. What there is, get some details, statistics. All over http and json as result. Now passing stuff from packitso ...   *This is a automatic build from packitso.json to .deb Wed 15 Mar 2023 12:19:31 PM EST packitsoSh.sh (0.0.7.17)*
+Description: Http api to help with plcs in the system. What there is, get some details, statistics. All over http and json as result. Now passing stuff from packitso ...   *This is a automatic build from packitso.json to .deb Wed 15 Mar 2023 12:24:40 PM EST packitsoSh.sh (0.0.7.17)*
 
 
 
@@ -66,11 +66,9 @@ otdm-installer-dummy
 
    Is for getting information about your plc's in your system. So if you can do http you can have some interaction / information about this system.
 
-
-
 ## is doing it....
 
-First of all it's working at http://....:1880/plc/ 
+First of all it's working at http://....:1880/plc
 
 Second is that all queries to it need to be send in headers. Example curl to get echo from api...
 
@@ -87,8 +85,6 @@ curl -H 'q: {"echo": "abc"}' http://192.168.43.220:1880/plc | jq '.'
 }
 ```
 
-
-
 ## if q {json}
 
 "echo" {string} - will echo string back as json
@@ -96,10 +92,6 @@ curl -H 'q: {"echo": "abc"}' http://192.168.43.220:1880/plc | jq '.'
 "lsTopics" {string} - any string but key will return topics in system
 
  "stats" {string:tName} - to get statistics on topic
-
-
-
-
 
 ## status
 
@@ -120,8 +112,6 @@ in progress
   - [ ] unit name
 
   
-
-
 
 ## screenshots
 
