@@ -8,25 +8,25 @@
 
 ---
 
-## otdm-yss-packitso
+## otdmp-nrf-http-api-plc
 
-- [x] [Info from deb package](otdm-yss-packitso#Automatic-information-from-otdm-yss-packitso-debcontrol)
+- [x] [Info from deb package](otdmp-nrf-http-api-plc#Automatic-information-from-otdmp-nrf-http-api-plc-debcontrol)
 
-- [x] [Dependencies](otdm-yss-packitso#Dependencies)
+- [x] [Dependencies](otdmp-nrf-http-api-plc#Dependencies)
 
-- [otdm-yss-packitso](otdm-yss-packitso#otdm-yss-packitso)
+ . - [otdmp-nrf-http-api-plc](otdmp-nrf-http-api-plc#otdmp-nrf-http-api-plc)
 
- . - [Using packitso](otdm-yss-packitso#Using-packitso)
+ . - [is doing it....](otdmp-nrf-http-api-plc#is-doing-it)
 
- . - [Status of coding](otdm-yss-packitso#Status-of-coding)
+ . - [if q {json}](otdmp-nrf-http-api-plc#if-q-{json})
 
- . - [Packitsonized with otdmp-...](otdm-yss-packitso#Packitsonized-with-otdmp-)
+ . - [status](otdmp-nrf-http-api-plc#status)
 
- . - [Screenshots of the site](otdm-yss-packitso#Screenshots-of-the-site)
+ . - [screenshots](otdmp-nrf-http-api-plc#screenshots)
 
- . - [Notes](otdm-yss-packitso#Notes)
+ . - [notes](otdmp-nrf-http-api-plc#notes)
 
 
 
 ---
-**generated**: Wed 15 Mar 2023 12:23:15 PM EST
+**generated**: Wed 15 Mar 2023 12:24:17 PM EST
