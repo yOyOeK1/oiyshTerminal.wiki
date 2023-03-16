@@ -12,6 +12,8 @@
 
  . - [status](#status)
 
+ . - [imaging it!](#imaging-it)
+
  . - [screenshots](#screenshots)
 
  . - [notes](#notes)
@@ -25,7 +27,7 @@
 
 Package: otdmp-nrf-http-api-plc
 
-Version: 0.0.3
+Version: 0.0.4
 
 Section: otdm
 
@@ -43,7 +45,7 @@ Maintainer: B. Ceglik  <yoyoek@wp.pl>
 
 Tag: oiyshTerminal, otdm, packitso
 
-Description: Http api to help with plcs in the system. What there is, get some details, statistics. All over http and json as result. Now passing stuff from packitso ...   *This is a automatic build from packitso.json to .deb Wed 15 Mar 2023 12:38:27 PM EST packitsoSh.sh (0.0.7.17)*
+Description: Http api to help with plcs in the system. What there is, get some details, statistics. All over http and json as result. Now passing stuff from packitso ...   *This is a automatic build from packitso.json to .deb Thu 16 Mar 2023 11:32:04 AM EST packitsoSh.sh (0.0.7.17)*
 
 
 
@@ -93,6 +95,10 @@ curl -H 'q: {"echo": "abc"}' http://192.168.43.220:1880/plc | jq '.'
 
  "stats" {string:tName} - to get statistics on topic
 
+"avg" {string:tName} - to gen avg reading from 60 sec
+
+    "sec" {int} - optional to avg form sec defined 
+
 ## status
 
 in progress
@@ -110,6 +116,24 @@ in progress
   - [ ] name of it
   
   - [ ] unit name
+
+
+
+## imaging it!
+
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-nrf-http-api-plc/data/data/com.termux/files/home/.otdm/p-nrf-http-api-plc/ot-plc-imaginIt_01.png)
+
+This is my plan of attack for this. imagining it is in ver 0.1 but beside insaine amout of coding I don't see problems. Can you? 
+
+Left column is devices / phones / esp / arduinos / cars / boats / rv / green houses / solar panel installation / diy rice cooker / ...
+
+They are reporting in shortest possible way. If it's a esp in your home then it's in range of your WiFi. If it's a car and it have dedicated phone then it have WiFi if it's in your home. In `Scout Mode` it have gsm to pub at on-line mqtt broker server if you want it to do so.
+
+Otdm plc API is aggregating traffic from all known sources. 
+
+It have `Bundles` with names. So define `Sensors` on `IN`. This approach is giving you switches if you want or virtual `Alarm sound/light` 
+
+
 
   
 
