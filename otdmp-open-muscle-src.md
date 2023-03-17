@@ -23,7 +23,7 @@
 
 Package: otdmp-open-muscle-src
 
-Version: 0.0.3
+Version: 0.0.5
 
 Section: otdm
 
@@ -31,7 +31,7 @@ Priority: optional
 
 Architecture: all
 
-Depends: otdm-tools, otdm-tools-packitso
+Depends: otdm-tools, otdm-tools-packitso, influxdb
 
 #Recommends: python3-pip, python3-apt | python-apt
 
@@ -41,7 +41,9 @@ Maintainer: B. Ceglik  <yoyoek@wp.pl>
 
 Tag: oiyshTerminal, otdm, packitso
 
-Description: Open-muscle cooperation src bulk. Now two devices 12 and 4 channel   *This is a automatic build from packitso.json to .deb Thu 16 Mar 2023 10:15:26 PM EST packitsoSh.sh (0.0.7.17)*
+Description: Open-muscle cooperation src bulk. Now two devices 12 and 4 channel
+
+TODO: npm need to have node-red-contrib-influxdb   *This is a automatic build from packitso.json to .deb Fri 17 Mar 2023 12:42:49 PM EST packitsoSh.sh (0.0.7.17)*
 
 
 
@@ -49,6 +51,7 @@ Description: Open-muscle cooperation src bulk. Now two devices 12 and 4 channel 
     
 otdm-tools
 otdm-tools-packitso
+influxdb
 #Pre-Depends:
 otdm-installer
 (>=0.1)
@@ -65,10 +68,6 @@ otdm-installer-dummy
 
 Open muscle project is at github: https://github.com/turfptax/openmuscle
 
-
-
-
-
 Data upcoming from sensor in by udp in format jsonish. Example row
 
 ```json
@@ -79,8 +78,6 @@ Data upcoming from sensor in by udp in format jsonish. Example row
     'ticks': 187680, 
     'rec_time': 46.03442692756653
 }
-
-
 ```
 
 *this is nice formated for easy reading. Normally data is one line*
@@ -97,17 +94,17 @@ So I reformatted data to json more
 }
 ```
 
-**TODO posible bug** - Mysql is not recording data in higher resolution then sec. 
-
-
-
-
-
 There is a Node-RED flow helper to transfer udp upcoming line by line data to something more usable for yss. Then data is send to WebSocket layer to show it on yss. This is open what can be done with the data. By sending it to mqtt (if define) it will be stored (if define). But there is a lot of it It will be nice to make custom data set in db.
 
-
-
 To the power of multiSVG! 
+
+To the power of influxDB - so this one is taking in to spin influxDB not only flexibility of this database will simplify future changes, easy to manage data, open .
+
+To the power of grafana - influxDB datasource and wear in. Check screenshots...
+
+
+
+
 
 
 
@@ -119,8 +116,6 @@ To the power of multiSVG!
 
 *flow helper*
 
-
-
 ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-open-muscle-src/data/data/com.termux/files/home/.otdm/p-open-muscle-src/ss_firtVersionBarsAreMoving.png)
 
 *first vesion bars are moving*
@@ -131,15 +126,21 @@ Revamp of interface
 
 ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-open-muscle-src/data/data/com.termux/files/home/.otdm/p-open-muscle-src/ss_4chDevice.png)
 
+
+
+Grafana integration for debugging and working on values
+
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-open-muscle-src/data/data/com.termux/files/home/.otdm/p-open-muscle-src/ss_grafana_inflixDB_integration_for_debugging.png)
+
+
+
+
+
 ## notes
 
 cat ./datasetTWO.txt | while read -r line; do echo $line; echo $line| nc -u localhost 3145 -w 1; done
 
-
-
 cat ./datasetTWOFix.txt | while read -r line; do echo $line; echo $line | jq '.'| nc -u localhost 3145 -w 1; done
-
-
 
 ---
         
