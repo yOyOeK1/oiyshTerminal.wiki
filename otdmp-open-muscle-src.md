@@ -23,7 +23,7 @@
 
 Package: otdmp-open-muscle-src
 
-Version: 0.0.2
+Version: 0.0.3
 
 Section: otdm
 
@@ -41,7 +41,7 @@ Maintainer: B. Ceglik  <yoyoek@wp.pl>
 
 Tag: oiyshTerminal, otdm, packitso
 
-Description: Open-muscle cooperation src bulk   *This is a automatic build from packitso.json to .deb Thu 16 Mar 2023 07:15:16 PM EST packitsoSh.sh (0.0.7.17)*
+Description: Open-muscle cooperation src bulk. Now two devices 12 and 4 channel   *This is a automatic build from packitso.json to .deb Thu 16 Mar 2023 10:15:26 PM EST packitsoSh.sh (0.0.7.17)*
 
 
 
@@ -67,7 +67,9 @@ Open muscle project is at github: https://github.com/turfptax/openmuscle
 
 
 
-Data upcomming from sensor in by udp in format json. Example row
+
+
+Data upcoming from sensor in by udp in format jsonish. Example row
 
 ```json
 {
@@ -83,11 +85,29 @@ Data upcomming from sensor in by udp in format json. Example row
 
 *this is nice formated for easy reading. Normally data is one line*
 
+So I reformatted data to json more
+
+```json
+{
+    "id": "OM-Band12", 
+    "time": [2023, 3, 12, 22, 23, 16, 6, 71], 
+    "data": [1280, 5153, 5332, 5100, 5385, 5176, 5304, 5069, 5317, 5140, 5324, 5073], 
+    "ticks": 144633, 
+    "rec_time": 3.0202174186706543
+}
+```
+
+**TODO posible bug** - Mysql is not recording data in higher resolution then sec. 
 
 
 
 
-There is a Node-RED flow helper to transfer udp upcoming line by line data to something more usable for yss. Then data is send to Websocket layer to show it on yss. This is open what can be done with the data. By sending it to mqtt it will be stored. But there is a lot of it It will be nice to make custom data set in db.
+
+There is a Node-RED flow helper to transfer udp upcoming line by line data to something more usable for yss. Then data is send to WebSocket layer to show it on yss. This is open what can be done with the data. By sending it to mqtt (if define) it will be stored (if define). But there is a lot of it It will be nice to make custom data set in db.
+
+
+
+To the power of multiSVG! 
 
 
 
@@ -109,11 +129,15 @@ Revamp of interface
 
 ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-open-muscle-src/data/data/com.termux/files/home/.otdm/p-open-muscle-src/ss_interfaceRevamp1.png)
 
-
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-open-muscle-src/data/data/com.termux/files/home/.otdm/p-open-muscle-src/ss_4chDevice.png)
 
 ## notes
 
 cat ./datasetTWO.txt | while read -r line; do echo $line; echo $line| nc -u localhost 3145 -w 1; done
+
+
+
+cat ./datasetTWOFix.txt | while read -r line; do echo $line; echo $line | jq '.'| nc -u localhost 3145 -w 1; done
 
 
 
