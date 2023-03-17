@@ -23,7 +23,7 @@
 
 Package: otdmp-open-muscle-src
 
-Version: 0.0.1
+Version: 0.0.2
 
 Section: otdm
 
@@ -41,7 +41,7 @@ Maintainer: B. Ceglik  <yoyoek@wp.pl>
 
 Tag: oiyshTerminal, otdm, packitso
 
-Description: Open-muscle cooperation src bulk   *This is a automatic build from packitso.json to .deb Thu 16 Mar 2023 06:51:49 PM EST packitsoSh.sh (0.0.7.17)*
+Description: Open-muscle cooperation src bulk   *This is a automatic build from packitso.json to .deb Thu 16 Mar 2023 07:15:16 PM EST packitsoSh.sh (0.0.7.17)*
 
 
 
@@ -104,6 +104,10 @@ There is a Node-RED flow helper to transfer udp upcoming line by line data to so
 ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-open-muscle-src/data/data/com.termux/files/home/.otdm/p-open-muscle-src/ss_firtVersionBarsAreMoving.png)
 
 *first vesion bars are moving*
+
+Revamp of interface 
+
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-open-muscle-src/data/data/com.termux/files/home/.otdm/p-open-muscle-src/ss_interfaceRevamp1.png)
 
 
 
