@@ -8,23 +8,31 @@
 
 ---
 
-## otdmp-open-muscle-src
+## otdmp-nrf-http-api-plc
 
-- [x] [Info from deb package](otdmp-open-muscle-src#Automatic-information-from-otdmp-open-muscle-src-debcontrol)
+- [x] [Info from deb package](otdmp-nrf-http-api-plc#Automatic-information-from-otdmp-nrf-http-api-plc-debcontrol)
 
-- [x] [Dependencies](otdmp-open-muscle-src#Dependencies)
+- [x] [Dependencies](otdmp-nrf-http-api-plc#Dependencies)
 
- . - [otdmp-open-muscle-rc](otdmp-open-muscle-src#otdmp-open-muscle-rc)
+ . - [otdmp-nrf-http-api-plc](otdmp-nrf-http-api-plc#otdmp-nrf-http-api-plc)
 
- . - [status](otdmp-open-muscle-src#status)
+ . - [is doing it....](otdmp-nrf-http-api-plc#is-doing-it)
 
- . - [screenshots](otdmp-open-muscle-src#screenshots)
+ . - [if q {json}](otdmp-nrf-http-api-plc#if-q-{json})
 
- . - [![](https//github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-open-muscle-src/data/data/com.termux/files/home/.otdm/p-open-muscle-src/ss_ofFlowUdpToWebSocket.png)](otdmp-open-muscle-src#[]httpsgithubcomyOyOeK1oiyshTerminalrawmainotdmp-open-muscle-srcdatadatacomtermuxfileshomeotdmp-open-muscle-srcss_ofFlowUdpToWebSocketpng)
+ . - [status](otdmp-nrf-http-api-plc#status)
 
- . - [notes](otdmp-open-muscle-src#notes)
+ . - [imaging it!](otdmp-nrf-http-api-plc#imaging-it)
+
+ . - [example](otdmp-nrf-http-api-plc#example)
+
+ . - [screenshots](otdmp-nrf-http-api-plc#screenshots)
+
+ . - [notes](otdmp-nrf-http-api-plc#notes)
+
+ . - [todo](otdmp-nrf-http-api-plc#todo)
 
 
 
 ---
-**generated**: Fri 17 Mar 2023 12:46:03 PM EST
+**generated**: Mon 20 Mar 2023 09:49:35 AM EST

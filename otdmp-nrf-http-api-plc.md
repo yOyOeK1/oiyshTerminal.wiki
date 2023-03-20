@@ -14,9 +14,13 @@
 
  . - [imaging it!](#imaging-it)
 
+ . - [example](#example)
+
  . - [screenshots](#screenshots)
 
  . - [notes](#notes)
+
+ . - [todo](#todo)
 
 
 
@@ -27,7 +31,7 @@
 
 Package: otdmp-nrf-http-api-plc
 
-Version: 0.0.4
+Version: 0.0.5
 
 Section: otdm
 
@@ -45,7 +49,7 @@ Maintainer: B. Ceglik  <yoyoek@wp.pl>
 
 Tag: oiyshTerminal, otdm, packitso
 
-Description: Http api to help with plcs in the system. What there is, get some details, statistics. All over http and json as result. Now passing stuff from packitso ...   *This is a automatic build from packitso.json to .deb Thu 16 Mar 2023 11:32:04 AM EST packitsoSh.sh (0.0.7.17)*
+Description: Http api to help with plcs in the system. What there is, get some details, statistics. All over http and json as result. Start of ot-plc   *This is a automatic build from packitso.json to .deb Mon 20 Mar 2023 09:48:59 AM EST packitsoSh.sh (0.0.7.17)*
 
 
 
@@ -67,6 +71,12 @@ otdm-installer-dummy
 ## otdmp-nrf-http-api-plc
 
    Is for getting information about your plc's in your system. So if you can do http you can have some interaction / information about this system. This a one place to explore ins and outs lets say ...
+
+
+
+It's a in progress package / experimental / interesting
+
+
 
 ## is doing it....
 
@@ -117,7 +127,27 @@ in progress
   
   - [ ] unit name
 
-
+- [ ] ot-plc for Node-RED
+  
+  - [x] phantom to battery node
+  
+  - [x] notification system to http api
+  
+  - [ ] GPS device
+  
+  - [ ] accelerometer sensor device
+  
+  - [ ] compass device
+  
+  - [ ] swith
+  
+  - [ ] button
+  
+  - [ ] relay
+  
+  - [ ] 
+  
+  
 
 ## imaging it!
 
@@ -133,9 +163,49 @@ Otdm plc API is aggregating traffic from all known sources.
 
 It have `Bundles` with names. So define `Sensors` on `IN`. This approach is giving you switches if you want or virtual `Alarm sound/light` 
 
-
-
   
+
+## example
+
+* phantom to battery node in Node-RED ver 0.0.1 *it's experiment*
+  
+  ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-nrf-http-api-plc/data/data/com.termux/files/home/.otdm/p-nrf-http-api-plc/ss_batteries_v0.0.1_inplcAndGrafana.png)
+
+*setting up your mqtt topics to phantom to battery node is linking it from topic to grafana. It have from different sources different types of payload coming. With minimum of setting for defining a battery instance we get ...*
+
+    ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-nrf-http-api-plc/data/data/com.termux/files/home/.otdm/p-nrf-http-api-plc/ss_plc-battery_properties.png)
+
+Node return json ....
+
+```json
+{
+    "topic":"and/plcBat/OiyshHouse",
+    "volts":12.94434803,
+    "nLevel":0.7717393125000008,
+    "isMin":false,
+    "isMax":false,
+    "isNormal":true,
+    "unit":"volts",
+    "hz":0.03321597023849067,
+    "_msgid":"153af76f017268df"
+}
+```
+
+**topic**: and/plcBac/`Battery name` is used as one of not recorded and stored in db so it's virtual and temporary.
+
+**volts**: after making math operation with set `Scale factor`
+
+**nLevel**: 0-1 base on set Min and Max
+
+
+
+And in grafana generated on base of fact that node instance is existing in Node-RED is generating views for every battery in **ot-plc** So By selecting one battery or all you get this as a result ...
+
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-nrf-http-api-plc/data/data/com.termux/files/home/.otdm/p-nrf-http-api-plc/ss_plcBatteryInGrafanaBatteryDetails0.1.png)
+
+
+
+
 
 ## screenshots
 
@@ -143,7 +213,17 @@ It have `Bundles` with names. So define `Sensors` on `IN`. This approach is givi
 
 *in all it's glory. On left flow in Node-RED. On right terminal with statistics of one of the topics*
 
+
+
+
+
 ## notes
+
+
+
+## todo
+
+[] - battery more outputs to send notifications on: isXxxx, timeout, others ...
 
 ---
         
