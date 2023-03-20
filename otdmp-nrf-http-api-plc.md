@@ -14,7 +14,7 @@
 
  . - [imaging it!](#imaging-it)
 
- . - [example](#example)
+ . - [ot-plc phantom to battery node](#ot-plc-phantom-to-battery-node)
 
  . - [screenshots](#screenshots)
 
@@ -165,11 +165,11 @@ It have `Bundles` with names. So define `Sensors` on `IN`. This approach is givi
 
   
 
-## example
+## ot-plc phantom to battery node
 
-* phantom to battery node in Node-RED ver 0.0.1 *it's experiment*
-  
-  ![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-nrf-http-api-plc/data/data/com.termux/files/home/.otdm/p-nrf-http-api-plc/ss_batteries_v0.0.1_inplcAndGrafana.png)
+in Node-RED ver 0.0.1 *it's experiment*
+
+![](https://github.com/yOyOeK1/oiyshTerminal/raw/main/otdmp-nrf-http-api-plc/data/data/com.termux/files/home/.otdm/p-nrf-http-api-plc/ss_batteries_v0.0.1_inplcAndGrafana.png)
 
 *setting up your mqtt topics to phantom to battery node is linking it from topic to grafana. It have from different sources different types of payload coming. With minimum of setting for defining a battery instance we get ...*
 

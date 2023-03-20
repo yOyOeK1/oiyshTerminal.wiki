@@ -24,7 +24,7 @@
 
  . - [imaging it!](otdmp-nrf-http-api-plc#imaging-it)
 
- . - [example](otdmp-nrf-http-api-plc#example)
+ . - [ot-plc phantom to battery node](otdmp-nrf-http-api-plc#ot-plc-phantom-to-battery-node)
 
  . - [screenshots](otdmp-nrf-http-api-plc#screenshots)
 
@@ -35,4 +35,4 @@
 
 
 ---
-**generated**: Mon 20 Mar 2023 09:49:35 AM EST
+**generated**: Mon 20 Mar 2023 09:54:56 AM EST
