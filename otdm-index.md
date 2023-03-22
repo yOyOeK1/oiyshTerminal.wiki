@@ -28,6 +28,10 @@
 
  . - [screenshots](otdmp-nrf-http-api-plc#screenshots)
 
+ . - [ot-plc image to number](otdmp-nrf-http-api-plc#ot-plc-image-to-number)
+
+ . . - [in action image to number](otdmp-nrf-http-api-plc#in-action-image-to-number)
+
  . - [notes](otdmp-nrf-http-api-plc#notes)
 
  . - [todo](otdmp-nrf-http-api-plc#todo)
@@ -35,4 +39,4 @@
 
 
 ---
-**generated**: Mon 20 Mar 2023 09:54:56 AM EST
+**generated**: Tue 21 Mar 2023 09:31:06 PM EST
